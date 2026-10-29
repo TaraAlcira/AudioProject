@@ -1,0 +1,20 @@
+# Data access
+sbvoicedb>=0.1.0
+
+# Acoustic feature extraction
+praat-parselmouth>=0.4.3
+opensmile>=2.5.0
+
+# Data / ML
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+lightgbm>=4.3
+shap>=0.45
+scipy>=1.12
+
+# Plotting / util
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+python-dotenv>=1.0
