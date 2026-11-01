@@ -1,0 +1,1145 @@
+session_id,speaker_id,label,sex,age,date,in_classifier,fold,demo_holdout,zip_groups
+2,2,healthy,w,22.89664613278576,1997-11-20,True,3,False,healthy
+17,9,healthy,w,19.21697467488022,1997-11-20,True,0,True,healthy
+16,18,healthy,w,19.9315537303217,1997-11-20,True,4,False,healthy
+15,17,healthy,m,24.71731690622861,1997-11-20,True,3,False,healthy
+14,16,healthy,w,20.249144421629023,1997-11-20,True,2,False,healthy
+13,15,healthy,w,21.423682409308693,1997-11-20,True,0,True,healthy
+12,14,healthy,w,22.99520876112252,1997-11-20,True,3,False,healthy
+10,12,healthy,w,22.373716632443532,1997-11-20,True,0,True,healthy
+11,13,healthy,m,23.058179329226558,1997-11-20,True,4,False,healthy
+8,10,healthy,w,19.529089664613277,1997-11-20,True,0,True,healthy
+7,7,healthy,w,19.76454483230664,1997-11-20,True,1,False,healthy
+6,6,healthy,w,20.451745379876797,1997-11-20,True,4,False,healthy
+5,5,healthy,m,22.220396988364133,1997-11-20,True,3,False,healthy
+4,4,healthy,m,22.3709787816564,1997-11-20,True,1,False,healthy
+3,3,healthy,w,23.64681724845996,1997-11-20,True,1,False,healthy
+9,11,healthy,m,25.075975359342916,1997-11-20,True,2,False,healthy
+24,25,healthy,w,20.58590006844627,1997-11-21,True,2,False,healthy
+26,19,healthy,w,26.406570841889117,1997-11-21,True,4,False,healthy
+25,27,healthy,w,27.759069130732374,1997-11-21,True,4,False,healthy
+23,24,healthy,w,26.32991101984942,1997-11-21,True,1,False,healthy
+20,21,healthy,w,21.489390828199863,1997-11-21,True,4,False,healthy
+21,22,healthy,w,20.210814510609172,1997-11-21,True,2,False,healthy
+19,20,healthy,w,23.416837782340863,1997-11-21,True,2,False,healthy
+18,26,healthy,w,20.50650239561944,1997-11-21,True,4,False,healthy
+22,23,healthy,w,21.683778234086244,1997-11-21,True,4,False,healthy
+27,8,healthy,w,20.61327857631759,1997-11-22,True,1,False,healthy
+28,32,healthy,w,38.92128678986995,1997-12-05,True,3,False,healthy
+29,28,healthy,m,58.5845311430527,1997-12-05,True,2,False,healthy
+30,29,healthy,w,56.1368925393566,1997-12-05,True,3,False,healthy
+31,30,healthy,w,40.48459958932238,1997-12-05,True,0,True,healthy
+32,31,healthy,m,45.16632443531827,1997-12-05,True,4,False,healthy
+33,33,healthy,w,27.249828884325805,1997-12-10,True,2,False,healthy
+34,34,healthy,w,20.580424366872005,1997-12-10,True,3,False,healthy
+35,35,healthy,w,22.43394934976044,1997-12-10,True,3,False,healthy
+36,36,healthy,w,21.804243668720055,1997-12-10,True,4,False,healthy
+41,41,healthy,m,20.720054757015742,1997-12-11,True,0,True,healthy
+40,40,healthy,m,20.670773442847366,1997-12-11,True,3,False,healthy
+42,42,healthy,w,20.5968514715948,1997-12-11,True,0,True,healthy
+38,38,healthy,w,23.197809719370294,1997-12-11,True,1,False,healthy
+37,37,healthy,w,20.01368925393566,1997-12-11,True,2,False,healthy
+39,39,healthy,w,22.743326488706366,1997-12-11,True,0,True,healthy
+43,43,healthy,m,32.56947296372348,1997-12-18,True,1,False,healthy
+44,44,healthy,w,23.030800821355236,1997-12-18,True,4,False,healthy
+45,45,healthy,w,37.73305954825462,1997-12-18,True,2,False,healthy
+46,46,healthy,w,28.032854209445585,1997-12-18,True,1,False,healthy
+55,55,healthy,w,21.765913757700204,1998-01-08,True,0,True,healthy
+54,54,healthy,w,22.195756331279945,1998-01-08,True,0,True,healthy
+53,53,healthy,m,21.319644079397673,1998-01-08,True,4,False,healthy
+49,49,healthy,w,20.632443531827516,1998-01-08,True,2,False,healthy
+50,50,healthy,w,20.57221081451061,1998-01-08,True,1,False,healthy
+48,48,healthy,w,19.200547570157426,1998-01-08,True,1,False,healthy
+52,52,healthy,w,24.57494866529774,1998-01-08,True,2,False,healthy
+61,61,healthy,m,21.897330595482547,1998-01-09,True,1,False,healthy
+62,62,healthy,w,22.154688569472963,1998-01-09,True,0,True,healthy
+60,60,healthy,m,24.525667351129364,1998-01-09,True,2,False,healthy
+63,63,healthy,m,44.9637234770705,1998-01-09,True,2,False,healthy
+58,58,healthy,w,25.38261464750171,1998-01-09,True,4,False,healthy
+57,57,healthy,w,21.2621492128679,1998-01-09,True,3,False,healthy
+56,56,healthy,w,22.269678302532512,1998-01-09,True,4,False,healthy
+59,59,healthy,m,21.190965092402465,1998-01-09,True,2,False,healthy
+65,65,healthy,w,73.69472963723477,1998-01-12,True,2,False,healthy
+66,66,healthy,m,61.308692676249144,1998-01-12,True,3,False,healthy
+67,69,healthy,m,59.40041067761807,1998-01-12,True,4,False,healthy
+68,71,healthy,m,65.6125941136208,1998-01-12,True,2,False,healthy
+69,72,healthy,m,50.614647501711154,1998-01-12,True,4,False,healthy
+70,73,healthy,w,73.38261464750171,1998-01-12,True,0,True,healthy
+72,75,healthy,w,58.46680355920602,1998-01-12,True,0,True,healthy
+74,77,healthy,m,57.76865160848734,1998-01-12,True,3,False,healthy
+84,89,healthy,m,60.558521560574945,1998-01-13,True,2,False,healthy
+83,88,healthy,w,46.96235455167693,1998-01-13,True,0,True,healthy
+82,87,healthy,w,49.738535249828885,1998-01-13,True,3,False,healthy
+77,82,healthy,w,63.57563312799452,1998-01-13,True,3,False,healthy
+80,83,healthy,w,49.53593429158111,1998-01-13,True,3,False,healthy
+78,79,healthy,w,62.72689938398357,1998-01-13,True,3,False,healthy
+81,84,healthy,m,42.403832991101986,1998-01-13,True,4,False,healthy
+85,92,healthy,m,59.663244353182755,1998-01-15,True,4,False,healthy
+86,94,healthy,w,61.72210814510609,1998-01-15,True,1,False,healthy
+87,97,healthy,m,68.66255989048597,1998-01-15,True,0,True,healthy
+88,100,healthy,w,45.544147843942504,1998-01-15,True,4,False,healthy
+94,110,healthy,w,55.05544147843943,1998-01-16,True,3,False,healthy
+93,109,healthy,w,42.6694045174538,1998-01-16,True,0,True,healthy
+95,111,healthy,w,51.50444900752909,1998-01-16,True,2,False,healthy
+91,105,healthy,w,65.75770020533881,1998-01-16,True,1,False,healthy
+90,104,healthy,w,75.20876112251882,1998-01-16,True,3,False,healthy
+92,108,healthy,m,68.75017111567419,1998-01-16,True,1,False,healthy
+96,112,healthy,m,69.97399041752224,1998-01-19,True,4,False,healthy
+97,113,healthy,w,21.946611909650922,1998-01-19,True,0,True,healthy
+98,114,healthy,m,27.805612594113622,1998-01-19,True,0,True,healthy
+99,115,healthy,w,84.38056125941137,1998-01-19,True,0,True,healthy
+100,117,healthy,m,66.55989048596851,1998-01-19,True,4,False,healthy
+102,118,healthy,w,39.76454483230664,1998-01-20,True,4,False,healthy
+103,119,healthy,m,21.711156741957563,1998-01-20,True,0,True,healthy
+114,124,healthy,w,20.10130047912389,1998-01-21,True,1,False,healthy
+113,123,healthy,w,18.743326488706366,1998-01-21,True,1,False,healthy
+112,122,healthy,w,31.701574264202602,1998-01-21,True,1,False,healthy
+106,1303,Hyperfunktionelle Dysphonie,m,59.44695414099932,1998-01-21,True,2,False,Hyperfunktionelle Dysphonie
+107,1304,Laryngitis,m,60.09582477754962,1998-01-21,True,0,True,Laryngitis
+105,1302,Rekurrensparese,w,74.26146475017111,1998-01-21,True,1,False,Rekurrensparese
+108,1305,Rekurrensparese,w,65.53045859000684,1998-01-21,True,0,True,Rekurrensparese
+115,125,healthy,w,22.521560574948666,1998-01-23,True,4,False,healthy
+116,126,healthy,w,40.8870636550308,1998-01-27,True,2,False,healthy
+117,127,healthy,w,21.568788501026695,1998-01-27,True,3,False,healthy
+125,132,healthy,w,20.698151950718685,1998-01-28,True,1,False,healthy
+126,133,healthy,w,19.786447638603697,1998-01-28,True,2,False,healthy
+124,131,healthy,w,20.347707049965777,1998-01-28,True,4,False,healthy
+122,129,healthy,w,19.82751540041068,1998-01-28,True,2,False,healthy
+121,128,healthy,w,21.00752908966461,1998-01-28,True,4,False,healthy
+120,1312,Rekurrensparese,w,49.935660506502394,1998-01-28,True,3,False,Rekurrensparese
+123,130,healthy,w,20.00273785078713,1998-01-28,True,2,False,healthy
+137,139,healthy,w,38.25872689938399,1998-01-29,True,1,False,healthy
+138,1315,Rekurrensparese,w,61.01574264202601,1998-01-29,True,0,True,Rekurrensparese
+135,137,healthy,w,21.522245037645447,1998-01-29,True,4,False,healthy
+134,136,healthy,m,22.034223134839152,1998-01-29,True,2,False,healthy
+136,138,healthy,w,20.867898699520875,1998-01-29,True,2,False,healthy
+132,134,healthy,m,24.37782340862423,1998-01-29,True,0,True,healthy
+130,1316,Rekurrensparese,w,60.07392197125257,1998-01-29,True,3,False,Rekurrensparese
+128,1313,Rekurrensparese,m,47.460643394934976,1998-01-29,True,3,False,Rekurrensparese
+133,135,healthy,w,21.95482546201232,1998-01-29,True,0,True,healthy
+144,1323,Hyperfunktionelle Dysphonie,w,21.593429158110883,1998-02-04,True,3,False,Hyperfunktionelle Dysphonie
+139,1318,Laryngitis,m,18.10814510609172,1998-02-04,True,2,False,Laryngitis
+140,1319,Hyperfunktionelle Dysphonie,w,44.6570841889117,1998-02-04,True,3,False,Hyperfunktionelle Dysphonie
+141,1320,Laryngitis,m,41.98220396988364,1998-02-04,True,4,False,Laryngitis
+142,1321,Rekurrensparese,w,62.49144421629021,1998-02-04,True,3,False,Rekurrensparese
+143,1322,Spasmodische Dysphonie,w,68.49828884325804,1998-02-04,False,0,True,Spasmodische Dysphonie
+145,140,healthy,w,28.747433264887064,1998-02-04,True,0,True,healthy
+157,142,healthy,w,54.09719370294319,1998-02-11,True,3,False,healthy
+158,143,healthy,w,33.51129363449692,1998-02-11,True,0,True,healthy
+156,141,healthy,m,65.85352498288843,1998-02-11,True,2,False,healthy
+150,1329,Rekurrensparese,w,69.83983572895278,1998-02-11,True,0,True,Rekurrensparese
+153,1332,healthy,w,60.26283367556468,1998-02-11,True,2,False,healthy
+152,1331,Rekurrensparese,w,68.96646132785763,1998-02-11,True,0,True,Rekurrensparese
+155,1335,Rekurrensparese,m,44.78302532511978,1998-02-11,True,3,False,Rekurrensparese
+160,1333,Hyperfunktionelle Dysphonie,m,42.34907597535934,1998-02-12,True,0,True,Hyperfunktionelle Dysphonie
+348,1336,Hyperfunktionelle Dysphonie,m,59.25530458590007,1998-03-03,True,1,False,Hyperfunktionelle Dysphonie
+350,1339,Funktionelle Dysphonie,w,52.903490759753595,1998-03-04,True,4,False,Funktionelle Dysphonie
+352,1341,Rekurrensparese,m,74.9678302532512,1998-03-04,True,2,False,Rekurrensparese
+358,1344,Rekurrensparese,m,69.45653661875428,1998-03-11,True,3,False,Rekurrensparese
+356,1342,Rekurrensparese,w,51.15400410677618,1998-03-11,True,0,True,Rekurrensparese
+363,1348,Hyperfunktionelle Dysphonie,w,29.453798767967147,1998-03-18,True,3,False,Hyperfunktionelle Dysphonie
+365,1350,Rekurrensparese,m,64.39698836413416,1998-03-18,True,4,False,Rekurrensparese
+366,1351,Psychogene Dysphonie,w,51.34565366187543,1998-03-19,True,4,False,Psychogene Dysphonie
+448,1357,Rekurrensparese,w,34.776180698151954,1998-03-25,True,4,False,Rekurrensparese
+450,1359,Rekurrensparese,w,55.865845311430526,1998-03-25,True,2,False,Rekurrensparese
+493,1365,Laryngitis,m,37.01848049281314,1998-04-01,True,3,False,Laryngitis
+492,1364,Rekurrensparese,m,73.7659137577002,1998-04-01,True,3,False,Rekurrensparese
+498,1369,Laryngitis,w,26.518822724161534,1998-04-22,True,2,False,Laryngitis
+499,1372,Hyperfunktionelle Dysphonie,w,28.90075290896646,1998-04-22,True,0,True,Hyperfunktionelle Dysphonie
+497,1368,Laryngitis,m,39.52908966461328,1998-04-22,True,2,False,Laryngitis
+563,1378,Laryngitis,m,28.725530458590008,1998-04-29,True,4,False,Laryngitis
+565,1382,Rekurrensparese,w,54.5927446954141,1998-04-29,True,2,False,Rekurrensparese
+568,1379,Laryngitis,w,59.29911019849418,1998-04-29,True,2,False,Laryngitis
+627,1383,Rekurrensparese,w,45.18001368925393,1998-05-06,True,2,False,Rekurrensparese
+629,1385,Rekurrensparese,m,50.30527036276523,1998-05-06,True,0,True,Rekurrensparese
+631,1388,Funktionelle Dysphonie,m,62.71594798083505,1998-05-06,True,4,False,Funktionelle Dysphonie
+632,1389,Rekurrensparese,w,56.580424366872,1998-05-06,True,0,True,Rekurrensparese
+633,1390,Rekurrensparese,w,69.42642026009582,1998-05-06,True,1,False,Rekurrensparese
+634,1391,Funktionelle Dysphonie,m,49.492128678986994,1998-05-06,True,3,False,Funktionelle Dysphonie
+669,1396,Hyperfunktionelle Dysphonie,w,29.169062286105408,1998-05-13,True,4,False,Hyperfunktionelle Dysphonie
+670,1397,Rekurrensparese,m,76.7173169062286,1998-05-13,True,2,False,Rekurrensparese
+671,1398,Rekurrensparese,w,66.02600958247776,1998-05-13,True,1,False,Rekurrensparese
+686,614,healthy,w,20.295687885010267,1998-05-14,True,1,False,healthy
+687,615,healthy,w,20.355920602327174,1998-05-14,True,4,False,healthy
+688,616,healthy,w,19.693360711841205,1998-05-14,True,4,False,healthy
+685,613,healthy,w,20.399726214921287,1998-05-14,True,3,False,healthy
+690,618,healthy,m,21.21286789869952,1998-05-14,True,0,True,healthy
+691,619,healthy,w,20.640657084188913,1998-05-14,True,2,False,healthy
+689,617,healthy,w,22.795345653661876,1998-05-14,True,1,False,healthy
+684,612,healthy,w,21.01574264202601,1998-05-14,True,3,False,healthy
+675,603,healthy,m,21.642710472279262,1998-05-14,True,4,False,healthy
+682,610,healthy,w,21.338809034907598,1998-05-14,True,0,True,healthy
+681,609,healthy,m,21.61806981519507,1998-05-14,True,3,False,healthy
+680,608,healthy,m,20.303901437371664,1998-05-14,True,3,False,healthy
+679,607,healthy,m,29.0403832991102,1998-05-14,True,0,True,healthy
+678,606,healthy,w,20.06297056810404,1998-05-14,True,1,False,healthy
+677,605,healthy,w,20.75564681724846,1998-05-14,True,4,False,healthy
+676,604,healthy,w,20.9637234770705,1998-05-14,True,1,False,healthy
+683,611,healthy,w,20.733744010951405,1998-05-14,True,4,False,healthy
+711,637,healthy,w,21.297741273100616,1998-05-15,True,1,False,healthy
+710,636,healthy,w,21.796030116358658,1998-05-15,True,0,True,healthy
+709,635,healthy,w,25.79876796714579,1998-05-15,True,2,False,healthy
+708,634,healthy,m,21.21013004791239,1998-05-15,True,1,False,healthy
+707,633,healthy,w,21.311430527036276,1998-05-15,True,0,True,healthy
+705,630,healthy,w,39.15400410677618,1998-05-15,True,1,False,healthy
+704,629,healthy,m,21.77138945927447,1998-05-15,True,1,False,healthy
+703,628,healthy,w,22.21218343600274,1998-05-15,True,4,False,healthy
+706,631,healthy,m,27.02258726899384,1998-05-15,True,1,False,healthy
+701,626,healthy,m,21.67008898015058,1998-05-15,True,2,False,healthy
+700,625,healthy,w,20.93908281998631,1998-05-15,True,1,False,healthy
+699,624,healthy,w,20.09034907597536,1998-05-15,True,3,False,healthy
+698,623,healthy,m,20.10677618069815,1998-05-15,True,4,False,healthy
+697,622,healthy,w,20.04928131416838,1998-05-15,True,2,False,healthy
+696,621,healthy,w,20.670773442847366,1998-05-15,True,3,False,healthy
+695,620,healthy,w,21.44558521560575,1998-05-15,True,4,False,healthy
+694,632,healthy,m,21.322381930184804,1998-05-15,True,3,False,healthy
+702,627,healthy,w,22.04517453798768,1998-05-15,True,4,False,healthy
+718,1410,Funktionelle Dysphonie,m,54.25051334702259,1998-05-20,True,0,True,Funktionelle Dysphonie
+716,1408,Rekurrensparese,w,43.110198494182065,1998-05-20,True,4,False,Rekurrensparese
+712,1404,Rekurrensparese,w,42.21218343600274,1998-05-20,True,3,False,Rekurrensparese
+715,1407,Laryngitis,w,63.68788501026694,1998-05-20,True,2,False,Laryngitis
+723,1416,Funktionelle Dysphonie,m,37.32511978097194,1998-05-27,True,0,True,Funktionelle Dysphonie
+724,1417,Hyperfunktionelle Dysphonie,w,45.57700205338809,1998-05-27,True,3,False,Hyperfunktionelle Dysphonie
+725,1419,Rekurrensparese,w,65.97672826830937,1998-05-27,True,1,False,Rekurrensparese
+726,1420,Rekurrensparese,m,66.3025325119781,1998-05-27,True,0,True,Rekurrensparese
+740,646,healthy,m,22.24229979466119,1998-05-28,True,4,False,healthy
+739,645,healthy,m,21.867214236824093,1998-05-28,True,2,False,healthy
+738,643,healthy,w,20.128678986995208,1998-05-28,True,1,False,healthy
+737,642,healthy,w,20.37782340862423,1998-05-28,True,3,False,healthy
+736,641,healthy,w,29.149897330595483,1998-05-28,True,4,False,healthy
+734,639,healthy,w,23.329226557152634,1998-05-28,True,2,False,healthy
+733,638,healthy,w,23.197809719370294,1998-05-28,True,0,True,healthy
+732,644,healthy,w,21.35523613963039,1998-05-28,True,2,False,healthy
+730,1422,Funktionelle Dysphonie,m,60.35044490075291,1998-05-28,True,3,False,Funktionelle Dysphonie
+729,1421,Funktionelle Dysphonie,w,36.45722108145106,1998-05-28,True,1,False,Funktionelle Dysphonie
+735,640,healthy,w,21.544147843942504,1998-05-28,True,1,False,healthy
+746,650,healthy,w,24.59958932238193,1998-05-29,True,1,False,healthy
+745,649,healthy,w,26.362765229295004,1998-05-29,True,0,True,healthy
+747,651,healthy,w,26.850102669404517,1998-05-29,True,1,False,healthy
+743,647,healthy,w,31.923340177960302,1998-05-29,True,1,False,healthy
+744,648,healthy,m,22.830937713894592,1998-05-29,True,4,False,healthy
+782,715,healthy,m,18.491444216290212,1998-06-09,True,0,True,healthy
+805,709,healthy,m,19.860369609856264,1998-06-09,True,0,True,healthy
+806,710,healthy,m,19.93429158110883,1998-06-09,True,0,True,healthy
+811,716,healthy,m,22.1492128678987,1998-06-09,True,3,False,healthy
+812,717,healthy,m,19.890485968514717,1998-06-09,True,0,True,healthy
+813,718,healthy,m,18.951403148528406,1998-06-09,True,4,False,healthy
+818,1430,Laryngitis,m,72.11498973305955,1998-06-10,True,2,False,Laryngitis
+831,719,healthy,w,57.06776180698152,1998-06-24,True,3,False,healthy
+829,1441,Hyperfunktionelle Dysphonie,w,71.41957563312799,1998-06-24,True,4,False,Hyperfunktionelle Dysphonie
+828,1440,Laryngitis,w,50.168377823408626,1998-06-24,True,0,True,Laryngitis
+825,1437,Rekurrensparese,w,49.02669404517454,1998-06-24,True,1,False,Rekurrensparese
+823,1435,Psychogene Dysphonie,m,49.88637919233402,1998-06-24,True,2,False,Psychogene Dysphonie
+827,1439,Hyperfunktionelle Dysphonie,w,39.501711156741955,1998-06-24,True,4,False,Hyperfunktionelle Dysphonie
+834,721,healthy,w,19.854893908281998,1998-06-25,True,1,False,healthy
+838,726,healthy,w,18.899383983572896,1998-06-25,True,0,True,healthy
+841,729,healthy,w,19.79192334017796,1998-06-25,True,0,True,healthy
+842,730,healthy,w,19.003422313483917,1998-06-25,True,2,False,healthy
+843,731,healthy,w,18.680355920602327,1998-06-25,True,2,False,healthy
+848,1447,Psychogene Dysphonie,w,50.234086242299796,1998-07-01,True,1,False,Psychogene Dysphonie
+849,1448,Rekurrensparese,m,73.94113620807666,1998-07-01,True,0,True,Rekurrensparese
+850,1449,Hyperfunktionelle Dysphonie,m,62.20123203285421,1998-07-01,True,4,False,Hyperfunktionelle Dysphonie
+851,1450,Funktionelle Dysphonie,w,53.30595482546201,1998-07-01,True,4,False,Funktionelle Dysphonie
+852,732,healthy,w,63.17864476386037,1998-07-01,True,3,False,healthy
+864,1456,Rekurrensparese,w,27.479808350444902,1998-07-08,True,1,False,Rekurrensparese
+862,735,healthy,m,23.939767282683093,1998-07-08,True,4,False,healthy
+861,734,healthy,m,22.209445585215605,1998-07-08,True,0,True,healthy
+860,733,healthy,m,26.157426420260094,1998-07-08,True,1,False,healthy
+857,1457,Hyperfunktionelle Dysphonie,w,41.97125256673511,1998-07-08,True,1,False,Hyperfunktionelle Dysphonie
+855,1453,Rekurrensparese,w,72.8268309377139,1998-07-08,True,3,False,Rekurrensparese
+859,1459,Rekurrensparese,w,53.77138945927447,1998-07-08,True,2,False,Rekurrensparese
+854,1452,Hyperfunktionelle Dysphonie,m,23.044490075290895,1998-07-08,True,3,False,Hyperfunktionelle Dysphonie
+865,736,healthy,w,18.31895961670089,1998-07-09,True,3,False,healthy
+867,738,healthy,w,18.338124572210816,1998-07-09,True,4,False,healthy
+878,1358,Funktionelle Dysphonie,w,58.91581108829569,1998-07-15,True,3,False,Funktionelle Dysphonie
+874,1470,Rekurrensparese,w,50.672142368240934,1998-07-15,True,4,False,Rekurrensparese
+869,1462,Rekurrensparese,w,67.74811772758385,1998-07-15,True,2,False,Rekurrensparese
+868,1461,Hyperfunktionelle Dysphonie,w,49.497604380561256,1998-07-15,True,3,False,Hyperfunktionelle Dysphonie
+871,1467,Laryngitis,w,59.26078028747433,1998-07-15,True,0,True,Laryngitis
+880,1473,Rekurrensparese,w,56.24093086926762,1998-07-22,True,4,False,Rekurrensparese
+883,1477,Rekurrensparese,m,65.42642026009582,1998-07-22,True,3,False,Rekurrensparese
+884,1478,Laryngitis,m,71.82477754962355,1998-07-22,True,3,False,Laryngitis
+885,1479,Psychogene Dysphonie,w,53.91101984941821,1998-07-22,True,2,False,Psychogene Dysphonie
+886,1480,Laryngitis,w,50.54346338124572,1998-07-22,True,0,True,Laryngitis
+887,1386,Rekurrensparese,w,64.90896646132786,1998-07-22,True,0,True,Rekurrensparese
+888,1482,Hyperfunktionelle Dysphonie,w,43.455167693360714,1998-07-22,True,4,False,Hyperfunktionelle Dysphonie
+897,1484,Rekurrensparese,m,81.28131416837782,1998-08-26,True,1,False,Rekurrensparese
+894,1489,Hyperfunktionelle Dysphonie,m,73.33607118412047,1998-08-26,True,2,False,Hyperfunktionelle Dysphonie
+893,1488,Rekurrensparese,w,50.217659137577,1998-08-26,True,0,True,Rekurrensparese
+898,1490,Hyperfunktionelle Dysphonie,w,28.706365503080082,1998-09-02,True,1,False,Hyperfunktionelle Dysphonie
+901,1494,Spasmodische Dysphonie,w,47.983572895277206,1998-09-02,False,1,False,Spasmodische Dysphonie
+902,1495,Laryngitis,m,68.75290896646133,1998-09-02,True,3,False,Laryngitis
+904,1498,Laryngitis,m,48.93908281998631,1998-09-02,True,2,False,Laryngitis
+911,1503,Psychogene Dysphonie,m,28.903490759753595,1998-09-09,True,1,False,Psychogene Dysphonie
+909,1501,Hyperfunktionelle Dysphonie,w,49.86173853524983,1998-09-09,True,2,False,Hyperfunktionelle Dysphonie
+910,1502,Laryngitis,m,40.68720054757016,1998-09-09,True,0,True,Laryngitis
+917,1510,Psychogene Dysphonie,w,58.34907597535934,1998-09-09,True,3,False,Psychogene Dysphonie
+922,1514,Hyperfunktionelle Dysphonie,m,61.724845995893226,1998-09-16,True,1,False,Hyperfunktionelle Dysphonie
+924,1516,Rekurrensparese,w,73.43737166324435,1998-09-16,True,3,False,Rekurrensparese
+919,1511,Laryngitis,w,25.806981519507186,1998-09-16,True,2,False,Laryngitis
+928,1521,Rekurrensparese,w,25.76865160848734,1998-09-30,True,1,False,Rekurrensparese
+926,1518,Rekurrensparese,w,21.451060917180012,1998-09-30,True,1,False,Rekurrensparese
+930,1522,Laryngitis,m,22.04791238877481,1998-10-07,True,2,False,Laryngitis
+931,1523,Laryngitis,w,52.8952772073922,1998-10-07,True,1,False,Laryngitis
+934,1526,Hyperfunktionelle Dysphonie,w,26.050650239561943,1998-10-14,True,4,False,Hyperfunktionelle Dysphonie
+935,1527,Laryngitis,m,32.72553045859001,1998-10-14,True,4,False,Laryngitis
+960,744,healthy,m,49.908281998631075,1998-10-26,True,3,False,healthy
+959,743,healthy,m,40.2217659137577,1998-10-26,True,1,False,healthy
+958,742,healthy,m,42.88569472963724,1998-10-26,True,4,False,healthy
+957,741,healthy,m,34.25325119780972,1998-10-26,True,1,False,healthy
+956,740,healthy,m,34.82546201232033,1998-10-26,True,2,False,healthy
+955,739,healthy,m,36.761122518822724,1998-10-26,True,3,False,healthy
+953,757,healthy,m,37.59342915811088,1998-10-26,True,0,True,healthy
+952,756,healthy,m,32.92539356605065,1998-10-26,True,3,False,healthy
+951,754,healthy,m,32.29295003422313,1998-10-26,True,4,False,healthy
+954,759,healthy,m,49.80698151950719,1998-10-26,True,2,False,healthy
+949,755,healthy,m,39.36481861738535,1998-10-26,True,0,True,healthy
+948,753,healthy,m,30.039698836413415,1998-10-26,True,0,True,healthy
+947,752,healthy,m,42.65571526351814,1998-10-26,True,4,False,healthy
+946,751,healthy,m,37.327857631759066,1998-10-26,True,2,False,healthy
+945,750,healthy,m,48.6652977412731,1998-10-26,True,3,False,healthy
+944,748,healthy,w,28.2217659137577,1998-10-26,True,2,False,healthy
+943,747,healthy,m,45.62354551676933,1998-10-26,True,4,False,healthy
+942,746,healthy,m,32.71184120465435,1998-10-26,True,0,True,healthy
+941,745,healthy,m,50.012320328542096,1998-10-26,True,3,False,healthy
+950,758,healthy,m,34.261464750171115,1998-10-26,True,2,False,healthy
+977,781,healthy,m,26.872005475701574,1998-10-27,True,1,False,healthy
+978,782,healthy,m,40.59958932238193,1998-10-27,True,1,False,healthy
+979,783,healthy,m,30.245037645448324,1998-10-27,True,4,False,healthy
+980,760,healthy,m,41.74948665297741,1998-10-27,True,1,False,healthy
+981,768,healthy,m,31.457905544147845,1998-10-27,True,2,False,healthy
+986,769,healthy,m,32.290212183436005,1998-10-27,True,1,False,healthy
+983,785,healthy,m,44.31759069130732,1998-10-27,True,3,False,healthy
+984,790,healthy,m,32.24914442162902,1998-10-27,True,3,False,healthy
+985,761,healthy,m,38.3709787816564,1998-10-27,True,0,True,healthy
+976,780,healthy,m,37.81245722108145,1998-10-27,True,4,False,healthy
+982,772,healthy,m,34.195756331279945,1998-10-27,True,2,False,healthy
+975,779,healthy,m,35.1047227926078,1998-10-27,True,1,False,healthy
+968,771,healthy,m,36.380561259411365,1998-10-27,True,3,False,healthy
+973,777,healthy,m,35.75085557837098,1998-10-27,True,1,False,healthy
+961,762,healthy,m,36.92539356605065,1998-10-27,True,0,True,healthy
+962,763,healthy,w,30.466803559206024,1998-10-27,True,0,True,healthy
+963,764,healthy,m,44.80492813141684,1998-10-27,True,3,False,healthy
+965,766,healthy,m,38.19301848049281,1998-10-27,True,2,False,healthy
+967,770,healthy,m,28.580424366872005,1998-10-27,True,4,False,healthy
+964,765,healthy,m,40.26830937713895,1998-10-27,True,0,True,healthy
+969,773,healthy,m,32.440793976728266,1998-10-27,True,3,False,healthy
+970,774,healthy,m,41.61533196440794,1998-10-27,True,4,False,healthy
+971,775,healthy,m,37.987679671457904,1998-10-27,True,3,False,healthy
+972,776,healthy,m,27.84120465434634,1998-10-27,True,1,False,healthy
+974,778,healthy,m,41.89733059548254,1998-10-27,True,1,False,healthy
+994,794,healthy,m,28.046543463381244,1998-10-28,True,3,False,healthy
+998,792,healthy,m,29.2621492128679,1998-10-28,True,3,False,healthy
+997,797,healthy,m,38.455852156057496,1998-10-28,True,0,True,healthy
+996,796,healthy,m,31.381245722108144,1998-10-28,True,1,False,healthy
+995,795,healthy,m,28.043805612594113,1998-10-28,True,2,False,healthy
+993,793,healthy,m,23.789185489390828,1998-10-28,True,3,False,healthy
+991,789,healthy,m,40.747433264887064,1998-10-28,True,3,False,healthy
+990,788,healthy,w,29.541409993155373,1998-10-28,True,1,False,healthy
+989,787,healthy,m,40.257357973990416,1998-10-28,True,0,True,healthy
+988,786,healthy,m,34.59822039698837,1998-10-28,True,4,False,healthy
+987,784,healthy,m,34.444900752908964,1998-10-28,True,1,False,healthy
+992,791,healthy,m,34.392881587953454,1998-10-28,True,0,True,healthy
+1012,813,healthy,m,22.39561943874059,1998-10-29,True,3,False,healthy
+1021,807,healthy,m,41.13620807665982,1998-10-29,True,4,False,healthy
+1020,819,healthy,m,25.34428473648186,1998-10-29,True,1,False,healthy
+1019,811,healthy,m,48.98015058179329,1998-10-29,True,3,False,healthy
+1017,820,healthy,m,40.062970568104035,1998-10-29,True,4,False,healthy
+1016,818,healthy,m,38.26694045174538,1998-10-29,True,0,True,healthy
+1015,816,healthy,m,37.5523613963039,1998-10-29,True,4,False,healthy
+1014,815,healthy,m,40.02464065708419,1998-10-29,True,1,False,healthy
+1013,814,healthy,m,44.82956878850103,1998-10-29,True,2,False,healthy
+1011,812,healthy,m,28.227241615331966,1998-10-29,True,4,False,healthy
+1018,801,healthy,m,39.49623545516769,1998-10-29,True,0,True,healthy
+1009,809,healthy,m,40.35044490075291,1998-10-29,True,1,False,healthy
+1010,810,healthy,m,31.572895277207394,1998-10-29,True,0,True,healthy
+999,817,healthy,m,34.496919917864474,1998-10-29,True,2,False,healthy
+1000,798,healthy,m,31.290896646132786,1998-10-29,True,1,False,healthy
+1003,802,healthy,m,35.4113620807666,1998-10-29,True,1,False,healthy
+1002,800,healthy,m,25.869952087611225,1998-10-29,True,4,False,healthy
+1005,804,healthy,m,43.10198494182067,1998-10-29,True,3,False,healthy
+1006,805,healthy,w,32.580424366872,1998-10-29,True,3,False,healthy
+1007,806,healthy,m,42.392881587953454,1998-10-29,True,2,False,healthy
+1008,808,healthy,m,50.71047227926078,1998-10-29,True,0,True,healthy
+1004,803,healthy,m,33.65366187542779,1998-10-29,True,1,False,healthy
+1022,821,healthy,w,45.5523613963039,1998-11-01,True,0,True,healthy
+1036,831,healthy,m,39.252566735112936,1998-11-02,True,0,True,healthy
+1031,830,healthy,m,44.19164955509925,1998-11-02,True,3,False,healthy
+1034,835,healthy,m,29.724845995893222,1998-11-02,True,0,True,healthy
+1033,834,healthy,m,45.95208761122519,1998-11-02,True,2,False,healthy
+1032,833,healthy,m,37.50855578370979,1998-11-02,True,3,False,healthy
+1030,829,healthy,m,49.223819301848046,1998-11-02,True,3,False,healthy
+1035,832,healthy,m,24.684462696783026,1998-11-02,True,3,False,healthy
+1028,827,healthy,m,41.94387405886379,1998-11-02,True,3,False,healthy
+1027,826,healthy,m,48.610540725530456,1998-11-02,True,4,False,healthy
+1026,825,healthy,m,42.677618069815196,1998-11-02,True,0,True,healthy
+1025,824,healthy,m,42.392881587953454,1998-11-02,True,3,False,healthy
+1024,823,healthy,w,37.81519507186858,1998-11-02,True,4,False,healthy
+1023,822,healthy,m,41.1170431211499,1998-11-02,True,4,False,healthy
+1029,828,healthy,w,41.07597535934291,1998-11-02,True,4,False,healthy
+1037,1533,Hyperfunktionelle Dysphonie,w,50.8062970568104,1998-11-04,True,4,False,Hyperfunktionelle Dysphonie
+1040,1536,Rekurrensparese,w,61.74401095140315,1998-11-04,True,1,False,Rekurrensparese
+1042,1538,Psychogene Dysphonie,m,47.238877481177276,1998-11-04,True,3,False,Psychogene Dysphonie
+1049,1545,Rekurrensparese,w,50.53251197809719,1998-11-11,True,4,False,Rekurrensparese
+1047,1543,Laryngitis,w,54.40930869267625,1998-11-11,True,2,False,Laryngitis
+1050,1546,Hyperfunktionelle Dysphonie,w,36.18891170431211,1998-11-11,True,4,False,Hyperfunktionelle Dysphonie
+1044,1540,Hyperfunktionelle Dysphonie,w,31.55920602327173,1998-11-11,True,3,False,Hyperfunktionelle Dysphonie
+1043,1539,Hyperfunktionelle Dysphonie,m,42.57631759069131,1998-11-11,True,1,False,Hyperfunktionelle Dysphonie
+1046,1542,Laryngitis,w,47.21697467488022,1998-11-11,True,1,False,Laryngitis
+1053,1551,Psychogene Dysphonie,w,37.04859685147159,1998-11-18,True,1,False,Psychogene Dysphonie
+1054,1552,Rekurrensparese,w,24.67898699520876,1998-11-18,True,2,False,Rekurrensparese
+1058,1355,Psychogene Dysphonie,m,58.52703627652293,1998-11-18,True,4,False,Psychogene Dysphonie
+1073,853,healthy,m,37.869952087611225,1998-11-19,True,0,True,healthy
+1074,854,healthy,m,32.02190280629706,1998-11-19,True,2,False,healthy
+1075,855,healthy,m,30.527036276522928,1998-11-19,True,0,True,healthy
+1076,856,healthy,m,36.276522929500345,1998-11-19,True,1,False,healthy
+1077,858,healthy,m,33.034907597535934,1998-11-19,True,4,False,healthy
+1080,852,healthy,m,32.2217659137577,1998-11-19,True,4,False,healthy
+1079,849,healthy,m,35.12936344969199,1998-11-19,True,4,False,healthy
+1081,857,healthy,m,32.68993839835729,1998-11-19,True,3,False,healthy
+1082,859,healthy,m,33.267624914442166,1998-11-19,True,0,True,healthy
+1072,851,healthy,m,32.511978097193705,1998-11-19,True,4,False,healthy
+1078,846,healthy,m,31.301848049281315,1998-11-19,True,4,False,healthy
+1071,850,healthy,m,29.190965092402465,1998-11-19,True,1,False,healthy
+1060,837,healthy,w,21.100616016427104,1998-11-19,True,0,True,healthy
+1069,847,healthy,m,27.718001368925393,1998-11-19,True,1,False,healthy
+1068,845,healthy,w,20.97741273100616,1998-11-19,True,3,False,healthy
+1067,844,healthy,w,33.75496235455168,1998-11-19,True,3,False,healthy
+1066,843,healthy,w,21.177275838466805,1998-11-19,True,1,False,healthy
+1065,842,healthy,w,19.737166324435318,1998-11-19,True,3,False,healthy
+1064,841,healthy,m,22.365503080082135,1998-11-19,True,0,True,healthy
+1063,840,healthy,m,34.65571526351814,1998-11-19,True,1,False,healthy
+1062,839,healthy,m,31.644079397672826,1998-11-19,True,0,True,healthy
+1061,838,healthy,m,24.93908281998631,1998-11-19,True,4,False,healthy
+1070,848,healthy,m,31.104722792607802,1998-11-19,True,3,False,healthy
+1059,836,healthy,w,21.560574948665298,1998-11-19,True,3,False,healthy
+1088,1562,Hyperfunktionelle Dysphonie,w,55.98631074606434,1998-11-25,True,3,False,Hyperfunktionelle Dysphonie
+1083,1555,Hyperfunktionelle Dysphonie,m,50.050650239561946,1998-11-25,True,1,False,Hyperfunktionelle Dysphonie
+1085,1557,Hyperfunktionelle Dysphonie,m,43.70704996577687,1998-11-25,True,4,False,Hyperfunktionelle Dysphonie
+1103,875,healthy,w,19.5564681724846,1998-11-26,True,2,False,healthy
+1111,874,healthy,m,20.59958932238193,1998-11-26,True,1,False,healthy
+1110,866,healthy,w,20.501026694045173,1998-11-26,True,2,False,healthy
+1109,865,healthy,w,19.603011635865844,1998-11-26,True,4,False,healthy
+1112,876,healthy,w,19.28268309377139,1998-11-26,True,4,False,healthy
+1107,880,healthy,w,20.66803559206023,1998-11-26,True,1,False,healthy
+1106,879,healthy,w,20.03832991101985,1998-11-26,True,0,True,healthy
+1105,878,healthy,w,37.319644079397676,1998-11-26,True,3,False,healthy
+1104,877,healthy,w,18.559890485968516,1998-11-26,True,1,False,healthy
+1102,873,healthy,w,18.86652977412731,1998-11-26,True,2,False,healthy
+1108,881,healthy,m,24.54757015742642,1998-11-26,True,0,True,healthy
+1100,871,healthy,w,19.37577002053388,1998-11-26,True,4,False,healthy
+1099,870,healthy,w,20.16700889801506,1998-11-26,True,1,False,healthy
+1098,869,healthy,w,24.36413415468857,1998-11-26,True,3,False,healthy
+1097,868,healthy,w,24.28473648186174,1998-11-26,True,0,True,healthy
+1096,867,healthy,w,21.22108145106092,1998-11-26,True,0,True,healthy
+1095,864,healthy,w,21.07049965776865,1998-11-26,True,0,True,healthy
+1094,863,healthy,w,19.43600273785079,1998-11-26,True,2,False,healthy
+1093,862,healthy,m,28.692676249144423,1998-11-26,True,2,False,healthy
+1092,861,healthy,m,31.874058863791923,1998-11-26,True,2,False,healthy
+1091,860,healthy,m,34.21218343600274,1998-11-26,True,1,False,healthy
+1101,872,healthy,w,18.98425735797399,1998-11-26,True,1,False,healthy
+1119,1570,Laryngitis,w,62.40657084188912,1998-12-02,True,1,False,Laryngitis
+1113,1563,Hyperfunktionelle Dysphonie,w,26.537987679671456,1998-12-02,True,3,False,Hyperfunktionelle Dysphonie
+1118,1569,Hyperfunktionelle Dysphonie,w,21.754962354551676,1998-12-02,True,3,False,Hyperfunktionelle Dysphonie
+1130,892,healthy,w,22.46406570841889,1998-12-03,True,0,True,healthy
+1135,895,healthy,w,20.407939767282684,1998-12-03,True,3,False,healthy
+1134,897,healthy,w,19.4031485284052,1998-12-03,True,2,False,healthy
+1133,896,healthy,w,21.218343600273784,1998-12-03,True,1,False,healthy
+1132,894,healthy,w,21.11978097193703,1998-12-03,True,2,False,healthy
+1136,888,healthy,m,22.38193018480493,1998-12-03,True,0,True,healthy
+1131,893,healthy,w,19.62217659137577,1998-12-03,True,2,False,healthy
+1129,891,healthy,w,23.956194387405887,1998-12-03,True,1,False,healthy
+1125,886,healthy,m,22.34360027378508,1998-12-03,True,0,True,healthy
+1127,889,healthy,w,20.646132785763175,1998-12-03,True,4,False,healthy
+1126,887,healthy,m,24.826830937713893,1998-12-03,True,2,False,healthy
+1124,885,healthy,w,24.744695414099933,1998-12-03,True,2,False,healthy
+1123,884,healthy,w,28.424366872005475,1998-12-03,True,4,False,healthy
+1122,883,healthy,w,20.33949349760438,1998-12-03,True,3,False,healthy
+1121,882,healthy,w,25.34428473648186,1998-12-03,True,4,False,healthy
+1128,890,healthy,w,19.682409308692677,1998-12-03,True,2,False,healthy
+1146,910,healthy,w,22.075290896646134,1998-12-04,True,3,False,healthy
+1153,904,healthy,m,24.421629021218344,1998-12-04,True,3,False,healthy
+1155,907,healthy,m,20.71731690622861,1998-12-04,True,2,False,healthy
+1150,914,healthy,w,19.249828884325805,1998-12-04,True,3,False,healthy
+1149,913,healthy,w,19.920602327173167,1998-12-04,True,3,False,healthy
+1148,912,healthy,w,23.63586584531143,1998-12-04,True,1,False,healthy
+1147,911,healthy,w,25.963039014373717,1998-12-04,True,0,True,healthy
+1145,909,healthy,w,21.409993155373034,1998-12-04,True,0,True,healthy
+1151,915,healthy,w,23.942505133470227,1998-12-04,True,3,False,healthy
+1143,906,healthy,m,25.973990417522245,1998-12-04,True,2,False,healthy
+1137,899,healthy,w,25.804243668720055,1998-12-04,True,3,False,healthy
+1138,898,healthy,m,20.40246406570842,1998-12-04,True,2,False,healthy
+1139,900,healthy,w,25.190965092402465,1998-12-04,True,1,False,healthy
+1144,908,healthy,w,23.980835044490075,1998-12-04,True,3,False,healthy
+1141,903,healthy,m,23.63586584531143,1998-12-04,True,2,False,healthy
+1142,905,healthy,m,21.984941820670773,1998-12-04,True,0,True,healthy
+1140,902,healthy,m,20.522929500342233,1998-12-04,True,1,False,healthy
+1161,1578,Laryngitis,m,33.054072553045856,1998-12-09,True,1,False,Laryngitis
+1185,927,healthy,w,19.38945927446954,1998-12-10,True,3,False,healthy
+1183,929,healthy,m,25.738535249828885,1998-12-10,True,2,False,healthy
+1181,934,healthy,m,32.26557152635181,1998-12-10,True,1,False,healthy
+1180,933,healthy,w,28.427104722792606,1998-12-10,True,1,False,healthy
+1177,928,healthy,w,27.066392881587955,1998-12-10,True,4,False,healthy
+1176,926,healthy,w,18.06160164271047,1998-12-10,True,4,False,healthy
+1175,925,healthy,w,19.704312114989733,1998-12-10,True,3,False,healthy
+1178,930,healthy,w,18.688569472963724,1998-12-10,True,4,False,healthy
+1172,921,healthy,w,20.35044490075291,1998-12-10,True,2,False,healthy
+1170,918,healthy,w,18.05886379192334,1998-12-10,True,2,False,healthy
+1169,917,healthy,w,18.732375085557837,1998-12-10,True,3,False,healthy
+1168,922,healthy,w,20.98836413415469,1998-12-10,True,2,False,healthy
+1167,920,healthy,w,18.590006844626966,1998-12-10,True,4,False,healthy
+1166,1581,Rekurrensparese,w,54.280629705681044,1998-12-10,True,4,False,Rekurrensparese
+1173,923,healthy,m,22.05612594113621,1998-12-10,True,4,False,healthy
+1193,1586,Funktionelle Dysphonie,w,63.75359342915811,1998-12-16,True,1,False,Funktionelle Dysphonie
+1189,1588,Hyperfunktionelle Dysphonie,w,25.65366187542779,1998-12-16,True,0,True,Hyperfunktionelle Dysphonie
+1188,1587,Laryngitis,w,28.344969199178646,1998-12-16,True,0,True,Laryngitis
+1200,1596,Funktionelle Dysphonie,w,44.276522929500345,1999-01-13,True,4,False,Funktionelle Dysphonie
+1204,1601,Hyperfunktionelle Dysphonie,w,29.032169746748803,1999-01-13,True,1,False,Hyperfunktionelle Dysphonie
+1214,938,healthy,w,31.498973305954827,1999-01-14,True,0,True,healthy
+1215,937,healthy,w,23.65776865160849,1999-01-14,True,1,False,healthy
+1212,943,healthy,w,22.902121834360027,1999-01-14,True,2,False,healthy
+1216,944,healthy,w,21.149897330595483,1999-01-14,True,2,False,healthy
+1210,941,healthy,w,21.267624914442163,1999-01-14,True,3,False,healthy
+1209,940,healthy,w,26.803559206023273,1999-01-14,True,1,False,healthy
+1208,939,healthy,w,20.134154688569474,1999-01-14,True,4,False,healthy
+1211,942,healthy,w,20.76933607118412,1999-01-14,True,2,False,healthy
+1221,1550,Laryngitis,w,32.993839835728956,1999-01-20,True,1,False,Laryngitis
+1229,1617,Laryngitis,w,37.637234770705,1999-01-27,True,3,False,Laryngitis
+1228,1616,Laryngitis,w,47.832991101984945,1999-01-27,True,0,True,Laryngitis
+1225,1613,Psychogene Dysphonie,m,59.20876112251882,1999-01-27,True,4,False,Psychogene Dysphonie
+1223,1611,Rekurrensparese,m,36.865160848733744,1999-01-27,True,4,False,Rekurrensparese
+1233,1619,Laryngitis,w,43.54551676933607,1999-02-03,True,3,False,Laryngitis
+1235,1621,Laryngitis,m,53.20191649555099,1999-02-03,True,1,False,Laryngitis
+1237,1623,Laryngitis,m,45.57426420260096,1999-02-03,True,2,False,Laryngitis
+1240,1627,Funktionelle Dysphonie,w,54.83093771389459,1999-02-17,True,4,False,Funktionelle Dysphonie
+1241,1628,Funktionelle Dysphonie,w,38.80082135523614,1999-02-17,True,3,False,Funktionelle Dysphonie
+1248,1634,Laryngitis,w,59.79192334017796,1999-02-24,True,4,False,Laryngitis
+1249,1635,Rekurrensparese,w,33.87268993839836,1999-02-24,True,4,False,Rekurrensparese
+1264,1646,Laryngitis,m,65.35797399041752,1999-03-03,True,3,False,Laryngitis
+1262,1614,Rekurrensparese,w,42.48596851471595,1999-03-03,True,2,False,Rekurrensparese
+1260,1649,Laryngitis,w,30.031485284052017,1999-03-03,True,2,False,Laryngitis
+1257,1643,Laryngitis,w,32.21081451060917,1999-03-03,True,3,False,Laryngitis
+1259,1645,Laryngitis,m,47.90965092402464,1999-03-03,True,0,True,Laryngitis
+1256,1642,Rekurrensparese,w,40.629705681040384,1999-03-03,True,0,True,Rekurrensparese
+1269,1311,Laryngitis,m,58.95687885010267,1999-03-10,True,4,False,Laryngitis
+1270,1641,Rekurrensparese,m,60.65982203969884,1999-03-10,True,2,False,Rekurrensparese
+1265,1652,Laryngitis,w,49.073237508555785,1999-03-10,True,1,False,Laryngitis
+1281,1663,Funktionelle Dysphonie,w,22.168377823408623,1999-03-17,True,0,True,Funktionelle Dysphonie
+1272,1658,Rekurrensparese,w,27.789185489390828,1999-03-17,True,2,False,Rekurrensparese
+1278,946,healthy,w,34.09719370294319,1999-03-17,True,4,False,healthy
+1285,1673,Hyperfunktionelle Dysphonie,m,64.22176591375771,1999-03-24,True,4,False,Hyperfunktionelle Dysphonie
+1284,1671,Hyperfunktionelle Dysphonie,w,33.68104038329911,1999-03-24,True,2,False,Hyperfunktionelle Dysphonie
+1282,1668,Hyperfunktionelle Dysphonie,m,40.93360711841205,1999-03-24,True,0,True,Hyperfunktionelle Dysphonie
+1283,1669,Laryngitis,m,36.73100616016427,1999-03-24,True,0,True,Laryngitis
+1293,1678,Rekurrensparese,w,64.09034907597535,1999-04-14,True,2,False,Rekurrensparese
+1294,1679,Hyperfunktionelle Dysphonie,w,39.54551676933607,1999-04-14,True,0,True,Hyperfunktionelle Dysphonie
+1295,1680,Laryngitis,w,41.83436002737851,1999-04-14,True,4,False,Laryngitis
+1306,1691,Psychogene Dysphonie,w,48.61327857631759,1999-04-21,True,0,True,Psychogene Dysphonie
+1307,1692,Laryngitis,m,48.79123887748118,1999-04-21,True,4,False,Laryngitis
+1308,947,healthy,m,28.550308008213552,1999-04-21,True,4,False,healthy
+1304,1689,Rekurrensparese,m,61.163586584531146,1999-04-21,True,4,False,Rekurrensparese
+1300,1685,Laryngitis,w,30.546201232032853,1999-04-21,True,3,False,Laryngitis
+1301,1686,Laryngitis,m,60.23545516769336,1999-04-21,True,4,False,Laryngitis
+1309,1694,Funktionelle Dysphonie,w,42.68856947296372,1999-04-28,True,2,False,Funktionelle Dysphonie
+1311,1697,Laryngitis,w,53.13073237508556,1999-04-28,True,3,False,Laryngitis
+1315,1693,Laryngitis,m,57.30047912388775,1999-04-29,True,0,True,Laryngitis
+1318,1702,Funktionelle Dysphonie,m,40.38603696098563,1999-05-05,True,4,False,Funktionelle Dysphonie
+1319,1705,Psychogene Dysphonie,w,39.279945242984255,1999-05-05,True,2,False,Psychogene Dysphonie
+1320,948,healthy,w,19.94798083504449,1999-05-05,True,1,False,healthy
+1331,1401,Hyperfunktionelle Dysphonie,w,42.392881587953454,1999-05-12,True,4,False,Hyperfunktionelle Dysphonie
+1330,1716,Rekurrensparese,w,59.71252566735113,1999-05-12,True,3,False,Rekurrensparese
+1327,1712,Hyperfunktionelle Dysphonie,w,36.473648186173854,1999-05-12,True,2,False,Hyperfunktionelle Dysphonie
+1328,1713,Funktionelle Dysphonie,m,32.3668720054757,1999-05-12,True,2,False,Funktionelle Dysphonie
+1324,1708,Hyperfunktionelle Dysphonie,w,47.619438740588635,1999-05-12,True,0,True,Hyperfunktionelle Dysphonie
+1326,1710,Funktionelle Dysphonie,w,56.67077344284736,1999-05-12,True,1,False,Funktionelle Dysphonie
+1336,1719,healthy,m,49.8507871321013,1999-05-19,True,0,True,healthy
+1337,1722,Psychogene Dysphonie,w,41.889117043121146,1999-05-19,True,4,False,Psychogene Dysphonie
+1353,963,healthy,w,21.23750855578371,1999-05-20,True,1,False,healthy
+1360,960,healthy,m,26.72416153319644,1999-05-20,True,4,False,healthy
+1358,956,healthy,m,23.16769336071184,1999-05-20,True,2,False,healthy
+1357,955,healthy,w,22.600958247775495,1999-05-20,True,4,False,healthy
+1356,954,healthy,w,20.70362765229295,1999-05-20,True,0,True,healthy
+1355,966,healthy,w,21.423682409308693,1999-05-20,True,1,False,healthy
+1354,964,healthy,m,21.125256673511295,1999-05-20,True,2,False,healthy
+1352,962,healthy,w,35.115674195756334,1999-05-20,True,4,False,healthy
+1346,952,healthy,w,20.65160848733744,1999-05-20,True,1,False,healthy
+1350,959,healthy,w,20.73100616016427,1999-05-20,True,2,False,healthy
+1351,961,healthy,w,21.248459958932237,1999-05-20,True,3,False,healthy
+1343,949,healthy,w,20.243668720054757,1999-05-20,True,1,False,healthy
+1344,950,healthy,m,22.817248459958932,1999-05-20,True,3,False,healthy
+1345,951,healthy,m,20.906228610540726,1999-05-20,True,3,False,healthy
+1342,967,healthy,w,22.63107460643395,1999-05-20,True,2,False,healthy
+1347,953,healthy,w,20.514715947980836,1999-05-20,True,4,False,healthy
+1348,957,healthy,m,23.5564681724846,1999-05-20,True,2,False,healthy
+1349,958,healthy,w,22.116358658453116,1999-05-20,True,0,True,healthy
+1375,982,healthy,w,24.39425051334702,1999-05-21,True,4,False,healthy
+1374,983,healthy,w,22.21492128678987,1999-05-21,True,0,True,healthy
+1377,976,healthy,m,23.104722792607802,1999-05-21,True,2,False,healthy
+1373,981,healthy,w,26.795345653661876,1999-05-21,True,4,False,healthy
+1372,980,healthy,w,21.579739904175224,1999-05-21,True,1,False,healthy
+1371,979,healthy,w,21.49486652977413,1999-05-21,True,2,False,healthy
+1370,977,healthy,w,22.85284052019165,1999-05-21,True,0,True,healthy
+1369,975,healthy,w,19.958932238193018,1999-05-21,True,2,False,healthy
+1363,968,healthy,w,20.640657084188913,1999-05-21,True,0,True,healthy
+1367,973,healthy,w,20.128678986995208,1999-05-21,True,0,True,healthy
+1366,972,healthy,w,19.89322381930185,1999-05-21,True,0,True,healthy
+1365,971,healthy,w,21.700205338809035,1999-05-21,True,2,False,healthy
+1364,970,healthy,w,20.750171115674195,1999-05-21,True,2,False,healthy
+1362,978,healthy,w,22.614647501711158,1999-05-21,True,2,False,healthy
+1361,969,healthy,w,20.50924024640657,1999-05-21,True,3,False,healthy
+1368,974,healthy,w,20.427104722792606,1999-05-21,True,1,False,healthy
+1379,1727,Hyperfunktionelle Dysphonie,w,38.587268993839835,1999-05-26,True,2,False,Hyperfunktionelle Dysphonie
+1382,1733,Rekurrensparese,w,48.87337440109514,1999-05-26,True,1,False,Rekurrensparese
+1388,1739,Laryngitis,w,56.44900752908966,1999-06-02,True,2,False,Laryngitis
+1397,1747,Rekurrensparese,w,67.38124572210815,1999-06-09,True,3,False,Rekurrensparese
+1399,1751,Rekurrensparese,m,72.25462012320328,1999-06-09,True,4,False,Rekurrensparese
+1408,1759,Psychogene Dysphonie,w,65.17453798767967,1999-06-16,True,3,False,Psychogene Dysphonie
+1407,1758,Rekurrensparese,w,57.02943189596167,1999-06-16,True,0,True,Rekurrensparese
+1406,1757,Hyperfunktionelle Dysphonie,w,31.460643394934976,1999-06-16,True,0,True,Hyperfunktionelle Dysphonie
+1404,1755,Laryngitis,w,59.14305270362765,1999-06-16,True,4,False,Laryngitis
+1405,1756,Laryngitis,w,36.0082135523614,1999-06-16,True,4,False,Laryngitis
+1414,1765,Laryngitis,m,60.16974674880219,1999-06-23,True,4,False,Laryngitis
+1415,1766,Funktionelle Dysphonie,w,55.32101300479124,1999-06-23,True,0,True,Funktionelle Dysphonie
+1424,1772,Rekurrensparese,m,62.47775496235455,1999-06-30,True,0,True,Rekurrensparese
+1425,1773,Psychogene Dysphonie,m,57.74948665297741,1999-06-30,True,0,True,Psychogene Dysphonie
+1426,1776,Laryngitis,m,46.23956194387406,1999-06-30,True,4,False,Laryngitis
+1427,984,healthy,m,20.06570841889117,1999-06-30,True,2,False,healthy
+1431,1779,Hyperfunktionelle Dysphonie,w,35.16495550992471,1999-08-11,True,4,False,Hyperfunktionelle Dysphonie
+1434,1781,Rekurrensparese,m,70.54620123203286,1999-08-18,True,3,False,Rekurrensparese
+1436,1785,Laryngitis,w,65.34976043805612,1999-08-18,True,1,False,Laryngitis
+1437,1786,Rekurrensparese,w,79.5564681724846,1999-08-18,True,0,True,Rekurrensparese
+1438,1787,Spasmodische Dysphonie,m,69.93839835728953,1999-08-18,False,3,False,Spasmodische Dysphonie
+1441,1782,Funktionelle Dysphonie,w,36.18069815195072,1999-08-18,True,2,False,Funktionelle Dysphonie
+1444,1794,Rekurrensparese,w,43.24709103353867,1999-08-25,True,0,True,Rekurrensparese
+1442,1789,Hyperfunktionelle Dysphonie,w,31.589322381930184,1999-08-25,True,3,False,Hyperfunktionelle Dysphonie
+1443,1790,Hyperfunktionelle Dysphonie,w,53.63175906913073,1999-08-25,True,1,False,Hyperfunktionelle Dysphonie
+1456,1804,Laryngitis,m,22.34633812457221,1999-09-08,True,2,False,Laryngitis
+1460,985,healthy,m,49.38809034907597,1999-09-09,True,0,True,healthy
+1462,1808,Hyperfunktionelle Dysphonie,w,43.39219712525667,1999-09-15,True,3,False,Hyperfunktionelle Dysphonie
+1463,1811,Laryngitis,m,71.69883641341546,1999-09-15,True,3,False,Laryngitis
+1470,1818,Rekurrensparese,w,60.39698836413415,1999-10-20,True,4,False,Rekurrensparese
+1472,1636,Laryngitis,m,72.72005475701575,1999-10-20,True,3,False,Laryngitis
+1476,1824,Hyperfunktionelle Dysphonie,w,42.30527036276523,1999-10-27,True,0,True,Hyperfunktionelle Dysphonie
+1477,1825,Psychogene Dysphonie,m,45.440109514031484,1999-10-27,True,3,False,Psychogene Dysphonie
+1478,1826,Rekurrensparese,m,77.26762491444217,1999-10-27,True,0,True,Rekurrensparese
+1479,1827,Psychogene Dysphonie,w,33.07871321013005,1999-10-27,True,1,False,Psychogene Dysphonie
+1484,1832,Rekurrensparese,w,72.68720054757016,1999-11-03,True,4,False,Rekurrensparese
+1482,1828,Spasmodische Dysphonie,w,46.130047912388775,1999-11-03,False,2,False,Spasmodische Dysphonie
+1489,1835,Rekurrensparese,w,33.28952772073922,1999-11-10,True,0,True,Rekurrensparese
+1492,1838,Hyperfunktionelle Dysphonie,m,41.72758384668035,1999-11-10,True,4,False,Hyperfunktionelle Dysphonie
+1500,1846,Hyperfunktionelle Dysphonie,w,73.07049965776865,1999-11-24,True,3,False,Hyperfunktionelle Dysphonie
+1524,1006,healthy,m,21.084188911704313,1999-11-25,True,4,False,healthy
+1523,1000,healthy,w,42.94318959616701,1999-11-25,True,3,False,healthy
+1522,987,healthy,m,23.156741957563312,1999-11-25,True,1,False,healthy
+1521,1005,healthy,m,21.631759069130734,1999-11-25,True,3,False,healthy
+1520,1004,healthy,m,21.30321697467488,1999-11-25,True,1,False,healthy
+1519,1003,healthy,w,23.10198494182067,1999-11-25,True,0,True,healthy
+1518,1002,healthy,w,22.55167693360712,1999-11-25,True,1,False,healthy
+1517,1001,healthy,m,23.835728952772072,1999-11-25,True,2,False,healthy
+1516,999,healthy,w,20.123203285420946,1999-11-25,True,3,False,healthy
+1515,997,healthy,w,21.946611909650922,1999-11-25,True,2,False,healthy
+1509,991,healthy,w,20.150581793292265,1999-11-25,True,2,False,healthy
+1513,996,healthy,w,20.243668720054757,1999-11-25,True,1,False,healthy
+1504,995,healthy,w,20.16974674880219,1999-11-25,True,0,True,healthy
+1514,998,healthy,w,22.401095140314855,1999-11-25,True,1,False,healthy
+1506,988,healthy,w,23.17864476386037,1999-11-25,True,4,False,healthy
+1507,989,healthy,m,23.698836413415467,1999-11-25,True,0,True,healthy
+1505,986,healthy,w,22.76249144421629,1999-11-25,True,2,False,healthy
+1510,992,healthy,w,22.442162902121833,1999-11-25,True,1,False,healthy
+1511,993,healthy,w,38.220396988364136,1999-11-25,True,0,True,healthy
+1512,994,healthy,m,23.21971252566735,1999-11-25,True,1,False,healthy
+1508,990,healthy,w,22.064339493497606,1999-11-25,True,4,False,healthy
+1537,1018,healthy,m,24.802190280629706,1999-11-26,True,2,False,healthy
+1544,1025,healthy,w,23.329226557152634,1999-11-26,True,1,False,healthy
+1542,1023,healthy,w,20.098562628336754,1999-11-26,True,4,False,healthy
+1541,1022,healthy,w,24.142368240930868,1999-11-26,True,0,True,healthy
+1540,1021,healthy,w,25.481177275838466,1999-11-26,True,0,True,healthy
+1539,1020,healthy,m,21.05681040383299,1999-11-26,True,2,False,healthy
+1538,1019,healthy,w,20.459958932238195,1999-11-26,True,4,False,healthy
+1536,1017,healthy,w,25.048596851471594,1999-11-26,True,4,False,healthy
+1527,1008,healthy,w,19.942505133470227,1999-11-26,True,4,False,healthy
+1534,1015,healthy,w,21.620807665982205,1999-11-26,True,1,False,healthy
+1533,1014,healthy,w,21.897330595482547,1999-11-26,True,3,False,healthy
+1531,1012,healthy,w,19.581108829568787,1999-11-26,True,2,False,healthy
+1530,1011,healthy,w,19.433264887063654,1999-11-26,True,4,False,healthy
+1529,1912,healthy,w,22.94318959616701,1999-11-26,True,3,False,healthy
+1528,1009,healthy,w,25.648186173853524,1999-11-26,True,3,False,healthy
+1535,1016,healthy,w,22.11362080766598,1999-11-26,True,1,False,healthy
+1526,1007,healthy,m,24.50650239561944,1999-11-26,True,0,True,healthy
+1547,1854,Rekurrensparese,w,63.233401779603014,1999-12-01,True,4,False,Rekurrensparese
+1549,1856,Rekurrensparese,m,42.105407255304584,1999-12-08,True,1,False,Rekurrensparese
+1552,1861,Funktionelle Dysphonie,w,29.97946611909651,1999-12-08,True,4,False,Funktionelle Dysphonie
+1553,1863,Rekurrensparese,w,51.81930184804928,1999-12-08,True,2,False,Rekurrensparese
+1555,1865,Rekurrensparese,m,62.32991101984942,1999-12-08,True,1,False,Rekurrensparese
+1562,1869,Hyperfunktionelle Dysphonie,w,29.700205338809035,1999-12-15,True,3,False,Hyperfunktionelle Dysphonie
+1565,1872,Spasmodische Dysphonie,m,56.17522245037645,2000-01-05,False,2,False,Spasmodische Dysphonie
+1567,1844,Laryngitis,m,51.351129363449694,2000-01-05,True,0,True,Laryngitis
+1568,1875,Psychogene Dysphonie,m,43.690622861054074,2000-01-05,True,0,True,Psychogene Dysphonie
+1569,1876,Hyperfunktionelle Dysphonie,m,31.586584531143053,2000-01-05,True,3,False,Hyperfunktionelle Dysphonie
+1570,1877,Rekurrensparese,w,68.6050650239562,2000-01-05,True,2,False,Rekurrensparese
+1571,1878,Hyperfunktionelle Dysphonie,w,47.8631074606434,2000-01-05,True,2,False,Hyperfunktionelle Dysphonie
+1573,1027,healthy,m,21.418206707734427,2000-01-05,True,4,False,healthy
+1577,1883,healthy,m,57.960301163586585,2000-01-12,True,2,False,healthy
+1578,1884,Laryngitis,m,45.17453798767967,2000-01-12,True,4,False,Laryngitis
+1585,1029,healthy,m,21.281314168377822,2000-01-13,True,0,True,healthy
+1584,1028,healthy,w,22.286105407255306,2000-01-13,True,2,False,healthy
+1586,1032,healthy,m,25.284052019164957,2000-01-13,True,2,False,healthy
+1582,1031,healthy,m,21.259411362080765,2000-01-13,True,1,False,healthy
+1583,1030,healthy,w,20.700889801505816,2000-01-13,True,1,False,healthy
+1587,1033,healthy,m,23.42505133470226,2000-01-13,True,1,False,healthy
+1589,1889,Funktionelle Dysphonie,w,41.661875427789184,2000-01-19,True,0,True,Funktionelle Dysphonie
+1593,1893,Psychogene Dysphonie,w,60.6570841889117,2000-01-26,True,2,False,Psychogene Dysphonie
+1594,1894,Hyperfunktionelle Dysphonie,w,64.76386036960986,2000-01-26,True,1,False,Hyperfunktionelle Dysphonie
+1598,1898,healthy,w,55.49075975359343,2000-01-26,True,3,False,healthy
+1601,1902,Rekurrensparese,m,56.02737850787132,2000-02-02,True,1,False,Rekurrensparese
+1599,1899,Laryngitis,m,32.71731690622861,2000-02-02,True,1,False,Laryngitis
+1602,1907,Hyperfunktionelle Dysphonie,m,29.793292265571527,2000-02-02,True,2,False,Hyperfunktionelle Dysphonie
+1609,1909,Funktionelle Dysphonie,w,32.062970568104035,2000-02-09,True,3,False,Funktionelle Dysphonie
+1611,1911,Funktionelle Dysphonie,w,46.76796714579056,2000-02-09,True,1,False,Funktionelle Dysphonie
+1613,1913,Laryngitis,m,36.46543463381246,2000-02-09,True,4,False,Laryngitis
+1617,1917,Laryngitis,m,58.57631759069131,2000-02-16,True,0,True,Laryngitis
+1620,1921,Rekurrensparese,w,47.9233401779603,2000-02-16,True,3,False,Rekurrensparese
+1623,1034,healthy,w,23.085557837097877,2000-02-16,True,0,True,healthy
+1629,1928,Laryngitis,m,51.123887748117724,2000-02-23,True,1,False,Laryngitis
+1627,1926,Funktionelle Dysphonie,w,55.0280629705681,2000-02-23,True,1,False,Funktionelle Dysphonie
+1624,1923,Rekurrensparese,w,47.75359342915811,2000-02-23,True,4,False,Rekurrensparese
+1630,1929,Rekurrensparese,m,75.4031485284052,2000-03-01,True,4,False,Rekurrensparese
+1631,1930,Rekurrensparese,w,53.39630390143737,2000-03-01,True,1,False,Rekurrensparese
+1637,1937,Hyperfunktionelle Dysphonie,m,45.412731006160165,2000-03-01,True,2,False,Hyperfunktionelle Dysphonie
+1638,1932,Rekurrensparese,m,56.34770704996578,2000-03-01,True,3,False,Rekurrensparese
+1640,1940,Funktionelle Dysphonie,w,36.38329911019849,2000-03-22,True,0,True,Funktionelle Dysphonie
+1641,1942,Rekurrensparese,m,63.950718685831625,2000-03-22,True,2,False,Rekurrensparese
+1643,1946,Hyperfunktionelle Dysphonie,m,40.96098562628337,2000-03-22,True,2,False,Hyperfunktionelle Dysphonie
+1644,1819,Rekurrensparese,w,74.24777549623545,2000-03-22,True,4,False,Rekurrensparese
+1653,1953,Hyperfunktionelle Dysphonie,m,56.153319644079396,2000-03-29,True,4,False,Hyperfunktionelle Dysphonie
+1648,1947,Hyperfunktionelle Dysphonie,w,36.89801505817933,2000-03-29,True,2,False,Hyperfunktionelle Dysphonie
+1660,1960,Hyperfunktionelle Dysphonie,w,33.01848049281314,2000-04-05,True,4,False,Hyperfunktionelle Dysphonie
+1663,1965,Psychogene Dysphonie,w,39.73442847364819,2000-04-05,True,2,False,Psychogene Dysphonie
+1671,1970,Rekurrensparese,m,30.72689938398357,2000-04-12,True,1,False,Rekurrensparese
+1673,1973,Psychogene Dysphonie,w,49.204654346338124,2000-05-03,True,0,True,Psychogene Dysphonie
+1675,1976,Psychogene Dysphonie,w,40.492813141683776,2000-05-03,True,2,False,Psychogene Dysphonie
+1679,1978,Spasmodische Dysphonie,w,82.21218343600273,2000-05-10,False,3,False,Spasmodische Dysphonie
+1681,1980,Funktionelle Dysphonie,w,60.56125941136208,2000-05-17,True,2,False,Funktionelle Dysphonie
+1685,1984,Funktionelle Dysphonie,w,51.15947980835045,2000-05-17,True,1,False,Funktionelle Dysphonie
+1686,1985,Hyperfunktionelle Dysphonie,w,58.392881587953454,2000-05-17,True,2,False,Hyperfunktionelle Dysphonie
+1691,1990,Rekurrensparese,w,57.48117727583847,2000-05-24,True,2,False,Rekurrensparese
+1694,1993,Funktionelle Dysphonie,w,66.79808350444901,2000-05-24,True,2,False,Funktionelle Dysphonie
+1706,1047,healthy,m,24.194387405886378,2000-05-25,True,4,False,healthy
+1707,1048,healthy,w,23.906913073237508,2000-05-25,True,0,True,healthy
+1708,1049,healthy,w,22.469541409993155,2000-05-25,True,0,True,healthy
+1702,1043,healthy,m,22.130047912388775,2000-05-25,True,2,False,healthy
+1710,1051,healthy,w,50.6694045174538,2000-05-25,True,2,False,healthy
+1711,1052,healthy,w,22.798083504449007,2000-05-25,True,4,False,healthy
+1712,1039,healthy,w,21.34428473648186,2000-05-25,True,0,True,healthy
+1709,1050,healthy,m,26.915811088295687,2000-05-25,True,3,False,healthy
+1705,1046,healthy,m,21.05681040383299,2000-05-25,True,1,False,healthy
+1700,1041,healthy,m,30.258726899383984,2000-05-25,True,0,True,healthy
+1703,1044,healthy,w,36.96646132785763,2000-05-25,True,3,False,healthy
+1701,1042,healthy,m,22.409308692676248,2000-05-25,True,1,False,healthy
+1699,1040,healthy,w,22.206707734428473,2000-05-25,True,3,False,healthy
+1698,1038,healthy,m,22.781656399726216,2000-05-25,True,3,False,healthy
+1697,1037,healthy,m,25.01574264202601,2000-05-25,True,3,False,healthy
+1696,1036,healthy,w,21.817932922655714,2000-05-25,True,3,False,healthy
+1695,1035,healthy,w,21.232032854209447,2000-05-25,True,2,False,healthy
+1704,1045,healthy,m,28.046543463381244,2000-05-25,True,0,True,healthy
+1736,1067,healthy,m,34.63107460643395,2000-06-08,True,4,False,healthy
+1735,1066,healthy,m,20.298425735797398,2000-06-08,True,4,False,healthy
+1737,1068,healthy,w,20.23545516769336,2000-06-08,True,4,False,healthy
+1734,1065,healthy,w,24.95003422313484,2000-06-08,True,1,False,healthy
+1739,1069,healthy,w,25.648186173853524,2000-06-08,True,0,True,healthy
+1740,1055,healthy,w,20.098562628336754,2000-06-08,True,1,False,healthy
+1738,1058,healthy,m,19.912388774811774,2000-06-08,True,1,False,healthy
+1733,1064,healthy,w,21.5523613963039,2000-06-08,True,1,False,healthy
+1725,1054,healthy,w,20.279260780287473,2000-06-08,True,0,True,healthy
+1730,1061,healthy,m,22.70773442847365,2000-06-08,True,3,False,healthy
+1729,1060,healthy,w,21.711156741957563,2000-06-08,True,0,True,healthy
+1728,1059,healthy,w,20.61601642710472,2000-06-08,True,0,True,healthy
+1727,1057,healthy,w,20.246406570841888,2000-06-08,True,2,False,healthy
+1726,1056,healthy,w,20.073921971252567,2000-06-08,True,0,True,healthy
+1732,1063,healthy,w,21.248459958932237,2000-06-08,True,4,False,healthy
+1724,1053,healthy,m,22.642026009582477,2000-06-08,True,2,False,healthy
+1743,2007,Rekurrensparese,w,58.275154004106774,2000-06-14,True,3,False,Rekurrensparese
+1744,2008,Psychogene Dysphonie,w,68.12867898699521,2000-06-14,True,0,True,Psychogene Dysphonie
+1741,2005,Hyperfunktionelle Dysphonie,m,61.333333333333336,2000-06-14,True,3,False,Hyperfunktionelle Dysphonie
+1745,2009,Hyperfunktionelle Dysphonie,w,27.66050650239562,2000-06-21,True,2,False,Hyperfunktionelle Dysphonie
+1754,2019,Hyperfunktionelle Dysphonie,w,59.611225188227245,2000-06-28,True,4,False,Hyperfunktionelle Dysphonie
+1755,1559,Rekurrensparese,m,75.34565366187543,2000-06-28,True,2,False,Rekurrensparese
+1757,2027,Spasmodische Dysphonie,w,35.964407939767284,2000-07-05,False,4,False,Spasmodische Dysphonie
+1760,2024,Rekurrensparese,w,55.441478439425055,2000-07-05,True,3,False,Rekurrensparese
+1775,2039,healthy,m,23.64681724845996,2000-08-09,True,3,False,healthy
+1776,2040,Rekurrensparese,w,55.5482546201232,2000-08-09,True,0,True,Rekurrensparese
+1777,2041,Hyperfunktionelle Dysphonie,w,43.4715947980835,2000-08-09,True,2,False,Hyperfunktionelle Dysphonie
+1778,1966,Hyperfunktionelle Dysphonie,w,53.75770020533881,2000-08-09,True,0,True,Hyperfunktionelle Dysphonie
+1783,2049,Laryngitis,m,55.40041067761807,2000-08-16,True,1,False,Laryngitis
+1787,2052,Psychogene Dysphonie,w,47.32101300479124,2000-09-06,True,1,False,Psychogene Dysphonie
+1789,2054,Rekurrensparese,m,60.95003422313484,2000-09-06,True,4,False,Rekurrensparese
+1786,2050,Hyperfunktionelle Dysphonie,w,56.0848733744011,2000-09-06,True,4,False,Hyperfunktionelle Dysphonie
+1788,2053,Rekurrensparese,w,59.917864476386036,2000-09-06,True,2,False,Rekurrensparese
+1792,2056,Hyperfunktionelle Dysphonie,w,29.61806981519507,2000-09-13,True,0,True,Hyperfunktionelle Dysphonie
+1796,2061,Laryngitis,m,69.02121834360027,2000-09-20,True,2,False,Laryngitis
+1794,2060,Hyperfunktionelle Dysphonie,w,22.22861054072553,2000-09-20,True,0,True,Hyperfunktionelle Dysphonie
+1795,2059,Laryngitis,m,34.72689938398357,2000-09-20,True,2,False,Laryngitis
+1803,2069,Rekurrensparese,w,71.32101300479124,2000-09-27,True,4,False,Rekurrensparese
+1800,2065,Hyperfunktionelle Dysphonie,w,23.633127994524298,2000-09-27,True,3,False,Hyperfunktionelle Dysphonie
+1801,2066,Funktionelle Dysphonie,m,59.775496235455165,2000-09-27,True,2,False,Funktionelle Dysphonie
+1802,2067,Hyperfunktionelle Dysphonie,w,57.440109514031484,2000-09-27,True,2,False,Hyperfunktionelle Dysphonie
+1806,2072,Laryngitis,w,27.123887748117728,2000-10-18,True,4,False,Laryngitis
+1809,2074,Laryngitis,w,31.991786447638603,2000-10-25,True,3,False,Laryngitis
+1812,2079,Hyperfunktionelle Dysphonie,m,58.73511293634497,2000-10-25,True,0,True,Hyperfunktionelle Dysphonie
+1813,2080,Hyperfunktionelle Dysphonie,w,59.88227241615332,2000-10-25,True,2,False,Hyperfunktionelle Dysphonie
+1815,2082,healthy,w,56.22724161533196,2000-10-25,True,4,False,healthy
+1820,2085,Rekurrensparese,w,70.58179329226557,2000-11-08,True,4,False,Rekurrensparese
+1818,2083,Rekurrensparese,m,59.436002737850785,2000-11-08,True,0,True,Rekurrensparese
+1822,2086,Hyperfunktionelle Dysphonie,w,26.510609171800137,2000-11-15,True,1,False,Hyperfunktionelle Dysphonie
+1823,2088,Hyperfunktionelle Dysphonie,w,47.67419575633128,2000-11-15,True,1,False,Hyperfunktionelle Dysphonie
+1824,2089,Funktionelle Dysphonie,w,57.24024640657084,2000-11-15,True,2,False,Funktionelle Dysphonie
+1825,2090,Rekurrensparese,w,67.564681724846,2000-11-15,True,3,False,Rekurrensparese
+1826,2091,Rekurrensparese,w,57.69472963723477,2000-11-15,True,2,False,Rekurrensparese
+1836,2103,Rekurrensparese,w,57.12251882272416,2000-11-22,True,4,False,Rekurrensparese
+1839,1072,healthy,w,28.54483230663929,2000-11-22,True,3,False,healthy
+1840,1073,healthy,w,22.458590006844627,2000-11-22,True,3,False,healthy
+1838,1071,healthy,w,20.396988364134156,2000-11-22,True,4,False,healthy
+1837,1070,healthy,w,33.87542778918549,2000-11-22,True,3,False,healthy
+1829,2095,Rekurrensparese,w,41.43463381245722,2000-11-22,True,1,False,Rekurrensparese
+1832,2100,Rekurrensparese,m,62.521560574948666,2000-11-22,True,4,False,Rekurrensparese
+1831,2098,Rekurrensparese,w,55.28268309377139,2000-11-22,True,1,False,Rekurrensparese
+1830,2097,Rekurrensparese,m,78.87200547570157,2000-11-22,True,1,False,Rekurrensparese
+1827,2093,Funktionelle Dysphonie,m,36.199863107460644,2000-11-22,True,4,False,Funktionelle Dysphonie
+1853,1086,healthy,w,19.59753593429158,2000-11-23,True,2,False,healthy
+1859,1092,healthy,m,25.182751540041068,2000-11-23,True,1,False,healthy
+1858,1091,healthy,w,20.684462696783026,2000-11-23,True,2,False,healthy
+1857,1090,healthy,w,19.93702943189596,2000-11-23,True,4,False,healthy
+1856,1089,healthy,w,20.56125941136208,2000-11-23,True,3,False,healthy
+1860,1093,healthy,w,44.42436687200548,2000-11-23,True,4,False,healthy
+1855,1088,healthy,w,23.02258726899384,2000-11-23,True,4,False,healthy
+1854,1087,healthy,m,20.930869267624914,2000-11-23,True,3,False,healthy
+1852,1085,healthy,w,20.550308008213552,2000-11-23,True,3,False,healthy
+1846,1079,healthy,w,20.969199178644764,2000-11-23,True,2,False,healthy
+1850,1083,healthy,w,22.798083504449007,2000-11-23,True,2,False,healthy
+1849,1082,healthy,m,24.542094455852155,2000-11-23,True,3,False,healthy
+1848,1081,healthy,w,22.633812457221083,2000-11-23,True,0,True,healthy
+1847,1080,healthy,m,25.475701574264203,2000-11-23,True,1,False,healthy
+1845,1078,healthy,w,19.471594798083505,2000-11-23,True,3,False,healthy
+1844,1077,healthy,w,19.95071868583162,2000-11-23,True,2,False,healthy
+1843,1076,healthy,w,20.008213552361397,2000-11-23,True,3,False,healthy
+1842,1074,healthy,m,22.986995208761122,2000-11-23,True,1,False,healthy
+1851,1084,healthy,m,20.958247775496236,2000-11-23,True,3,False,healthy
+1861,2104,Hyperfunktionelle Dysphonie,m,26.16016427104723,2000-11-27,True,3,False,Hyperfunktionelle Dysphonie
+1865,1094,healthy,w,48.35044490075291,2000-11-29,True,1,False,healthy
+1867,2108,Rekurrensparese,w,74.71321013004791,2000-12-06,True,1,False,Rekurrensparese
+1868,2109,Psychogene Dysphonie,w,48.68720054757016,2000-12-06,True,4,False,Psychogene Dysphonie
+1880,1105,healthy,w,20.01368925393566,2000-12-07,True,0,True,healthy
+1885,1110,healthy,w,19.761806981519506,2000-12-07,True,0,True,healthy
+1884,1109,healthy,w,20.372347707049965,2000-12-07,True,0,True,healthy
+1883,1108,healthy,w,21.37987679671458,2000-12-07,True,1,False,healthy
+1886,1111,healthy,w,20.021902806297057,2000-12-07,True,2,False,healthy
+1882,1107,healthy,m,26.102669404517453,2000-12-07,True,4,False,healthy
+1881,1106,healthy,w,19.638603696098563,2000-12-07,True,0,True,healthy
+1879,1104,healthy,w,23.20602327173169,2000-12-07,True,3,False,healthy
+1873,1098,healthy,w,20.008213552361397,2000-12-07,True,1,False,healthy
+1877,1102,healthy,m,20.870636550308006,2000-12-07,True,0,True,healthy
+1876,1101,healthy,m,22.754277891854894,2000-12-07,True,1,False,healthy
+1875,1100,healthy,w,20.10403832991102,2000-12-07,True,0,True,healthy
+1874,1099,healthy,w,20.917180013689254,2000-12-07,True,3,False,healthy
+1872,1097,healthy,w,19.88501026694045,2000-12-07,True,3,False,healthy
+1871,1096,healthy,m,23.731690622861056,2000-12-07,True,1,False,healthy
+1870,1095,healthy,w,25.675564681724847,2000-12-07,True,0,True,healthy
+1878,1103,healthy,w,19.83299110198494,2000-12-07,True,1,False,healthy
+1887,2111,Hyperfunktionelle Dysphonie,w,31.529089664613277,2000-12-13,True,3,False,Hyperfunktionelle Dysphonie
+1888,2112,Hyperfunktionelle Dysphonie,w,31.40041067761807,2000-12-13,True,3,False,Hyperfunktionelle Dysphonie
+1898,2121,Hyperfunktionelle Dysphonie,w,34.15195071868583,2000-12-20,True,2,False,Hyperfunktionelle Dysphonie
+1899,2123,Funktionelle Dysphonie,w,20.70362765229295,2000-12-20,True,2,False,Funktionelle Dysphonie
+1904,2127,Psychogene Dysphonie,m,58.58179329226557,2001-01-10,True,1,False,Psychogene Dysphonie
+1906,2129,Hyperfunktionelle Dysphonie,w,45.54688569472964,2001-01-10,True,4,False,Hyperfunktionelle Dysphonie
+1915,1112,healthy,w,29.73579739904175,2001-01-17,True,3,False,healthy
+1923,1120,healthy,m,27.964407939767284,2001-01-18,True,1,False,healthy
+1924,1121,healthy,w,23.928815879534564,2001-01-18,True,2,False,healthy
+1922,1119,healthy,w,41.776865160848736,2001-01-18,True,4,False,healthy
+1921,1118,healthy,m,21.152635181382614,2001-01-18,True,2,False,healthy
+1917,1114,healthy,m,21.921971252566735,2001-01-18,True,4,False,healthy
+1919,1116,healthy,m,23.318275154004105,2001-01-18,True,2,False,healthy
+1918,1115,healthy,m,26.633812457221083,2001-01-18,True,4,False,healthy
+1916,1113,healthy,w,21.39356605065024,2001-01-18,True,1,False,healthy
+1920,1117,healthy,w,20.788501026694046,2001-01-18,True,4,False,healthy
+1927,2138,Hyperfunktionelle Dysphonie,w,19.86858316221766,2001-01-24,True,2,False,Hyperfunktionelle Dysphonie
+1928,2142,Psychogene Dysphonie,w,35.61670088980151,2001-01-24,True,4,False,Psychogene Dysphonie
+1934,2145,Hyperfunktionelle Dysphonie,m,50.13278576317591,2001-01-31,True,1,False,Hyperfunktionelle Dysphonie
+1936,2147,Funktionelle Dysphonie,w,61.57426420260096,2001-01-31,True,0,True,Funktionelle Dysphonie
+1937,2148,Spasmodische Dysphonie,w,59.540041067761805,2001-01-31,False,3,False,Spasmodische Dysphonie
+1939,2150,Rekurrensparese,w,75.21423682409309,2001-02-07,True,1,False,Rekurrensparese
+1940,2152,Laryngitis,w,55.31553730321698,2001-02-07,True,4,False,Laryngitis
+1959,2169,Psychogene Dysphonie,w,41.16632443531827,2001-02-21,True,0,True,Psychogene Dysphonie
+1956,2166,healthy,m,60.3586584531143,2001-02-21,True,2,False,healthy
+1953,2163,Laryngitis,m,27.523613963039015,2001-02-21,True,2,False,Laryngitis
+1952,2161,Hyperfunktionelle Dysphonie,w,45.40999315537303,2001-02-21,True,0,True,Hyperfunktionelle Dysphonie
+1965,2175,Laryngitis,w,68.0930869267625,2001-03-07,True,4,False,Laryngitis
+1966,2176,Funktionelle Dysphonie,m,57.99041752224504,2001-03-07,True,3,False,Funktionelle Dysphonie
+1969,1524,healthy,w,63.9151266255989,2001-03-07,True,4,False,healthy
+1977,2188,Funktionelle Dysphonie,w,59.9151266255989,2001-03-14,True,4,False,Funktionelle Dysphonie
+1976,2187,Hyperfunktionelle Dysphonie,w,73.9356605065024,2001-03-14,True,2,False,Hyperfunktionelle Dysphonie
+1974,2184,healthy,m,63.85763175906913,2001-03-14,True,2,False,healthy
+1973,2183,Laryngitis,m,59.29637234770705,2001-03-14,True,3,False,Laryngitis
+1982,2192,Hyperfunktionelle Dysphonie,w,36.049281314168375,2001-03-21,True,1,False,Hyperfunktionelle Dysphonie
+1983,2193,Hyperfunktionelle Dysphonie,w,57.98494182067078,2001-03-21,True,1,False,Hyperfunktionelle Dysphonie
+1987,2197,Laryngitis,m,48.79397672826831,2001-03-28,True,3,False,Laryngitis
+1990,2201,Hyperfunktionelle Dysphonie,w,60.662559890485966,2001-03-28,True,1,False,Hyperfunktionelle Dysphonie
+2002,2211,Rekurrensparese,w,60.629705681040384,2001-04-04,True,3,False,Rekurrensparese
+2003,2212,Laryngitis,m,77.60985626283367,2001-04-04,True,1,False,Laryngitis
+2006,2215,Funktionelle Dysphonie,m,29.796030116358658,2001-05-02,True,3,False,Funktionelle Dysphonie
+2007,2216,Rekurrensparese,m,70.16563997262149,2001-05-02,True,3,False,Rekurrensparese
+2008,2217,Spasmodische Dysphonie,w,69.52498288843258,2001-05-02,False,4,False,Spasmodische Dysphonie
+2009,2219,Rekurrensparese,m,63.058179329226554,2001-05-02,True,1,False,Rekurrensparese
+2014,2222,Rekurrensparese,w,52.95003422313484,2001-05-09,True,3,False,Rekurrensparese
+2021,2228,Laryngitis,w,51.07460643394935,2001-05-16,True,0,True,Laryngitis
+2028,2236,Laryngitis,m,36.03832991101985,2001-05-23,True,2,False,Laryngitis
+2024,2233,Rekurrensparese,w,71.36481861738535,2001-05-23,True,0,True,Rekurrensparese
+2025,2234,Psychogene Dysphonie,w,60.06570841889117,2001-05-23,True,4,False,Psychogene Dysphonie
+2033,2242,Rekurrensparese,w,61.22108145106092,2001-05-30,True,2,False,Rekurrensparese
+2034,2225,Hyperfunktionelle Dysphonie,m,29.44284736481862,2001-05-30,True,0,True,Hyperfunktionelle Dysphonie
+2058,2247,Rekurrensparese,m,25.366187542778917,2001-06-06,True,3,False,Rekurrensparese
+2062,2251,Hyperfunktionelle Dysphonie,w,28.59958932238193,2001-06-13,True,2,False,Hyperfunktionelle Dysphonie
+2067,2256,Hyperfunktionelle Dysphonie,w,56.80219028062971,2001-07-25,True,2,False,Hyperfunktionelle Dysphonie
+2075,2267,Laryngitis,m,54.390143737166326,2001-08-01,True,3,False,Laryngitis
+2071,2263,Hyperfunktionelle Dysphonie,w,60.85968514715948,2001-08-01,True,0,True,Hyperfunktionelle Dysphonie
+2073,2265,Rekurrensparese,w,64.14236824093086,2001-08-01,True,2,False,Rekurrensparese
+2074,2266,Psychogene Dysphonie,w,62.69952087611225,2001-08-01,True,0,True,Psychogene Dysphonie
+2079,2272,Laryngitis,w,26.275154004106778,2001-08-08,True,3,False,Laryngitis
+2080,2269,Hyperfunktionelle Dysphonie,w,44.309377138945926,2001-08-08,True,0,True,Hyperfunktionelle Dysphonie
+2081,2268,Hyperfunktionelle Dysphonie,m,28.027378507871322,2001-08-08,True,2,False,Hyperfunktionelle Dysphonie
+2084,2025,healthy,w,19.77549623545517,2001-08-22,True,3,False,healthy
+2086,2275,Rekurrensparese,w,75.60027378507871,2001-08-22,True,4,False,Rekurrensparese
+2090,2279,Hyperfunktionelle Dysphonie,w,41.84804928131417,2001-08-22,True,0,True,Hyperfunktionelle Dysphonie
+2085,2276,Psychogene Dysphonie,w,38.59548254620123,2001-08-22,True,3,False,Psychogene Dysphonie
+2097,2283,Laryngitis,w,30.70773442847365,2001-08-29,True,1,False,Laryngitis
+2100,2289,Rekurrensparese,m,43.19233401779603,2001-09-05,True,2,False,Rekurrensparese
+2101,2290,Laryngitis,m,41.74948665297741,2001-09-05,True,4,False,Laryngitis
+2102,2291,Hyperfunktionelle Dysphonie,w,54.32169746748802,2001-09-05,True,2,False,Hyperfunktionelle Dysphonie
+2110,2299,Laryngitis,w,77.6290212183436,2001-09-12,True,2,False,Laryngitis
+2108,2297,healthy,w,59.81108829568789,2001-09-12,True,0,True,healthy
+2105,2294,Hyperfunktionelle Dysphonie,w,54.913073237508556,2001-09-12,True,1,False,Hyperfunktionelle Dysphonie
+2114,2304,Hyperfunktionelle Dysphonie,w,38.59822039698837,2001-09-19,True,3,False,Hyperfunktionelle Dysphonie
+2115,2305,Rekurrensparese,w,66.28884325804243,2001-09-19,True,3,False,Rekurrensparese
+2128,2317,Laryngitis,w,63.044490075290895,2001-09-26,True,3,False,Laryngitis
+2120,1307,Laryngitis,m,66.55167693360711,2001-09-26,True,1,False,Laryngitis
+2121,2310,Hyperfunktionelle Dysphonie,w,69.02669404517454,2001-09-26,True,4,False,Hyperfunktionelle Dysphonie
+2122,2311,Hyperfunktionelle Dysphonie,w,59.86858316221766,2001-09-26,True,2,False,Hyperfunktionelle Dysphonie
+2124,2313,Hyperfunktionelle Dysphonie,w,64.09582477754962,2001-09-26,True,2,False,Hyperfunktionelle Dysphonie
+2126,2315,Laryngitis,m,65.30869267624914,2001-09-26,True,1,False,Laryngitis
+2134,2323,Psychogene Dysphonie,w,27.446954140999317,2001-10-17,True,1,False,Psychogene Dysphonie
+2135,2324,Hyperfunktionelle Dysphonie,m,63.520876112251884,2001-10-17,True,2,False,Hyperfunktionelle Dysphonie
+2138,2327,Hyperfunktionelle Dysphonie,w,61.18001368925393,2001-10-24,True,4,False,Hyperfunktionelle Dysphonie
+2139,2328,Hyperfunktionelle Dysphonie,w,48.60780287474333,2001-10-24,True,1,False,Hyperfunktionelle Dysphonie
+2142,2331,healthy,m,45.42094455852156,2001-10-24,True,4,False,healthy
+2148,2345,Rekurrensparese,m,23.422313483915126,2001-11-14,True,1,False,Rekurrensparese
+2152,2349,Rekurrensparese,m,51.356605065023956,2001-11-21,True,4,False,Rekurrensparese
+2153,2350,Rekurrensparese,w,52.79123887748118,2001-11-21,True,0,True,Rekurrensparese
+2156,2353,Laryngitis,m,33.3388090349076,2001-11-21,True,4,False,Laryngitis
+2160,2357,Rekurrensparese,w,40.41889117043121,2001-11-21,True,3,False,Rekurrensparese
+2186,2120,Hyperfunktionelle Dysphonie,m,32.09582477754962,2001-12-05,True,4,False,Hyperfunktionelle Dysphonie
+2185,2362,Hyperfunktionelle Dysphonie,m,61.83709787816564,2001-12-05,True,1,False,Hyperfunktionelle Dysphonie
+2182,2359,Rekurrensparese,m,70.31348391512662,2001-12-05,True,0,True,Rekurrensparese
+2184,2361,Hyperfunktionelle Dysphonie,w,18.190280629705683,2001-12-05,True,2,False,Hyperfunktionelle Dysphonie
+2191,2368,Laryngitis,m,38.913073237508556,2001-12-12,True,2,False,Laryngitis
+2192,2369,Rekurrensparese,m,76.78028747433265,2001-12-12,True,0,True,Rekurrensparese
+2208,1180,healthy,w,19.967145790554415,2001-12-13,True,0,True,healthy
+2210,1182,healthy,w,20.251882272416154,2001-12-13,True,2,False,healthy
+2209,1181,healthy,w,32.37234770704997,2001-12-13,True,2,False,healthy
+2207,1179,healthy,w,19.394934976043807,2001-12-13,True,4,False,healthy
+2204,1176,healthy,w,18.132785763175907,2001-12-13,True,2,False,healthy
+2205,1177,healthy,w,19.482546201232033,2001-12-13,True,2,False,healthy
+2203,1175,healthy,w,26.76249144421629,2001-12-13,True,0,True,healthy
+2206,1178,healthy,w,26.146475017111566,2001-12-13,True,0,True,healthy
+2213,2261,Psychogene Dysphonie,m,48.610540725530456,2001-12-19,True,3,False,Psychogene Dysphonie
+2215,2376,Hyperfunktionelle Dysphonie,w,34.91033538672142,2001-12-19,True,0,True,Hyperfunktionelle Dysphonie
+2216,2377,Rekurrensparese,w,36.106776180698155,2001-12-19,True,3,False,Rekurrensparese
+2218,2379,Rekurrensparese,w,52.90622861054072,2002-01-02,True,1,False,Rekurrensparese
+2219,2380,Laryngitis,m,62.53798767967146,2002-01-02,True,0,True,Laryngitis
+2221,2383,Hyperfunktionelle Dysphonie,w,29.05407255304586,2002-01-02,True,1,False,Hyperfunktionelle Dysphonie
+2224,2385,Hyperfunktionelle Dysphonie,w,27.23340177960301,2002-01-02,True,1,False,Hyperfunktionelle Dysphonie
+2225,2386,Hyperfunktionelle Dysphonie,w,50.587268993839835,2002-01-02,True,1,False,Hyperfunktionelle Dysphonie
+2231,2393,Funktionelle Dysphonie,m,37.02395619438741,2002-01-09,True,0,True,Funktionelle Dysphonie
+2230,2392,Hyperfunktionelle Dysphonie,m,53.333333333333336,2002-01-09,True,0,True,Hyperfunktionelle Dysphonie
+2232,2389,Hyperfunktionelle Dysphonie,m,52.02190280629706,2002-01-09,True,0,True,Hyperfunktionelle Dysphonie
+2228,2390,Hyperfunktionelle Dysphonie,w,36.75564681724846,2002-01-09,True,0,True,Hyperfunktionelle Dysphonie
+2229,2391,Hyperfunktionelle Dysphonie,w,24.292950034223136,2002-01-09,True,1,False,Hyperfunktionelle Dysphonie
+2233,2395,Hyperfunktionelle Dysphonie,m,35.57563312799452,2002-01-16,True,4,False,Hyperfunktionelle Dysphonie
+2235,2396,Rekurrensparese,m,58.38740588637919,2002-01-16,True,4,False,Rekurrensparese
+2237,2397,Rekurrensparese,w,45.67008898015058,2002-01-16,True,4,False,Rekurrensparese
+2239,2400,Hyperfunktionelle Dysphonie,m,51.969883641341546,2002-01-16,True,3,False,Hyperfunktionelle Dysphonie
+2240,2401,Hyperfunktionelle Dysphonie,m,47.520876112251884,2002-01-16,True,1,False,Hyperfunktionelle Dysphonie
+2247,2408,Rekurrensparese,w,48.61875427789185,2002-01-23,True,1,False,Rekurrensparese
+2245,2406,Hyperfunktionelle Dysphonie,w,62.110882956878854,2002-01-23,True,4,False,Hyperfunktionelle Dysphonie
+2242,2403,Laryngitis,w,35.644079397672826,2002-01-23,True,1,False,Laryngitis
+2244,2405,healthy,m,66.24503764544832,2002-01-23,True,0,True,healthy
+2258,1193,healthy,w,21.36892539356605,2002-01-25,True,3,False,healthy
+2263,1198,healthy,w,19.71252566735113,2002-01-25,True,3,False,healthy
+2262,1197,healthy,m,21.256673511293634,2002-01-25,True,1,False,healthy
+2261,1196,healthy,w,20.186173853524984,2002-01-25,True,0,True,healthy
+2260,1195,healthy,w,19.969883641341546,2002-01-25,True,4,False,healthy
+2259,1194,healthy,w,20.514715947980836,2002-01-25,True,2,False,healthy
+2264,1199,healthy,w,21.43463381245722,2002-01-25,True,3,False,healthy
+2257,1192,healthy,w,19.51813826146475,2002-01-25,True,2,False,healthy
+2253,1188,healthy,w,19.718001368925393,2002-01-25,True,4,False,healthy
+2255,1190,healthy,w,20.396988364134156,2002-01-25,True,3,False,healthy
+2254,1189,healthy,w,21.462012320328544,2002-01-25,True,4,False,healthy
+2252,1187,healthy,w,30.743326488706366,2002-01-25,True,2,False,healthy
+2251,1186,healthy,m,20.607802874743328,2002-01-25,True,0,True,healthy
+2250,1185,healthy,w,29.256673511293634,2002-01-25,True,1,False,healthy
+2249,1184,healthy,m,24.62422997946612,2002-01-25,True,3,False,healthy
+2248,1183,healthy,w,22.954140999315538,2002-01-25,True,2,False,healthy
+2256,1191,healthy,w,19.600273785078713,2002-01-25,True,1,False,healthy
+2265,2409,Funktionelle Dysphonie,m,68.14236824093086,2002-01-30,True,1,False,Funktionelle Dysphonie
+2267,2411,Funktionelle Dysphonie,w,65.55783709787816,2002-01-30,True,4,False,Funktionelle Dysphonie
+2275,2419,Psychogene Dysphonie,w,50.85010266940452,2002-02-06,True,3,False,Psychogene Dysphonie
+2270,2414,Hyperfunktionelle Dysphonie,m,45.36344969199179,2002-02-06,True,3,False,Hyperfunktionelle Dysphonie
+2272,2416,Hyperfunktionelle Dysphonie,w,28.06570841889117,2002-02-06,True,2,False,Hyperfunktionelle Dysphonie
+2273,2417,Spasmodische Dysphonie,m,35.02258726899384,2002-02-06,False,1,False,Spasmodische Dysphonie
+2274,2418,Rekurrensparese,w,47.58110882956879,2002-02-06,True,2,False,Rekurrensparese
+2285,1207,healthy,w,32.24640657084189,2002-02-08,True,1,False,healthy
+2284,1206,healthy,w,20.514715947980836,2002-02-08,True,4,False,healthy
+2286,1208,healthy,w,20.58590006844627,2002-02-08,True,3,False,healthy
+2282,1204,healthy,w,19.745379876796715,2002-02-08,True,1,False,healthy
+2283,1205,healthy,w,21.32785763175907,2002-02-08,True,4,False,healthy
+2281,1203,healthy,w,21.201916495550993,2002-02-08,True,0,True,healthy
+2280,1202,healthy,w,22.581793292265573,2002-02-08,True,2,False,healthy
+2279,1201,healthy,w,20.164271047227928,2002-02-08,True,1,False,healthy
+2278,1200,healthy,w,47.20602327173169,2002-02-08,True,1,False,healthy
+2288,2422,Hyperfunktionelle Dysphonie,w,49.3305954825462,2002-02-20,True,0,True,Hyperfunktionelle Dysphonie
+2290,2424,Funktionelle Dysphonie,w,47.26899383983573,2002-02-20,True,3,False,Funktionelle Dysphonie
+2301,2435,Laryngitis,m,47.15400410677618,2002-02-27,True,3,False,Laryngitis
+2297,2431,Funktionelle Dysphonie,w,53.79603011635866,2002-02-27,True,4,False,Funktionelle Dysphonie
+2298,2432,Hyperfunktionelle Dysphonie,w,52.92539356605065,2002-02-27,True,3,False,Hyperfunktionelle Dysphonie
+2292,2426,Hyperfunktionelle Dysphonie,w,35.69883641341547,2002-02-27,True,4,False,Hyperfunktionelle Dysphonie
+2305,2439,Laryngitis,m,66.91854893908283,2002-03-06,True,2,False,Laryngitis
+2307,2441,Hyperfunktionelle Dysphonie,w,75.95071868583162,2002-03-06,True,3,False,Hyperfunktionelle Dysphonie
+2308,2442,Funktionelle Dysphonie,w,35.75906913073238,2002-03-06,True,0,True,Funktionelle Dysphonie
+2313,2448,Funktionelle Dysphonie,m,33.17453798767967,2002-03-06,True,1,False,Funktionelle Dysphonie
+2314,2447,Funktionelle Dysphonie,m,56.65434633812457,2002-03-06,True,0,True,Funktionelle Dysphonie
+2321,2455,Laryngitis,m,60.84325804243669,2002-03-13,True,0,True,Laryngitis
+2318,2452,Funktionelle Dysphonie,m,61.28405201916495,2002-03-13,True,3,False,Funktionelle Dysphonie
+2316,2450,Psychogene Dysphonie,m,63.6413415468857,2002-03-13,True,4,False,Psychogene Dysphonie
+2315,2449,Laryngitis,w,69.33607118412047,2002-03-13,True,4,False,Laryngitis
+2327,2461,Funktionelle Dysphonie,m,60.55304585900068,2002-04-24,True,3,False,Funktionelle Dysphonie
+2328,2462,Laryngitis,m,64.5886379192334,2002-04-24,True,0,True,Laryngitis
+2331,2465,Hyperfunktionelle Dysphonie,w,23.920602327173167,2002-04-24,True,0,True,Hyperfunktionelle Dysphonie
+2339,2473,Psychogene Dysphonie,m,58.04791238877481,2002-05-08,True,2,False,Psychogene Dysphonie
+2340,2474,Funktionelle Dysphonie,m,54.96235455167693,2002-05-08,True,2,False,Funktionelle Dysphonie
+2337,2471,Psychogene Dysphonie,m,61.38261464750171,2002-05-08,True,1,False,Psychogene Dysphonie
+2338,2472,Hyperfunktionelle Dysphonie,w,24.418891170431213,2002-05-08,True,4,False,Hyperfunktionelle Dysphonie
+2341,2246,Rekurrensparese,m,26.926762491444215,2002-05-15,True,2,False,Rekurrensparese
+2342,2476,Rekurrensparese,m,65.59890485968515,2002-05-15,True,2,False,Rekurrensparese
+2346,2480,Rekurrensparese,m,46.431211498973305,2002-05-15,True,1,False,Rekurrensparese
+2351,1931,Laryngitis,m,59.20876112251882,2002-05-22,True,0,True,Laryngitis
+2357,2491,Funktionelle Dysphonie,w,41.53867214236824,2002-06-12,True,3,False,Funktionelle Dysphonie
+2359,2493,Funktionelle Dysphonie,w,49.86721423682409,2002-06-12,True,2,False,Funktionelle Dysphonie
+2367,2497,Funktionelle Dysphonie,w,74.16837782340862,2002-06-19,True,2,False,Funktionelle Dysphonie
+2365,2500,Funktionelle Dysphonie,m,49.229295003422315,2002-06-19,True,1,False,Funktionelle Dysphonie
+2372,2506,Psychogene Dysphonie,w,67.73169062286105,2002-07-03,True,4,False,Psychogene Dysphonie
+2374,2508,Hyperfunktionelle Dysphonie,w,40.380561259411365,2002-08-07,True,1,False,Hyperfunktionelle Dysphonie
+2382,2258,Funktionelle Dysphonie,m,52.36139630390144,2002-08-14,True,2,False,Funktionelle Dysphonie
+2393,2527,Rekurrensparese,m,63.78370978781656,2002-08-21,True,0,True,Rekurrensparese
+2394,2528,Rekurrensparese,w,72.38603696098562,2002-08-21,True,0,True,Rekurrensparese
+2398,2532,Hyperfunktionelle Dysphonie,w,94.70773442847364,2002-09-04,True,1,False,Hyperfunktionelle Dysphonie
+2399,2533,Hyperfunktionelle Dysphonie,w,31.186858316221766,2002-09-04,True,4,False,Hyperfunktionelle Dysphonie
+2404,2538,Laryngitis,m,52.58316221765914,2002-09-04,True,1,False,Laryngitis
+2408,2542,Rekurrensparese,m,64.77481177275838,2002-09-18,True,1,False,Rekurrensparese
+2410,2484,Funktionelle Dysphonie,w,34.502395619438744,2002-09-18,True,0,True,Funktionelle Dysphonie
+2414,2548,Rekurrensparese,w,48.76386036960986,2002-09-18,True,0,True,Rekurrensparese
+2420,2554,Hyperfunktionelle Dysphonie,m,36.106776180698155,2002-09-25,True,2,False,Hyperfunktionelle Dysphonie
+2419,2553,Funktionelle Dysphonie,m,65.62354551676934,2002-09-25,True,1,False,Funktionelle Dysphonie
+2418,2552,Rekurrensparese,m,59.98904859685147,2002-09-25,True,1,False,Rekurrensparese
+2417,2550,Funktionelle Dysphonie,m,63.0362765229295,2002-09-25,True,1,False,Funktionelle Dysphonie
+2424,2558,Laryngitis,m,50.18754277891855,2002-10-02,True,1,False,Laryngitis
+2425,2559,Hyperfunktionelle Dysphonie,w,35.0362765229295,2002-10-02,True,3,False,Hyperfunktionelle Dysphonie
+2427,2561,Funktionelle Dysphonie,w,62.261464750171115,2002-10-02,True,1,False,Funktionelle Dysphonie
+2429,2563,Funktionelle Dysphonie,m,20.851471594798085,2002-10-02,True,4,False,Funktionelle Dysphonie
+2435,2569,Laryngitis,m,56.355920602327174,2002-10-30,True,0,True,Laryngitis
+2432,2525,Funktionelle Dysphonie,w,66.34360027378509,2002-10-30,True,3,False,Funktionelle Dysphonie
+2438,2483,Hyperfunktionelle Dysphonie,m,48.446269678302535,2002-11-06,True,3,False,Hyperfunktionelle Dysphonie
+2441,2575,Psychogene Dysphonie,w,58.496919917864474,2002-11-06,True,1,False,Psychogene Dysphonie
+2445,2579,Funktionelle Dysphonie,w,53.13620807665982,2002-11-13,True,0,True,Funktionelle Dysphonie
+2442,2521,Funktionelle Dysphonie,m,32.58316221765914,2002-11-13,True,4,False,Funktionelle Dysphonie
+2443,2577,Laryngitis,m,50.12183436002738,2002-11-13,True,4,False,Laryngitis
+2444,2578,Funktionelle Dysphonie,m,71.61943874058863,2002-11-13,True,0,True,Funktionelle Dysphonie
+2446,2580,Funktionelle Dysphonie,w,63.04175222450377,2002-11-13,True,1,False,Funktionelle Dysphonie
+2450,2584,Rekurrensparese,m,49.98220396988364,2002-11-20,True,4,False,Rekurrensparese
+2449,2583,Hyperfunktionelle Dysphonie,w,65.62354551676934,2002-11-20,True,0,True,Hyperfunktionelle Dysphonie
+2448,2582,Funktionelle Dysphonie,w,57.23477070499658,2002-11-20,True,1,False,Funktionelle Dysphonie
+2447,2581,Hyperfunktionelle Dysphonie,w,52.2217659137577,2002-11-20,True,2,False,Hyperfunktionelle Dysphonie
+2452,2586,Psychogene Dysphonie,w,55.800136892539356,2002-12-04,True,3,False,Psychogene Dysphonie
+2454,2588,Hyperfunktionelle Dysphonie,m,64.86789869952088,2002-12-04,True,0,True,Hyperfunktionelle Dysphonie
+2457,2591,Funktionelle Dysphonie,w,61.01300479123888,2002-12-04,True,0,True,Funktionelle Dysphonie
+2459,2593,Funktionelle Dysphonie,w,56.681724845995895,2002-12-11,True,3,False,Funktionelle Dysphonie
+2460,2594,Rekurrensparese,w,57.700205338809035,2003-01-08,True,3,False,Rekurrensparese
+2462,2596,healthy,w,30.573579739904176,2003-01-08,True,3,False,healthy
+2466,2600,Hyperfunktionelle Dysphonie,w,45.158110882956876,2003-01-15,True,1,False,Hyperfunktionelle Dysphonie
+2465,2599,Rekurrensparese,w,50.47501711156742,2003-01-15,True,4,False,Rekurrensparese
+2464,2598,Rekurrensparese,w,74.16563997262149,2003-01-15,True,0,True,Rekurrensparese
+2463,2597,Hyperfunktionelle Dysphonie,m,38.76249144421629,2003-01-15,True,4,False,Hyperfunktionelle Dysphonie
+2471,2605,Hyperfunktionelle Dysphonie,w,47.26899383983573,2003-02-05,True,3,False,Hyperfunktionelle Dysphonie
+2476,2610,Rekurrensparese,w,54.06707734428473,2003-02-12,True,2,False,Rekurrensparese
+2478,2612,healthy,m,55.35386721423682,2003-02-19,True,0,True,healthy
+2479,2613,Hyperfunktionelle Dysphonie,w,46.97330595482546,2003-02-19,True,1,False,Hyperfunktionelle Dysphonie
+2480,2614,Hyperfunktionelle Dysphonie,w,46.8145106091718,2003-02-19,True,4,False,Hyperfunktionelle Dysphonie
+2481,2615,Funktionelle Dysphonie,m,62.67488021902806,2003-03-05,True,4,False,Funktionelle Dysphonie
+2489,2623,Psychogene Dysphonie,m,55.17864476386037,2003-06-04,True,2,False,Psychogene Dysphonie
+2491,2001,Rekurrensparese,w,64.93634496919918,2003-06-04,True,1,False,Rekurrensparese
+2492,2626,Hyperfunktionelle Dysphonie,m,34.20123203285421,2003-06-11,True,0,True,Hyperfunktionelle Dysphonie
+2493,2627,Rekurrensparese,w,62.365503080082135,2003-06-11,True,0,True,Rekurrensparese
+2496,2630,Rekurrensparese,w,61.27310061601643,2003-06-11,True,1,False,Rekurrensparese
+2501,2635,Rekurrensparese,w,46.757015742642025,2003-07-09,True,3,False,Rekurrensparese
+2497,2631,Funktionelle Dysphonie,m,28.45448323066393,2003-07-09,True,2,False,Funktionelle Dysphonie
+2499,2633,Funktionelle Dysphonie,w,49.86173853524983,2003-07-09,True,3,False,Funktionelle Dysphonie
+2502,2636,Funktionelle Dysphonie,w,56.90896646132786,2003-07-09,True,3,False,Funktionelle Dysphonie
+2504,2467,Funktionelle Dysphonie,w,32.550308008213555,2003-07-16,True,4,False,Funktionelle Dysphonie
+2505,2639,Funktionelle Dysphonie,w,48.580424366872,2003-07-16,True,2,False,Funktionelle Dysphonie
+2506,2640,Funktionelle Dysphonie,m,66.20396988364134,2003-07-16,True,0,True,Funktionelle Dysphonie
+2507,2641,Rekurrensparese,w,38.02053388090349,2003-07-16,True,2,False,Rekurrensparese
+2508,2642,Rekurrensparese,m,48.65434633812457,2003-10-29,True,2,False,Rekurrensparese
+2516,2650,Laryngitis,w,54.362765229295,2003-11-05,True,3,False,Laryngitis
+2514,2648,Laryngitis,w,49.44832306639288,2003-11-05,True,4,False,Laryngitis
+2511,2645,Laryngitis,m,54.36824093086927,2003-11-05,True,3,False,Laryngitis
+2510,2644,Laryngitis,w,39.90417522245038,2003-11-05,True,0,True,Laryngitis
+2520,2654,Psychogene Dysphonie,m,55.49623545516769,2003-11-12,True,0,True,Psychogene Dysphonie
+2523,2657,Hyperfunktionelle Dysphonie,w,66.91307323750856,2003-11-12,True,3,False,Hyperfunktionelle Dysphonie
+2524,2658,Funktionelle Dysphonie,m,40.75290896646133,2003-11-19,True,2,False,Funktionelle Dysphonie
+2525,2659,Laryngitis,m,70.46954140999316,2003-11-19,True,3,False,Laryngitis
+2527,2661,Rekurrensparese,m,60.766598220396986,2003-11-19,True,2,False,Rekurrensparese
+2532,2666,healthy,w,19.509924709103355,2003-11-26,True,4,False,healthy
+2533,2336,Psychogene Dysphonie,w,63.813826146475016,2003-11-26,True,2,False,Psychogene Dysphonie
+2534,2668,Psychogene Dysphonie,w,62.42573579739904,2003-11-26,True,0,True,Psychogene Dysphonie
+2535,2669,Psychogene Dysphonie,w,64.18069815195072,2003-11-26,True,3,False,Psychogene Dysphonie
+2538,2672,Rekurrensparese,w,46.379192334017795,2003-11-26,True,1,False,Rekurrensparese
+2539,2673,Rekurrensparese,m,70.6009582477755,2003-11-26,True,0,True,Rekurrensparese
+2540,2674,Hyperfunktionelle Dysphonie,w,56.48459958932238,2003-11-26,True,2,False,Hyperfunktionelle Dysphonie
+2545,2679,Hyperfunktionelle Dysphonie,w,66.32443531827515,2003-12-03,True,0,True,Hyperfunktionelle Dysphonie
+2546,2680,Hyperfunktionelle Dysphonie,w,57.58521560574949,2003-12-03,True,4,False,Hyperfunktionelle Dysphonie
+2541,2675,Laryngitis,m,62.92402464065709,2003-12-03,True,0,True,Laryngitis
+2542,2676,Laryngitis,m,54.6694045174538,2003-12-03,True,2,False,Laryngitis
+2553,2687,Hyperfunktionelle Dysphonie,w,42.98973305954826,2003-12-17,True,1,False,Hyperfunktionelle Dysphonie
+2555,2691,Laryngitis,m,52.41067761806981,2003-12-17,True,1,False,Laryngitis
+2556,2689,Laryngitis,m,63.77275838466804,2003-12-17,True,0,True,Laryngitis
+2560,2694,Spasmodische Dysphonie,w,71.54277891854893,2003-12-17,False,0,True,Spasmodische Dysphonie
+2565,2699,Rekurrensparese,w,66.46132785763176,2004-01-07,True,2,False,Rekurrensparese
+2563,2697,Rekurrensparese,w,62.30800821355236,2004-01-07,True,4,False,Rekurrensparese
+2561,2695,healthy,w,50.940451745379875,2004-01-07,True,1,False,healthy
+2562,2696,Rekurrensparese,w,66.95687885010267,2004-01-07,True,4,False,Rekurrensparese
+2567,2701,Laryngitis,m,70.1327857631759,2004-03-03,True,3,False,Laryngitis
+2570,2704,Rekurrensparese,m,54.10814510609172,2004-03-03,True,3,False,Rekurrensparese
+2572,2706,Hyperfunktionelle Dysphonie,m,38.87200547570158,2004-03-10,True,3,False,Hyperfunktionelle Dysphonie
+2574,2708,Laryngitis,m,69.66735112936345,2004-03-10,True,3,False,Laryngitis
+2578,2712,Laryngitis,w,44.34770704996578,2004-03-17,True,1,False,Laryngitis
+2581,2715,Rekurrensparese,w,41.19917864476386,2004-03-17,True,3,False,Rekurrensparese
+2582,2716,Laryngitis,m,62.28336755646817,2004-03-24,True,1,False,Laryngitis
+2585,2719,Laryngitis,m,62.496919917864474,2004-03-31,True,4,False,Laryngitis
+2589,2723,Hyperfunktionelle Dysphonie,w,21.930184804928132,2004-04-21,True,0,True,Hyperfunktionelle Dysphonie
+2590,2724,Hyperfunktionelle Dysphonie,w,24.632443531827516,2004-04-21,True,4,False,Hyperfunktionelle Dysphonie
+2588,2722,Laryngitis,w,45.38809034907597,2004-04-21,True,0,True,Laryngitis
+2591,2725,Hyperfunktionelle Dysphonie,w,41.45653661875428,2004-04-21,True,1,False,Hyperfunktionelle Dysphonie
+2601,2727,Funktionelle Dysphonie,w,64.65982203969884,2004-05-05,True,1,False,Funktionelle Dysphonie
+2600,2726,Laryngitis,m,43.36208076659822,2004-05-05,True,1,False,Laryngitis
+2604,2730,Hyperfunktionelle Dysphonie,w,40.95277207392197,2004-05-12,True,0,True,Hyperfunktionelle Dysphonie
+2605,2731,Laryngitis,m,59.605749486652975,2004-05-12,True,1,False,Laryngitis
+2602,2728,Laryngitis,w,60.64065708418891,2004-05-12,True,2,False,Laryngitis
+2603,2729,Hyperfunktionelle Dysphonie,w,21.201916495550993,2004-05-12,True,0,True,Hyperfunktionelle Dysphonie
+2610,2736,Laryngitis,w,73.69199178644764,2004-06-16,True,0,True,Laryngitis

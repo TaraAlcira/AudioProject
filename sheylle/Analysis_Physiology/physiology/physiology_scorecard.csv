@@ -1,0 +1,63 @@
+group,reference,feature,predicted,reason,sex,n_group,n_ref,d,ci_low,ci_high,verdict
+Laryngitis,healthy,a_n__jitter_local,↑,swollen folds vibrate irregularly,w,45,36,0.558,0.111,1.004,confirmed
+Laryngitis,healthy,a_n__jitter_local,↑,swollen folds vibrate irregularly,m,70,58,0.426,0.074,0.778,confirmed
+Laryngitis,healthy,a_n__shimmer_local,↑,swollen folds vibrate irregularly,w,45,36,0.739,0.286,1.192,confirmed
+Laryngitis,healthy,a_n__shimmer_local,↑,swollen folds vibrate irregularly,m,70,58,0.631,0.275,0.988,confirmed
+Laryngitis,healthy,a_n__hnr_db,↓,irregular vibration adds noise,w,45,36,-0.918,-1.379,-0.458,confirmed
+Laryngitis,healthy,a_n__hnr_db,↓,irregular vibration adds noise,m,70,58,-0.723,-1.083,-0.364,confirmed
+Laryngitis,healthy,phrase__cpp_voiced_mean,↓,less clear harmonic structure,w,45,36,-0.794,-1.249,-0.339,confirmed
+Laryngitis,healthy,phrase__cpp_voiced_mean,↓,less clear harmonic structure,m,70,58,-0.867,-1.231,-0.503,confirmed
+Laryngitis,healthy,a_n__f0_mean,↓,heavier (oedematous) folds vibrate slower,w,45,36,-0.475,-0.919,-0.031,confirmed
+Laryngitis,healthy,a_n__f0_mean,↓,heavier (oedematous) folds vibrate slower,m,70,58,-0.176,-0.525,0.172,not found
+Laryngitis,healthy,a_n__lh_ratio_db_mean,↓,more high-frequency noise,w,45,36,-0.351,-0.792,0.091,not found
+Laryngitis,healthy,a_n__lh_ratio_db_mean,↓,more high-frequency noise,m,70,58,-0.623,-0.979,-0.266,confirmed
+Laryngitis,healthy,a_n__egg_shape_irreg,↑,contact pattern changes cycle to cycle,w,45,36,0.204,-0.235,0.644,not found
+Laryngitis,healthy,a_n__egg_shape_irreg,↑,contact pattern changes cycle to cycle,m,70,58,0.709,0.35,1.067,confirmed
+Rekurrensparese,healthy,a_n__egg_cq_mean,↓,paralysed fold: incomplete closure,w,100,36,0.509,0.123,0.895,opposite
+Rekurrensparese,healthy,a_n__egg_cq_mean,↓,paralysed fold: incomplete closure,m,51,58,0.578,0.194,0.962,opposite
+Rekurrensparese,healthy,a_n__h1_h2_db,↑,incomplete closure -> breathy,w,100,36,0.184,-0.198,0.565,not found
+Rekurrensparese,healthy,a_n__h1_h2_db,↑,incomplete closure -> breathy,m,51,58,-0.057,-0.433,0.319,not found
+Rekurrensparese,healthy,a_n__alpha_ratio_db,↓,breathy: steeper spectral tilt,w,100,36,0.28,-0.103,0.662,not found
+Rekurrensparese,healthy,a_n__alpha_ratio_db,↓,breathy: steeper spectral tilt,m,51,58,-0.068,-0.445,0.308,not found
+Rekurrensparese,healthy,a_n__hnr_db,↓,air leak adds noise,w,100,36,-0.911,-1.307,-0.515,confirmed
+Rekurrensparese,healthy,a_n__hnr_db,↓,air leak adds noise,m,51,58,-1.351,-1.768,-0.934,confirmed
+Rekurrensparese,healthy,a_n__cpp_voiced_mean,↓,air leak adds noise,w,100,36,-0.928,-1.325,-0.532,confirmed
+Rekurrensparese,healthy,a_n__cpp_voiced_mean,↓,air leak adds noise,m,51,58,-1.355,-1.772,-0.938,confirmed
+Rekurrensparese,healthy,a_lhl__f0_range_st,↓,less control of fold tension -> smaller range,w,98,36,0.208,-0.175,0.591,not found
+Rekurrensparese,healthy,a_lhl__f0_range_st,↓,less control of fold tension -> smaller range,m,49,58,0.173,-0.208,0.554,not found
+Rekurrensparese,healthy,a_h__f0_mean,↓,cannot stretch the paralysed fold for high pitch,w,96,36,-0.016,-0.399,0.367,not found
+Rekurrensparese,healthy,a_h__f0_mean,↓,cannot stretch the paralysed fold for high pitch,m,49,58,0.09,-0.291,0.47,not found
+Rekurrensparese,healthy,phrase__voice_breaks_pct,↑,weak closure -> voicing drops out,w,100,36,0.119,-0.262,0.5,not found
+Rekurrensparese,healthy,phrase__voice_breaks_pct,↑,weak closure -> voicing drops out,m,51,58,0.579,0.195,0.963,confirmed
+Hyperfunktionelle Dysphonie,healthy,a_n__egg_cq_mean,↑,pressed voice: folds squeezed together longer,w,111,36,0.272,-0.106,0.649,not found
+Hyperfunktionelle Dysphonie,healthy,a_n__egg_cq_mean,↑,pressed voice: folds squeezed together longer,m,39,58,-0.637,-1.053,-0.221,opposite
+Hyperfunktionelle Dysphonie,healthy,a_n__h1_h2_db,↓,pressed voice: weak fundamental,w,111,36,0.029,-0.347,0.405,not found
+Hyperfunktionelle Dysphonie,healthy,a_n__h1_h2_db,↓,pressed voice: weak fundamental,m,39,58,0.259,-0.148,0.667,not found
+Hyperfunktionelle Dysphonie,healthy,a_n__alpha_ratio_db,↑,pressed voice: flatter spectral tilt,w,111,36,0.061,-0.315,0.437,not found
+Hyperfunktionelle Dysphonie,healthy,a_n__alpha_ratio_db,↑,pressed voice: flatter spectral tilt,m,39,58,-0.24,-0.647,0.167,not found
+Hyperfunktionelle Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,w,111,36,0.246,-0.131,0.622,confirmed
+Hyperfunktionelle Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,m,39,58,0.313,-0.096,0.721,unclear
+Funktionelle Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,w,46,36,0.348,-0.092,0.787,unclear
+Funktionelle Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,m,29,58,0.316,-0.132,0.765,unclear
+Funktionelle Dysphonie,healthy,a_n__shimmer_local,≈,no structural lesion,w,46,36,0.302,-0.136,0.741,unclear
+Funktionelle Dysphonie,healthy,a_n__shimmer_local,≈,no structural lesion,m,29,58,0.351,-0.097,0.8,unclear
+Funktionelle Dysphonie,healthy,x__inconsistency_adj,↑,functional problem varies between tasks,w,46,36,0.189,-0.248,0.626,not found
+Funktionelle Dysphonie,healthy,x__inconsistency_adj,↑,functional problem varies between tasks,m,29,58,0.209,-0.238,0.656,not found
+Psychogene Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,w,30,36,0.166,-0.319,0.651,confirmed
+Psychogene Dysphonie,healthy,a_n__jitter_local,≈,no structural lesion,m,15,58,0.177,-0.391,0.746,confirmed
+Psychogene Dysphonie,healthy,x__inconsistency_adj,↑,voice varies with task / situation,w,30,36,0.196,-0.289,0.682,not found
+Psychogene Dysphonie,healthy,x__inconsistency_adj,↑,voice varies with task / situation,m,15,58,0.186,-0.383,0.754,not found
+Psychogene Dysphonie,healthy,x__sentence_vowel_gap,↑,worse in speech than in an isolated vowel,w,30,36,0.129,-0.356,0.614,not found
+Psychogene Dysphonie,healthy,x__sentence_vowel_gap,↑,worse in speech than in an isolated vowel,m,15,58,-0.025,-0.593,0.542,not found
+Laryngitis,healthy,x__inconsistency_adj,≈,lesion is present in every task,w,45,36,0.271,-0.169,0.711,confirmed
+Laryngitis,healthy,x__inconsistency_adj,≈,lesion is present in every task,m,70,58,0.319,-0.032,0.669,unclear
+Rekurrensparese,healthy,x__inconsistency_adj,≈,lesion is present in every task,w,100,36,0.139,-0.242,0.521,confirmed
+Rekurrensparese,healthy,x__inconsistency_adj,≈,lesion is present in every task,m,51,58,0.081,-0.295,0.458,confirmed
+Rekurrensparese,Hyperfunktionelle Dysphonie,a_n__egg_cq_mean,↓,breathy (open) vs pressed (closed),w,100,111,0.314,0.042,0.586,opposite
+Rekurrensparese,Hyperfunktionelle Dysphonie,a_n__egg_cq_mean,↓,breathy (open) vs pressed (closed),m,51,39,0.995,0.553,1.436,opposite
+Rekurrensparese,Hyperfunktionelle Dysphonie,a_n__h1_h2_db,↑,breathy vs pressed,w,100,111,0.155,-0.116,0.426,not found
+Rekurrensparese,Hyperfunktionelle Dysphonie,a_n__h1_h2_db,↑,breathy vs pressed,m,51,39,-0.25,-0.668,0.169,not found
+Laryngitis,Rekurrensparese,a_n__egg_cq_mean,↑,swollen folds still close; paralysed fold does not,w,45,100,-0.237,-0.59,0.116,not found
+Laryngitis,Rekurrensparese,a_n__egg_cq_mean,↑,swollen folds still close; paralysed fold does not,m,70,51,-0.041,-0.402,0.32,not found
+Laryngitis,Rekurrensparese,a_n__h1_h2_db,↓,rough vs breathy,w,45,100,-0.106,-0.458,0.246,not found
+Laryngitis,Rekurrensparese,a_n__h1_h2_db,↓,rough vs breathy,m,70,51,-0.134,-0.495,0.227,not found
