@@ -1,0 +1,8 @@
+label,m,w,total
+recurrent_laryngeal_paralysis,47,94,141
+laryngitis,43,29,72
+functional_dysphonia,19,41,60
+hyperfunctional_dysphonia,31,90,121
+psychogenic_dysphonia,13,29,42
+spasmodic_dysphonia,3,7,10
+healthy,253,408,661

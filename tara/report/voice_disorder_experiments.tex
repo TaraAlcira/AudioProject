@@ -1,0 +1,390 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[british]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\title{Modelling Experiments on the Saarbr\"ucken Voice Database:\\
+What Was Tried, What Worked, and Why}
+\author{Finding the Acoustic Features Behind Voice Disorders\\
+Audio Processing and Indexing}
+\date{27 October 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+This note documents three modelling experiments carried out on a six-class
+subset of the Saarbr\"ucken Voice Database (SVD) and records what each one
+established. Two of the three produced nulls. Expanding the recording set
+from four to thirteen utterance types tripled the data and changed pairwise
+separability by a median of $-0.002$, and enriching the electroglottograph
+representation from five summary measures to fourteen per-cycle ones
+changed it by a median of $-0.001$ while degrading the two hardest pairs.
+The intervention that did work added no new measurements at all:
+re-expressing the existing recordings as within-speaker contrasts, which
+asks how a voice behaves when pushed rather than how it sounds at rest,
+improved the two hardest pairs by 0.054 and 0.101 AUC. The six-class
+unweighted average recall stayed between 0.302 and 0.317 throughout, which
+is itself informative about what this dataset can support.
+\end{abstract}
+
+\section{Starting point}
+
+The baseline pipeline treats every recording as an independent observation,
+described by a static summary feature vector (eGeMAPS via openSMILE, Praat
+measures of jitter, shimmer, HNR and CPPS, and electroglottograph (EGG)
+contact-quotient measures). Correlated features are clustered at Spearman
+$\rho > 0.9$ and one representative per cluster is retained. Evaluation uses
+repeated speaker-grouped stratified $k$-fold cross-validation, so no speaker
+appears in both training and test folds.
+
+The cohort comprises five pathologies plus healthy controls, with spasmodic
+dysphonia excluded. Healthy controls were sampled to match the age
+distribution of the pathological classes, since the healthy pool skews young
+while every pathology skews towards 40 to 70 years, and \texttt{egg\_cq\_stddev}
+correlates with age at approximately $r = 0.44$. Without that matching, part
+of any healthy-versus-pathology separation would reflect age rather than
+voice.
+
+\begin{table}[H]
+\centering
+\caption{Cohort composition. Speaker counts, not recording counts.}
+\begin{tabular}{lrrr}
+\toprule
+Diagnosis & Speakers & Men & Women \\
+\midrule
+Recurrent laryngeal paralysis & 144 & 48 & 96 \\
+Hyperfunctional dysphonia     & 132 & 32 & 100 \\
+Laryngitis                    &  74 & 44 & 30 \\
+Functional dysphonia          &  72 & 23 & 49 \\
+Psychogenic dysphonia         &  47 & 13 & 34 \\
+Healthy                       & 199 & 113 & 86 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Experiment 1: expanding the recording set}
+
+\paragraph{What was tried.}
+SVD records each speaker producing the vowels /a/, /i/ and /u/ at normal,
+high and low pitch and as a low-high-low glide, alongside a standard
+sentence. The baseline used only the normal-pitch vowels and the sentence,
+four recordings per session. This was expanded to all thirteen sustained
+vowel and sentence recordings, tripling the dataset from 2{,}960 to 9{,}619
+recordings on a near-identical cohort, with 646 of 651 speakers shared
+between the two versions.
+
+\paragraph{Rationale.}
+Functional, hyperfunctional and psychogenic dysphonia were barely separable
+from one another in the baseline, with pairwise AUC between 0.43 and 0.54,
+while each separated acceptably from healthy controls and from the organic
+pathologies. These three are non-organic dysphonias, characterised clinically
+by impaired voluntary pitch control and excessive laryngeal muscle tension. A
+sustained vowel produced at a comfortable pitch places no demand on pitch
+control, so it was hypothesised that the pitch-varied recordings would expose
+the deficit.
+
+\paragraph{Result: no effect.}
+The expansion changed nothing. Across all fifteen diagnosis pairs the median
+change in AUC was $-0.002$, and the six-class UAR moved from 0.307 to 0.302,
+which is within one standard deviation across repeats.
+
+\begin{table}[H]
+\centering
+\caption{Effect of expanding the recording set, recording-level model. Both
+columns use the same cohort and the same N\_HEALTHY.}
+\begin{tabular}{lrr}
+\toprule
+ & 4 recording types & 13 recording types \\
+\midrule
+Recordings & 2{,}960 & 9{,}619 \\
+UAR, LightGBM & 0.307 & 0.302 \\
+UAR, logistic regression & 0.314 & 0.305 \\
+\midrule
+Recall, recurrent laryngeal paralysis & 0.645 & 0.613 \\
+Recall, laryngitis & 0.141 & 0.139 \\
+Recall, functional dysphonia & 0.046 & 0.050 \\
+Recall, hyperfunctional dysphonia & 0.314 & 0.326 \\
+Recall, psychogenic dysphonia & 0.022 & 0.016 \\
+Recall, healthy & 0.677 & 0.668 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Why it failed.}
+The pitch information was present in the audio and absent from the model. In
+the baseline representation each recording enters as an independent row of
+static summary statistics, so a high-pitch /a/ becomes another row of numbers
+sitting beside the normal-pitch /a/ with nothing linking the two. A statement
+such as ``this speaker could raise her pitch by only four semitones before
+the voice destabilised'' is not merely unmeasured in that format, it is
+unrepresentable, because the quantity is a contrast across a speaker's
+recordings rather than a property of any one recording. Adding more
+conditions therefore added rows without adding information.
+
+A second observation supports the same conclusion. Logistic regression
+matched or beat LightGBM on both versions of the dataset, 0.314 against 0.307
+and 0.305 against 0.302. A linear model performing at least as well as
+gradient boosting indicates that little exploitable nonlinear structure
+remains, so the limiting factor is the representation rather than model
+capacity.
+
+\section{Experiment 2: within-speaker contrasts}
+
+\paragraph{What was tried.}
+The unit of analysis was changed from the recording to the diagnostic
+episode, and a set of 51 within-speaker contrast features was derived from
+the same recordings. These fall into three families.
+
+\begin{itemize}
+\item \textbf{Pitch control.} Semitone range achieved between the high and
+low conditions, upward and downward excursion relative to normal pitch, the
+asymmetry between them, and the stability of the low-high-low glide.
+\item \textbf{Cost of pitch change.} Degradation in CPPS, jitter, HNR and
+pitch stability when the speaker is pushed to the extremes of their range.
+\item \textbf{Laryngeal adjustment.} Shift in EGG contact quotient between
+normal and raised or lowered pitch, taken directly from the sensor channel.
+\end{itemize}
+
+Features are z-scored within sex. This is required rather than optional,
+because semitone pitch range differs substantially between men and women, so
+in a mixed-sex cohort that between-sex variance dominates the contrast
+features and obscures the smaller within-sex effect of diagnosis. The
+un-normalised matrix is written out alongside the primary one so the choice
+remains auditable.
+
+\paragraph{A data property worth recording.}
+SVD is partly longitudinal. Seventeen speakers in this cohort appear under
+two different diagnoses, having been recorded at separate points in time.
+Speaker 120, for instance, contributes thirteen healthy recordings and
+twenty-six hyperfunctional recordings. Keying the aggregation on speaker
+identity alone would average a healthy voice together with a pathological
+one and attach a single arbitrary label to the result. The aggregation is
+therefore keyed on the pair (speaker, diagnosis), giving 668 diagnostic
+episodes from 651 speakers, while cross-validation continues to group by
+speaker so that no individual spans a train and test split. The correction
+matters most for exactly the pair it would be expected to: most of the
+seventeen affected speakers carry a functional and a hyperfunctional
+diagnosis, and separability for that pair rose from 0.474 to 0.510 once the
+episodes were kept apart.
+
+\paragraph{Result.}
+Separability improved on the two hardest pairs and on the two best-separated
+pairs, and declined on several middling ones. The six-class UAR was
+unchanged.
+
+\begin{table}[H]
+\centering
+\caption{Six-class UAR across the three configurations. Chance is 0.167.}
+\begin{tabular}{lrr}
+\toprule
+Configuration & LightGBM & Logistic regression \\
+\midrule
+Recording level, 4 recording types  & 0.307 & 0.314 \\
+Recording level, 13 recording types & 0.302 & 0.305 \\
+Episode level, 13 types + contrasts & 0.305 & 0.278 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Pairwise separability before and after. AUC is threshold-free and
+invariant to class prevalence, which makes cells with different class sizes
+comparable. UAR is binary balanced accuracy at the model's own decision
+threshold and is the more conservative reading.}
+\label{tab:pairwise}
+\input{data/pairwise_table.tex}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/pairwise_speaker_level.png}
+\caption{Pairwise separability matrix, diagnostic-episode level with
+within-speaker contrasts.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/confusion_speaker_level.png}
+\caption{Six-class confusion matrix, row-normalised. Functional and
+psychogenic dysphonia are almost never predicted, which is consistent with
+their mutual inseparability and their small sample sizes.}
+\end{figure}
+
+\section{Experiment 3: enriching the EGG feature set}
+
+\paragraph{What was tried.}
+The EGG channel was the single most informative feature source in the model
+and the least exploited. The cycle segmentation already detects a median of
+251 glottal cycles per recording at a 99.2 per cent success rate, and
+reduced all of them to five numbers. Nine per-cycle measures were added:
+cycle-to-cycle contact-quotient and period perturbation, the skew, kurtosis
+and 10th-to-90th-percentile spread of the per-cycle CQ distribution, the
+ratio and variability of the dEGG closing-peak to opening-peak amplitude,
+the normalised closing slope, and CQ drift across the recording.
+
+\paragraph{Rationale.}
+\texttt{egg\_cq\_stddev} measures global spread across a whole recording. A
+voice that drifts slowly scores high on it while being locally stable, and a
+voice that is erratic cycle to cycle can score the same. The clinically
+relevant quantity for dysphonia is the local one, and the project had no
+equivalent of it. The dEGG peak-amplitude ratio was included as a direct
+index of adductory force, hyperfunctional dysphonia being defined by excess
+of it.
+
+\paragraph{Result: rejected.}
+The enrichment produced a small gain in aggregate UAR and no gain in
+separability, and it degraded both of the pairs it was designed to address.
+
+\begin{table}[H]
+\centering
+\caption{Effect of the EGG enrichment. Same cohort, same folds, same
+within-sex normalisation. Pairwise AUC changed by a median of $-0.001$
+across all fifteen pairs.}
+\begin{tabular}{lrr}
+\toprule
+ & pre-EGG & with EGG \\
+\midrule
+Features modelled & 131 & 136 \\
+Six-class UAR & 0.305 (sd .007) & 0.317 (sd .012) \\
+\midrule
+AUC, hyperfunctional vs psychogenic & 0.601 & 0.574 \\
+AUC, functional vs hyperfunctional  & 0.510 & 0.492 \\
+AUC, functional vs healthy          & 0.665 & 0.682 \\
+AUC, laryngitis vs healthy          & 0.796 & 0.807 \\
+AUC, paralysis vs healthy           & 0.925 & 0.924 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Why it failed.}
+A redundancy check, run before the model and recorded here because it
+predicted the outcome, explains it. The new measures carrying the most
+univariate signal were almost perfectly collinear with the feature already
+present: \texttt{egg\_cq\_p10p90} correlates with \texttt{egg\_cq\_stddev} at
+Spearman 0.990 and \texttt{egg\_cq\_perturbation} at 0.965, so the
+correlation clustering at $\rho > 0.9$ discarded them as duplicates. The
+premise that global spread and local perturbation measure different things
+does not hold on this data, because the per-cycle CQ series is dominated by
+measurement noise rather than slow physiological drift, and for a
+noise-like series the mean absolute consecutive difference and the standard
+deviation are near-equivalent by construction. The measures that were
+genuinely independent carried little signal, \texttt{egg\_cq\_drift} scoring
+an ANOVA $F$ of 1.1. None of the nine appears in the top five SHAP features
+for any of the three hard pairs, where the drivers remain the within-speaker
+contrasts from Experiment 2.
+
+The small degradation on the hardest pairs is consistent with adding five
+net dimensions to models fitting between 46 and 132 episodes per class.
+
+\paragraph{On the UAR gain.}
+The six-class UAR rose from 0.305 to 0.317, the highest figure recorded in
+this project, with five of six class recalls flat or improved. This is
+roughly one standard deviation and is not corroborated by the separability
+matrix, so it is reported but not relied upon. A rise in UAR without a rise
+in AUC indicates a decision boundary that happens to fall more favourably
+rather than classes that have become more distinguishable, which is the
+same confound discussed under metric choice below. The pre-EGG
+configuration is therefore retained as the primary result, since the
+pairwise matrix is the instrument matched to the research question.
+
+\section{What worked and what did not}
+
+\paragraph{Worked.}
+Changing the unit of analysis improved the well-separated pairs on its own,
+with recurrent laryngeal paralysis against healthy rising from 0.882 to
+0.925 and laryngitis against healthy from 0.723 to 0.796. The contrast
+features lifted functional against psychogenic dysphonia from 0.436 to 0.542
+and hyperfunctional against psychogenic from 0.530 to 0.601. Those gains
+appear only on the pairs that were previously near chance and are absent on
+the already-separable pairs, which is the pattern expected of genuine signal
+rather than of additional capacity to overfit. SHAP attribution confirms the
+mechanism: for all three non-organic pairs the leading features are
+contrasts, and EGG contact-quotient shifts appear in every one.
+
+\paragraph{Did not work.}
+The six-class UAR stayed within a narrow band across every configuration,
+at 0.307, 0.302, 0.305 and 0.317. Neither of the two interventions that
+added information to the dataset, more recording conditions and a richer
+sensor representation, improved separability at all. The six-class problem is dominated by
+functional and psychogenic dysphonia, which the model almost never predicts,
+with recalls of 0.038 and 0.013. With 47 psychogenic speakers this is
+unlikely to be recoverable within a six-way decision. Functional against
+hyperfunctional dysphonia reaches only 0.510 even after every correction
+applied here, having sat at or below chance under five earlier
+representations, and is better reported as a finding than treated as a
+modelling failure.
+
+\section{Interpretation}
+
+The organic pathologies separate well from healthy controls and reasonably
+well from one another, driven consistently by \texttt{egg\_cq\_stddev} and
+CPPS. The three non-organic dysphonias form a single overlapping acoustic
+cluster that only begins to resolve when the voice is measured under pitch
+load rather than at rest. This is consistent with their shared clinical
+description as disorders of laryngeal control rather than of laryngeal
+structure, and it suggests that the discriminating information, where it
+exists, lies in how vocal fold contact changes under demand rather than in
+the steady-state acoustic signal.
+
+\section{Limitations}
+
+\begin{itemize}
+\item \textbf{Statistical power by sex.} The per-sex analysis is
+underpowered where it matters most, with 13 male psychogenic and 23 male
+functional speakers. The well-sampled classes show sex-invariant feature
+rankings, which is reportable. Apparent sex differences in the non-organic
+classes are not, without a stability check.
+\item \textbf{Analytic flexibility.} Several configurations were evaluated
+before arriving at the reported one. The within-sex normalisation was
+adopted on the stated methodological grounds rather than on its effect, and
+the un-normalised matrix is included for comparison, but the number of
+configurations tried should be declared when these figures are reported.
+\item \textbf{Metric choice.} AUC flatters. An AUC of 0.601 corresponds to a
+classifier of little practical use, as the adjacent UAR of 0.544 makes
+plain. AUC is reported because the research
+question concerns whether classes are distinguishable and which features
+distinguish them, not whether a deployable classifier exists. Any claim of
+the latter kind should quote the UAR column of Table~\ref{tab:pairwise}.
+\item \textbf{Label validity.} Functional and psychogenic dysphonia remain
+close to chance under every representation tried. One explanation is genuine
+acoustic overlap. Another is that the distinction rests partly on clinical
+information that is not present in the voice signal at all.
+\end{itemize}
+
+\section{Suggested next steps}
+
+Two directions remain, neither of which is a modelling change.
+
+The first is the validity of the functional and psychogenic labels. Those
+two classes sit at chance under every representation tried, and the pair is
+the only one that never responded to any intervention. SVD assigns these
+diagnoses clinically, and the distinction may rest on case history and
+laryngoscopic findings rather than on anything audible. Checking whether the
+database records a basis for the distinction would settle whether this is a
+signal-processing problem at all.
+
+The second is statistical power. Psychogenic dysphonia has 47 speakers, 13
+of them men, which is the binding constraint on both the six-class model and
+the per-sex analysis. Relaxing the single-diagnosis filter, or admitting the
+excluded spasmodic dysphonia cases as a sixth pathology, would not help
+those two classes directly but would give a clearer picture of how much of
+their weakness is sample size rather than acoustics.
+
+What is not worth pursuing is more feature engineering of the kind tried
+here. Three independent attempts, more recordings, a richer sensor
+representation, and more derived measures, all produced nulls, while the one
+intervention that moved the hard pairs changed how existing measurements
+were combined rather than adding new ones.
+
+\end{document}

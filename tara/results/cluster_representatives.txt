@@ -1,0 +1,174 @@
+Cluster representatives after Spearman > 0.9 correlation clustering
+Episode-level model, pre-EGG feature set (the primary configuration).
+
+149 features -> 131 representatives
+
+=== 50 within-speaker CONTRAST representatives ===
+  cpps_cost_up_CV
+  cpps_cost_up_MEAN
+  cpps_cost_up_a
+  cpps_cost_up_i
+  cpps_cost_up_u
+  cq_shift_dn_a
+  cq_shift_dn_i
+  cq_shift_dn_u
+  cq_shift_up_CV
+  cq_shift_up_MEAN
+  cq_shift_up_a
+  cq_shift_up_i
+  cq_shift_up_u
+  down_CV
+  down_MEAN
+  down_a
+  down_i
+  down_u
+  glide_range_a
+  glide_range_i
+  glide_range_u
+  glide_sd_CV
+  glide_sd_MEAN
+  glide_sd_a
+  glide_sd_i
+  glide_sd_u
+  hnr_cost_up_a
+  hnr_cost_up_i
+  hnr_cost_up_u
+  jit_cost_up_a
+  jit_cost_up_i
+  jit_cost_up_u
+  range_CV
+  range_MEAN
+  range_a
+  range_u
+  sd_cost_dn_a
+  sd_cost_dn_i
+  sd_cost_dn_u
+  sd_cost_up_a
+  sd_cost_up_i
+  sd_cost_up_u
+  up_CV
+  up_MEAN
+  up_a
+  up_i
+  up_u
+  updown_asym_a
+  updown_asym_i
+  updown_asym_u
+
+=== 81 session-averaged STATIC representatives ===
+  F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope
+  F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope
+  F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2
+  F0semitoneFrom27.5Hz_sma3nz_percentile80.0
+  F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope
+  F0semitoneFrom27.5Hz_sma3nz_stddevNorm
+  F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope
+  F1amplitudeLogRelF0_sma3nz_amean
+  F1amplitudeLogRelF0_sma3nz_stddevNorm
+  F1bandwidth_sma3nz_amean
+  F1bandwidth_sma3nz_stddevNorm
+  F1frequency_sma3nz_amean
+  F1frequency_sma3nz_stddevNorm
+  F2amplitudeLogRelF0_sma3nz_amean
+  F2amplitudeLogRelF0_sma3nz_stddevNorm
+  F2bandwidth_sma3nz_amean
+  F2bandwidth_sma3nz_stddevNorm
+  F2frequency_sma3nz_amean
+  F2frequency_sma3nz_stddevNorm
+  F3amplitudeLogRelF0_sma3nz_amean
+  F3amplitudeLogRelF0_sma3nz_stddevNorm
+  F3bandwidth_sma3nz_amean
+  F3bandwidth_sma3nz_stddevNorm
+  F3frequency_sma3nz_amean
+  F3frequency_sma3nz_stddevNorm
+  HNRdBACF_sma3nz_amean
+  HNRdBACF_sma3nz_stddevNorm
+  MeanUnvoicedSegmentLength
+  StddevUnvoicedSegmentLength
+  StddevVoicedSegmentLengthSec
+  VoicedSegmentsPerSec
+  alphaRatioV_sma3nz_amean
+  alphaRatioV_sma3nz_stddevNorm
+  cpps
+  egg_cq_mean
+  egg_cq_stddev
+  egg_f0_mean
+  egg_n_cycles
+  egg_period_cv
+  equivalentSoundLevel_dBp
+  hammarbergIndexUV_sma3nz_amean
+  hammarbergIndexV_sma3nz_amean
+  hammarbergIndexV_sma3nz_stddevNorm
+  hnr_mean
+  jitterLocal_sma3nz_amean
+  jitterLocal_sma3nz_stddevNorm
+  jitter_local
+  logRelF0-H1-A3_sma3nz_amean
+  logRelF0-H1-A3_sma3nz_stddevNorm
+  logRelF0-H1-H2_sma3nz_amean
+  logRelF0-H1-H2_sma3nz_stddevNorm
+  loudnessPeaksPerSec
+  loudness_sma3_meanFallingSlope
+  loudness_sma3_meanRisingSlope
+  loudness_sma3_pctlrange0-2
+  loudness_sma3_percentile20.0
+  loudness_sma3_stddevFallingSlope
+  loudness_sma3_stddevNorm
+  loudness_sma3_stddevRisingSlope
+  mfcc1V_sma3nz_stddevNorm
+  mfcc1_sma3_amean
+  mfcc2V_sma3nz_amean
+  mfcc2V_sma3nz_stddevNorm
+  mfcc2_sma3_stddevNorm
+  mfcc3V_sma3nz_stddevNorm
+  mfcc3_sma3_amean
+  mfcc3_sma3_stddevNorm
+  mfcc4V_sma3nz_amean
+  mfcc4V_sma3nz_stddevNorm
+  mfcc4_sma3_stddevNorm
+  shimmerLocaldB_sma3nz_stddevNorm
+  shimmer_local
+  slopeUV0-500_sma3nz_amean
+  slopeUV500-1500_sma3nz_amean
+  slopeV0-500_sma3nz_amean
+  slopeV0-500_sma3nz_stddevNorm
+  slopeV500-1500_sma3nz_amean
+  slopeV500-1500_sma3nz_stddevNorm
+  spectralFluxUV_sma3nz_amean
+  spectralFluxV_sma3nz_amean
+  spectralFluxV_sma3nz_stddevNorm
+
+=== clusters that actually merged (>1 member) ===
+13 clusters absorbed 31 features
+
+  KEPT F0semitoneFrom27.5Hz_sma3nz_percentile80.0
+       dropped: F0semitoneFrom27.5Hz_sma3nz_amean
+       dropped: F0semitoneFrom27.5Hz_sma3nz_percentile20.0
+       dropped: F0semitoneFrom27.5Hz_sma3nz_percentile50.0
+       dropped: f0_mean
+  KEPT loudness_sma3_percentile20.0
+       dropped: loudness_sma3_amean
+       dropped: loudness_sma3_percentile50.0
+       dropped: loudness_sma3_percentile80.0
+  KEPT spectralFluxV_sma3nz_amean
+       dropped: spectralFlux_sma3_amean
+  KEPT spectralFluxV_sma3nz_stddevNorm
+       dropped: spectralFlux_sma3_stddevNorm
+  KEPT mfcc1_sma3_amean
+       dropped: mfcc1V_sma3nz_amean
+  KEPT mfcc1V_sma3nz_stddevNorm
+       dropped: mfcc1_sma3_stddevNorm
+  KEPT mfcc2V_sma3nz_amean
+       dropped: mfcc2_sma3_amean
+  KEPT mfcc3_sma3_amean
+       dropped: mfcc3V_sma3nz_amean
+  KEPT mfcc4V_sma3nz_amean
+       dropped: mfcc4_sma3_amean
+  KEPT shimmer_local
+       dropped: shimmerLocaldB_sma3nz_amean
+  KEPT hammarbergIndexUV_sma3nz_amean
+       dropped: alphaRatioUV_sma3nz_amean
+  KEPT VoicedSegmentsPerSec
+       dropped: MeanVoicedSegmentLengthSec
+  KEPT range_MEAN
+       dropped: range_i

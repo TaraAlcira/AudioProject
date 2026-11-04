@@ -1,25 +1,13 @@
 """
-Episode-level model with within-speaker pitch contrasts.
-
-train_model.py treats every recording as an independent row of static
-summary statistics. That cannot express a within-speaker contrast: how
-far a speaker can shift pitch before the voice destabilises is a
-relation between their recordings, not a property of any one of them.
-
-That mattered. Adding the nine pitch-varied vowel recordings tripled the
-dataset and changed pairwise AUC by a median of -0.002, because the
-extra conditions entered as extra rows rather than as information.
-Re-expressing the same recordings as contrasts lifted the two hardest
-pairs by 0.054 and 0.101 AUC, while adding nothing to pairs that were
-already separable.
+Episode-level model with within-speaker pitch contrasts. Primary model.
 
 Unit of analysis is the diagnostic episode, not the speaker: 17 speakers
-appear under two diagnoses from separate sessions, and averaging those
-together would merge a healthy voice with a pathological one. CV still
-groups by speaker so no one spans a train/test split.
+appear under two diagnoses from separate sessions, and keying on speaker
+would average a healthy voice with a pathological one. CV still groups by
+speaker. Features are z-scored within sex, because semitone pitch range
+differs enough between sexes to swamp the contrast features.
 
-train_model.py is left intact so the recording-level result stays
-reproducible and the two can be reported side by side.
+train_model.py is left intact for the recording-level comparison.
 
 Usage:
     python scripts/speaker_level_model.py
@@ -88,22 +76,17 @@ def log(msg: str) -> None:
 
 def build_contrast_features(df: pd.DataFrame) -> pd.DataFrame:
     """
-    Within-speaker contrasts across SVD's pitch conditions.
+    Within-speaker contrasts across SVD's pitch conditions: what happens
+    to a voice when it is pushed, which the static per-recording features
+    cannot express. Three families:
 
-    Every feature here answers "what happens to this voice when it is
-    pushed", which is the construct the static per-recording features
-    cannot hold. Three families:
+      F0 control     range/up/down/asymmetry, and glide stability.
+      Cost of change how far CPPS, jitter, HNR and pitch stability
+                     degrade at the extremes.
+      Laryngeal      how vocal-fold contact shifts with pitch (EGG).
 
-      F0 control     -- how much range the speaker produced on command
-                        (range/up/down/asymmetry) and how stable the
-                        glide was (glide_sd, glide_range).
-      Cost of change -- how far voice quality degrades at the extremes
-                        (cpps_cost, jit_cost, hnr_cost, sd_cost).
-      Laryngeal      -- how vocal-fold contact shifts with pitch
-                        (cq_shift_up/dn), straight off the EGG channel.
-
-    _MEAN pools a contrast over /a/ /i/ /u/; _CV captures whether the
-    speaker behaves consistently across vowels or only struggles on some.
+    _MEAN pools a contrast over /a/ /i/ /u/, _CV captures whether the
+    speaker behaves consistently across vowels.
     """
     def wide(col):
         return df.pivot_table(index=KEY, columns="utterance",
@@ -142,22 +125,13 @@ def build_contrast_features(df: pd.DataFrame) -> pd.DataFrame:
 
 def load_speaker_data():
     """
-    One row per DIAGNOSTIC EPISODE, that is per (speaker, diagnosis), not per
-    speaker.
+    One row per diagnostic episode, that is per (speaker, diagnosis).
 
-    SVD is partly longitudinal. 17 speakers in this cohort appear under two
-    different diagnoses because they were recorded at different points in
-    time, for instance speaker 120 (woman, 48) contributes 13 healthy
-    recordings and 26 hyperfunctional ones from separate sessions. Keying on
-    speaker_id alone and taking the first label would average a healthy voice
-    together with a pathological voice into a single feature vector and then
-    attach one arbitrary label to it, which corrupts both the features and the
-    target for those speakers.
-
-    Keying on (speaker_id, label) keeps each diagnostic state separate.
-    Speaker identity is still returned as `groups` so that cross-validation
-    uses StratifiedGroupKFold and no speaker is ever split across train and
-    test, which would otherwise reintroduce leakage through exactly these 17.
+    SVD is partly longitudinal: 17 speakers here appear under two
+    diagnoses from separate sessions, so keying on speaker alone would
+    average a healthy voice together with a pathological one and attach
+    one arbitrary label. Speaker identity is returned as `groups` so CV
+    uses StratifiedGroupKFold and no speaker spans a train/test split.
     """
     df = pd.read_csv(FEATURES_CSV)
     present = [l for l in LABEL_ORDER if l in df["label"].unique()]
@@ -347,20 +321,12 @@ def main():
     fig.savefig(FIG_DIR / "confusion_matrix_speaker_level.png", dpi=160)
     plt.close(fig)
 
-    # Features are z-scored WITHIN SEX for the primary matrix. This is not a
-    # robustness check, it is required by the contrast features themselves:
-    # pitch range in semitones differs substantially between men and women,
-    # so in a mixed-sex cohort that between-sex variance dominates features
-    # like range_a and swamps the much smaller within-sex disease signal.
-    # Normalising within sex removes the nuisance variance and, as a side
-    # effect, stops any pair separating on the classes' differing sex ratios
-    # (e.g. hyperfunctional is 32m/100w, laryngitis 44m/30w).
-    #
-    # The effect is large and in the direction that confirms the reasoning:
-    # on raw scales the functional trio scores 0.461/0.539/0.418, and after
-    # within-sex normalisation 0.537/0.584/0.474. The raw-scale matrix is
-    # still written out below so the difference is auditable rather than a
-    # silent preprocessing choice.
+    # Within-sex z-scoring is required, not a robustness check: semitone
+    # pitch range differs enough between sexes that the between-sex
+    # variance dominates features like range_a and buries the within-sex
+    # effect of diagnosis. On raw scales the functional trio scores
+    # .461/.539/.418, after normalisation .537/.584/.474. The raw-scale
+    # matrix is written out below so the choice stays auditable.
     log("Building the 15-pair separability matrix (features z-scored within sex)...")
     res = pairwise_matrix(Xr, y, groups, present, meta, zscore_sex=True)
     plot_pairwise_heatmap(res, present,

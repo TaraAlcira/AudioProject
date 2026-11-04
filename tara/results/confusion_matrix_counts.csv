@@ -1,0 +1,7 @@
+,recurrent_laryngeal_paralysis,laryngitis,functional_dysphonia,hyperfunctional_dysphonia,psychogenic_dysphonia,healthy
+recurrent_laryngeal_paralysis,526,63,37,128,16,14
+laryngitis,105,77,25,87,5,21
+functional_dysphonia,105,29,29,103,9,21
+hyperfunctional_dysphonia,169,63,48,216,19,45
+psychogenic_dysphonia,96,23,24,41,12,8
+healthy,23,23,14,96,3,35

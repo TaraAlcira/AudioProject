@@ -1,0 +1,74 @@
+{
+  "unit_of_analysis": "speaker",
+  "n_episodes": 668,
+  "n_speakers": 651,
+  "n_features_before_reduction": 158,
+  "n_features_modelled": 136,
+  "n_contrast_features_modelled": 49,
+  "lightgbm": {
+    "uar_mean": 0.316518454117687,
+    "uar_std": 0.012329403050816368,
+    "per_class_recall_mean": {
+      "recurrent_laryngeal_paralysis": 0.6187499999999999,
+      "laryngitis": 0.15270270270270273,
+      "functional_dysphonia": 0.03194444444444445,
+      "hyperfunctional_dysphonia": 0.33636363636363636,
+      "psychogenic_dysphonia": 0.019148936170212766,
+      "healthy": 0.7402010050251256
+    },
+    "per_class_recall_std": {
+      "recurrent_laryngeal_paralysis": 0.03128084897098667,
+      "laryngitis": 0.03200734941169463,
+      "functional_dysphonia": 0.016492141787552664,
+      "hyperfunctional_dysphonia": 0.026504326794751374,
+      "psychogenic_dysphonia": 0.011457797461988306,
+      "healthy": 0.020106782938434747
+    }
+  },
+  "logreg": {
+    "uar_mean": 0.2885189025969391,
+    "uar_std": 0.010839547083434015,
+    "per_class_recall_mean": {
+      "recurrent_laryngeal_paralysis": 0.45069444444444445,
+      "laryngitis": 0.31216216216216214,
+      "functional_dysphonia": 0.15694444444444444,
+      "hyperfunctional_dysphonia": 0.2681818181818182,
+      "psychogenic_dysphonia": 0.08936170212765956,
+      "healthy": 0.4537688442211055
+    }
+  },
+  "pairwise_auc_sex_normalised": {
+    "functional_dysphonia|hyperfunctional_dysphonia": 0.492,
+    "functional_dysphonia|psychogenic_dysphonia": 0.542,
+    "hyperfunctional_dysphonia|psychogenic_dysphonia": 0.574,
+    "laryngitis|psychogenic_dysphonia": 0.642,
+    "psychogenic_dysphonia|healthy": 0.674,
+    "functional_dysphonia|healthy": 0.682,
+    "laryngitis|functional_dysphonia": 0.694,
+    "recurrent_laryngeal_paralysis|psychogenic_dysphonia": 0.699,
+    "recurrent_laryngeal_paralysis|functional_dysphonia": 0.711,
+    "laryngitis|hyperfunctional_dysphonia": 0.713,
+    "hyperfunctional_dysphonia|healthy": 0.746,
+    "recurrent_laryngeal_paralysis|laryngitis": 0.779,
+    "recurrent_laryngeal_paralysis|hyperfunctional_dysphonia": 0.8,
+    "laryngitis|healthy": 0.807,
+    "recurrent_laryngeal_paralysis|healthy": 0.924
+  },
+  "pairwise_auc_raw_scale": {
+    "functional_dysphonia|psychogenic_dysphonia": 0.468,
+    "functional_dysphonia|hyperfunctional_dysphonia": 0.468,
+    "hyperfunctional_dysphonia|psychogenic_dysphonia": 0.509,
+    "psychogenic_dysphonia|healthy": 0.62,
+    "laryngitis|psychogenic_dysphonia": 0.638,
+    "recurrent_laryngeal_paralysis|psychogenic_dysphonia": 0.675,
+    "functional_dysphonia|healthy": 0.68,
+    "recurrent_laryngeal_paralysis|functional_dysphonia": 0.708,
+    "laryngitis|hyperfunctional_dysphonia": 0.716,
+    "laryngitis|functional_dysphonia": 0.719,
+    "hyperfunctional_dysphonia|healthy": 0.763,
+    "recurrent_laryngeal_paralysis|laryngitis": 0.769,
+    "laryngitis|healthy": 0.799,
+    "recurrent_laryngeal_paralysis|hyperfunctional_dysphonia": 0.8,
+    "recurrent_laryngeal_paralysis|healthy": 0.925
+  }
+}

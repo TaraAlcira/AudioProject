@@ -1,0 +1,67 @@
+{
+  "n_episodes": 668,
+  "n_features": 131,
+  "train_fold_sizes": {
+    "full": 534,
+    "undersampled_6": 228,
+    "undersampled_4": 236
+  },
+  "uar": {
+    "6_weighted": [
+      0.3136450943802195,
+      0.00861046958292887
+    ],
+    "6_undersampled": [
+      0.27256963204152607,
+      0.016357262202779867
+    ],
+    "4_collapsed_after": [
+      0.46139890362719516,
+      0.010725316046644824
+    ],
+    "4_merged_weighted": [
+      0.44223316482136105,
+      0.010642960763989594
+    ],
+    "4_merged_undersampled": [
+      0.4499546507219646,
+      0.013064207151451764
+    ]
+  },
+  "recall": {
+    "6_weighted": {
+      "recurrent_laryngeal_paralysis": 0.615,
+      "laryngitis": 0.168,
+      "functional_dysphonia": 0.033,
+      "hyperfunctional_dysphonia": 0.32,
+      "psychogenic_dysphonia": 0.013,
+      "healthy": 0.733
+    },
+    "6_undersampled": {
+      "recurrent_laryngeal_paralysis": 0.441,
+      "laryngitis": 0.251,
+      "functional_dysphonia": 0.171,
+      "hyperfunctional_dysphonia": 0.208,
+      "psychogenic_dysphonia": 0.17,
+      "healthy": 0.394
+    },
+    "4_collapsed_after": {
+      "recurrent_laryngeal_paralysis": 0.615,
+      "laryngitis": 0.168,
+      "healthy": 0.733,
+      "functional_family": 0.33
+    },
+    "4_merged_weighted": {
+      "recurrent_laryngeal_paralysis": 0.494,
+      "laryngitis": 0.101,
+      "healthy": 0.614,
+      "functional_family": 0.56
+    },
+    "4_merged_undersampled": {
+      "recurrent_laryngeal_paralysis": 0.53,
+      "laryngitis": 0.393,
+      "healthy": 0.536,
+      "functional_family": 0.341
+    }
+  }
+}

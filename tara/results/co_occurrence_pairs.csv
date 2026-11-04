@@ -1,0 +1,110 @@
+pathology_a,pathology_b,n_speakers
+Laryngitis,Leukoplakie,22
+Hyperfunktionelle Dysphonie,Psychogene Dysphonie,18
+Funktionelle Dysphonie,Psychogene Dysphonie,14
+Laryngitis,Reinke Ödem,11
+Dysodie,Funktionelle Dysphonie,11
+Hyperfunktionelle Dysphonie,Phonationsknötchen,10
+Dysodie,Hyperfunktionelle Dysphonie,9
+Chordektomie,Taschenfaltenstimme,9
+Hyperfunktionelle Dysphonie,Reinke Ödem,7
+Hyperfunktionelle Dysphonie,Laryngitis,7
+Funktionelle Dysphonie,Kontaktpachydermie,6
+Dysphonie,Laryngitis,6
+Hyperfunktionelle Dysphonie,Kontaktpachydermie,5
+Dysphonie,Kontaktpachydermie,5
+Reinke Ödem,Rekurrensparese,5
+Dysphonie,Reinke Ödem,4
+Laryngitis,Vox senilis,4
+Dysphonie,Vox senilis,3
+Reinke Ödem,Stimmlippenpolyp,3
+Hyperfunktionelle Dysphonie,Stimmlippenpolyp,3
+Hypofunktionelle Dysphonie,Kontaktpachydermie,3
+Funktionelle Dysphonie,Vox senilis,3
+Kontaktpachydermie,Laryngitis,3
+GERD,Kontaktpachydermie,2
+Laryngitis,Stimmlippenpolyp,2
+Rekurrensparese,Vox senilis,2
+Chordektomie,Frontolaterale Teilresektion,2
+Dysarthrophonie,Zentral-laryngale Bewegungsstörung,2
+Dysphonie,Leukoplakie,2
+Hyperfunktionelle Dysphonie,Vox senilis,2
+Dysodie,Kontaktpachydermie,2
+Cyste,Psychogene Dysphonie,2
+Rekurrensparese,Stimmlippenpolyp,2
+Dysphonie,Stimmlippenkarzinom,2
+Aryluxation,Hyperfunktionelle Dysphonie,2
+Kontaktpachydermie,Stimmlippenpolyp,2
+Chordektomie,Dysphonie,2
+Kontaktpachydermie,Rekurrensparese,2
+Funktionelle Dysphonie,Phonationsknötchen,2
+Chordektomie,Stimmlippenpolyp,2
+Kontaktpachydermie,Monochorditis,2
+Diplophonie,Hyperfunktionelle Dysphonie,2
+Balbuties,Hypotone Dysphonie,1
+Aryluxation,Dysphonie,1
+N. laryngeus superior Neuralgie,Psychogene Dysphonie,1
+Diplophonie,Psychogene Dysphonie,1
+Dysodie,Laryngozele,1
+Phonasthenie,Psychogene Dysphonie,1
+Chordektomie,Kehlkopftumor,1
+Cyste,Reinke Ödem,1
+Frontolaterale Teilresektion,Leukoplakie,1
+Fibrom,Hyperfunktionelle Dysphonie,1
+Dysodie,Psychogene Dysphonie,1
+Funktionelle Dysphonie,Stimmlippenpolyp,1
+Kontaktpachydermie,Psychogene Dysphonie,1
+Chordektomie,Leukoplakie,1
+Dysphonie,Frontolaterale Teilresektion,1
+Hyperfunktionelle Dysphonie,Rekurrensparese,1
+Hyperfunktionelle Dysphonie,Leukoplakie,1
+Dysodie,Dysphonie,1
+Stimmlippenpolyp,Vox senilis,1
+Chordektomie,Synechie,1
+Reinke Ödem,Taschenfaltenhyperplasie,1
+Dysphonie,Rekurrensparese,1
+Kontaktpachydermie,Vox senilis,1
+Psychogene Dysphonie,Reinke Ödem,1
+Phonationsknötchen,Reinke Ödem,1
+Phonationsknötchen,Psychogene Dysphonie,1
+Funktionelle Dysphonie,Reinke Ödem,1
+Reinke Ödem,Vox senilis,1
+Rekurrensparese,Zentral-laryngale Bewegungsstörung,1
+Chordektomie,Kontaktpachydermie,1
+Dysarthrophonie,Vox senilis,1
+Laryngitis,Taschenfaltenstimme,1
+GERD,Hypofunktionelle Dysphonie,1
+Rhinophonie aperta,Velopharyngoplastik,1
+Hyperfunktionelle Dysphonie,Rhinophonie clausa,1
+Epiglottiskarzinom,Laryngitis,1
+Balbuties,Laryngitis,1
+Reinke Ödem,Spasmodische Dysphonie,1
+Diplophonie,Kontaktpachydermie,1
+Dysphonie,Phonasthenie,1
+Laryngitis,Monochorditis,1
+Kontaktpachydermie,Mutationsfistelstimme,1
+Funktionelle Dysphonie,N. laryngeus superior Neuralgie,1
+Hyperfunktionelle Dysphonie,Spasmodische Dysphonie,1
+Mutationsfistelstimme,Rhinophonie aperta,1
+Phonationsknötchen,Stimmlippenpolyp,1
+Hypotone Dysphonie,Kontaktpachydermie,1
+Frontolaterale Teilresektion,Synechie,1
+Hyperfunktionelle Dysphonie,Sigmatismus,1
+Frontolaterale Teilresektion,Stimmlippenpolyp,1
+Dysodie,Vox senilis,1
+Hypotone Dysphonie,Psychogene Dysphonie,1
+Dysplastische Dysphonie,Intubationsgranulom,1
+Funktionelle Dysphonie,Phonasthenie,1
+Dysphonie,Mutatio,1
+Gesangsstimme,Phonationsknötchen,1
+Gesangsstimme,Hyperasthenie,1
+Dysodie,Rekurrensparese,1
+Dysphonie,Morbus Parkinson,1
+Carcinoma in situ,Laryngitis,1
+Laryngitis,Rekurrensparese,1
+Dysphonie,Morbus Down,1
+Stimmlippenpolyp,Taschenfaltenhyperplasie,1
+Chondrom,Vox senilis,1
+Kontaktpachydermie,Rhinophonie aperta,1
+Amyotrophe Lateralsklerose,Dysarthrophonie,1
+Dysodie,Sigmatismus,1

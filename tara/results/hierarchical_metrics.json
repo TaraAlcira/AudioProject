@@ -1,0 +1,29 @@
+{
+  "hierarchical_uar_mean": 0.26420586073660446,
+  "hierarchical_uar_std": 0.0037636839658219917,
+  "n_repeats": 5,
+  "n_folds": 5,
+  "per_class_recall_mean": {
+    "recurrent_laryngeal_paralysis": 0.588265306122449,
+    "laryngitis": 0.23374999999999999,
+    "functional_dysphonia": 0.10067567567567567,
+    "hyperfunctional_dysphonia": 0.4682142857142857,
+    "psychogenic_dysphonia": 0.05,
+    "healthy": 0.14432989690721648
+  },
+  "stage1_accuracy_mean": 0.8882103477523324,
+  "stage2_accuracy_mean": 0.6293992163064731,
+  "stage3_accuracy_mean": 0.6444786675400674,
+  "stage1_threshold_mean": 0.8959999999999999,
+  "stage1_threshold_min": 0.85,
+  "stage1_threshold_max": 0.9,
+  "functional_family_labels": [
+    "functional_dysphonia",
+    "hyperfunctional_dysphonia",
+    "psychogenic_dysphonia"
+  ],
+  "organic_labels": [
+    "recurrent_laryngeal_paralysis",
+    "laryngitis"
+  ]
+}
