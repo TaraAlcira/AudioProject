@@ -1,0 +1,13 @@
+task,variant,model,uar_mean,uar_sd,recall_Healthy,recall_Funct.,recall_Hyperfunct.,recall_Laryngitis,recall_Psychogen,recall_Rek.parese,recall_organic,recall_functional
+6 classes,full features,logreg,0.305,0.047,0.509,0.18,0.162,0.37,0.172,0.436,,
+6 classes,full features,forest,0.301,0.038,0.577,0.077,0.36,0.287,0.017,0.491,,
+6 classes,severity only,logreg,0.248,0.027,0.686,0.13,0.045,0.1,0.039,0.488,,
+6 classes,severity only,forest,0.203,0.04,0.327,0.157,0.153,0.191,0.094,0.298,,
+6 classes,severity removed,logreg,0.289,0.042,0.395,0.157,0.192,0.389,0.239,0.364,,
+6 classes,severity removed,forest,0.289,0.03,0.556,0.073,0.345,0.215,0.039,0.506,,
+healthy / organic / functional,full features,logreg,0.558,0.04,0.678,,,,,,0.562,0.433
+healthy / organic / functional,full features,forest,0.522,0.048,0.382,,,,,,0.584,0.601
+healthy / organic / functional,severity only,logreg,0.506,0.051,0.717,,,,,,0.526,0.274
+healthy / organic / functional,severity only,forest,0.43,0.044,0.426,,,,,,0.475,0.391
+healthy / organic / functional,severity removed,logreg,0.489,0.049,0.551,,,,,,0.468,0.448
+healthy / organic / functional,severity removed,forest,0.494,0.056,0.353,,,,,,0.574,0.554

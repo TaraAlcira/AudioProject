@@ -1,0 +1,16 @@
+class_a,class_b,uar_full,uar_severity_removed,drop
+healthy,Funktionelle Dysphonie,0.656,0.654,0.002
+healthy,Hyperfunktionelle Dysphonie,0.655,0.609,0.047
+healthy,Laryngitis,0.753,0.632,0.12
+healthy,Psychogene Dysphonie,0.609,0.528,0.081
+healthy,Rekurrensparese,0.794,0.677,0.117
+Funktionelle Dysphonie,Hyperfunktionelle Dysphonie,0.506,0.485,0.021
+Funktionelle Dysphonie,Laryngitis,0.587,0.595,-0.008
+Funktionelle Dysphonie,Psychogene Dysphonie,0.597,0.597,0.0
+Funktionelle Dysphonie,Rekurrensparese,0.663,0.583,0.08
+Hyperfunktionelle Dysphonie,Laryngitis,0.658,0.655,0.003
+Hyperfunktionelle Dysphonie,Psychogene Dysphonie,0.484,0.474,0.01
+Hyperfunktionelle Dysphonie,Rekurrensparese,0.637,0.575,0.063
+Laryngitis,Psychogene Dysphonie,0.594,0.568,0.026
+Laryngitis,Rekurrensparese,0.679,0.636,0.043
+Psychogene Dysphonie,Rekurrensparese,0.622,0.546,0.076
