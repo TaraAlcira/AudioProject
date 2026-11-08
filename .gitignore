@@ -218,3 +218,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+#Other
+data/
+*.zip
+*.nsp
+*.egg
+*.wav
+*.xlsx
+# local paths, logs, backups
+final/outputs/cohort/inventory_files.csv
+final/outputs/cohort/conversion_log.csv
+final/outputs/features/features_recordings_before_egemaps.csv
+__pycache__/
+*.pyc
+.venv/
+

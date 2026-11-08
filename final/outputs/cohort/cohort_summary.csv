@@ -1,0 +1,16 @@
+source,,added,added,set1_batch,set1_batch,All
+fold,,False,True,False,True,
+label,sex,,,,,
+functional_dysphonia,m,9,1,16,7,33
+functional_dysphonia,w,8,2,37,12,59
+healthy,m,0,0,93,20,113
+healthy,w,0,0,69,13,82
+hyperfunctional_dysphonia,m,8,3,23,9,43
+hyperfunctional_dysphonia,w,21,2,74,26,123
+laryngitis,m,20,6,32,12,70
+laryngitis,w,11,5,26,4,46
+psychogenic_dysphonia,m,2,0,13,0,15
+psychogenic_dysphonia,w,2,2,27,7,38
+recurrent_laryngeal_paralysis,m,3,0,37,11,51
+recurrent_laryngeal_paralysis,w,6,0,82,14,102
+All,,90,21,529,135,775

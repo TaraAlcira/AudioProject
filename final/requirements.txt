@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+openpyxl
+praat-parselmouth
+opensmile
+matplotlib
+lightgbm
+shap
+joblib

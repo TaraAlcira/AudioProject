@@ -1,0 +1,156 @@
+feature,source,physiology_group,missing_pct
+T__f0_mean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__jitter_local,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__shimmer_local,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__hnr_mean,Tara: eGeMAPS + Praat + EGG (mean over recordings),"Noise / cepstral (HNR, CPP)",0.0
+T__cpps,Tara: eGeMAPS + Praat + EGG (mean over recordings),"Noise / cepstral (HNR, CPP)",0.0
+T__egg_cq_mean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Vocal-fold contact (EGG),0.0
+T__egg_cq_stddev,Tara: eGeMAPS + Praat + EGG (mean over recordings),Vocal-fold contact (EGG),0.0
+T__egg_f0_mean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Vocal-fold contact (EGG),0.0
+T__egg_period_cv,Tara: eGeMAPS + Praat + EGG (mean over recordings),Vocal-fold contact (EGG),0.0
+T__F0semitoneFrom27.5Hz_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Tara: eGeMAPS + Praat + EGG (mean over recordings),Pitch level & control,0.0
+T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__loudness_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_percentile20.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_percentile50.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_percentile80.0,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_pctlrange0-2,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_meanRisingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_stddevRisingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_meanFallingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__loudness_sma3_stddevFallingSlope,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__spectralFlux_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__spectralFlux_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc1_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc1_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc2_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc2_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc3_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc3_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc4_sma3_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc4_sma3_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__jitterLocal_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__jitterLocal_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__shimmerLocaldB_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__shimmerLocaldB_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Perturbation (jitter/shimmer),0.0
+T__HNRdBACF_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),"Noise / cepstral (HNR, CPP)",0.0
+T__HNRdBACF_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),"Noise / cepstral (HNR, CPP)",0.0
+T__logRelF0-H1-H2_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__logRelF0-H1-H2_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__logRelF0-H1-A3_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__logRelF0-H1-A3_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__F1frequency_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F1frequency_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F1bandwidth_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F1bandwidth_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F1amplitudeLogRelF0_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F1amplitudeLogRelF0_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2frequency_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2frequency_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2bandwidth_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2bandwidth_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2amplitudeLogRelF0_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F2amplitudeLogRelF0_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3frequency_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3frequency_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3bandwidth_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3bandwidth_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3amplitudeLogRelF0_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__F3amplitudeLogRelF0_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Formants / articulation,0.0
+T__alphaRatioV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__alphaRatioV_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__hammarbergIndexV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__hammarbergIndexV_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeV0-500_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeV0-500_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeV500-1500_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeV500-1500_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__spectralFluxV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__spectralFluxV_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc1V_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc1V_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc2V_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc2V_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc3V_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc3V_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc4V_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__mfcc4V_sma3nz_stddevNorm,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__alphaRatioUV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__hammarbergIndexUV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeUV0-500_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__slopeUV500-1500_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Spectral tilt (breathy/pressed),0.0
+T__spectralFluxUV_sma3nz_amean,Tara: eGeMAPS + Praat + EGG (mean over recordings),Not physiologically interpretable,0.0
+T__loudnessPeaksPerSec,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+T__VoicedSegmentsPerSec,Tara: eGeMAPS + Praat + EGG (mean over recordings),Voicing / breaks,0.0
+T__MeanVoicedSegmentLengthSec,Tara: eGeMAPS + Praat + EGG (mean over recordings),Voicing / breaks,0.0
+T__StddevVoicedSegmentLengthSec,Tara: eGeMAPS + Praat + EGG (mean over recordings),Voicing / breaks,0.0
+T__MeanUnvoicedSegmentLength,Tara: eGeMAPS + Praat + EGG (mean over recordings),Voicing / breaks,0.0
+T__StddevUnvoicedSegmentLength,Tara: eGeMAPS + Praat + EGG (mean over recordings),Voicing / breaks,0.0
+T__equivalentSoundLevel_dBp,Tara: eGeMAPS + Praat + EGG (mean over recordings),Loudness / effort,0.0
+C__range_a,Tara: pitch contrasts,Pitch level & control,0.1
+C__up_a,Tara: pitch contrasts,Pitch level & control,0.0
+C__down_a,Tara: pitch contrasts,Pitch level & control,0.1
+C__updown_asym_a,Tara: pitch contrasts,Pitch level & control,0.1
+C__glide_sd_a,Tara: pitch contrasts,Pitch level & control,0.3
+C__glide_range_a,Tara: pitch contrasts,Pitch level & control,0.3
+C__cpps_cost_up_a,Tara: pitch contrasts,Cost of pitch change,0.0
+C__jit_cost_up_a,Tara: pitch contrasts,Cost of pitch change,1.3
+C__hnr_cost_up_a,Tara: pitch contrasts,Cost of pitch change,0.0
+C__cq_shift_up_a,Tara: pitch contrasts,Vocal-fold contact (EGG),4.1
+C__cq_shift_dn_a,Tara: pitch contrasts,Vocal-fold contact (EGG),2.7
+C__sd_cost_up_a,Tara: pitch contrasts,Cost of pitch change,0.0
+C__sd_cost_dn_a,Tara: pitch contrasts,Cost of pitch change,0.1
+C__range_i,Tara: pitch contrasts,Pitch level & control,0.3
+C__up_i,Tara: pitch contrasts,Pitch level & control,0.1
+C__down_i,Tara: pitch contrasts,Pitch level & control,0.1
+C__updown_asym_i,Tara: pitch contrasts,Pitch level & control,0.3
+C__glide_sd_i,Tara: pitch contrasts,Pitch level & control,0.3
+C__glide_range_i,Tara: pitch contrasts,Pitch level & control,0.3
+C__cpps_cost_up_i,Tara: pitch contrasts,Cost of pitch change,0.1
+C__jit_cost_up_i,Tara: pitch contrasts,Cost of pitch change,0.9
+C__hnr_cost_up_i,Tara: pitch contrasts,Cost of pitch change,0.1
+C__cq_shift_up_i,Tara: pitch contrasts,Vocal-fold contact (EGG),2.7
+C__cq_shift_dn_i,Tara: pitch contrasts,Vocal-fold contact (EGG),1.5
+C__sd_cost_up_i,Tara: pitch contrasts,Cost of pitch change,0.1
+C__sd_cost_dn_i,Tara: pitch contrasts,Cost of pitch change,0.1
+C__range_u,Tara: pitch contrasts,Pitch level & control,0.1
+C__up_u,Tara: pitch contrasts,Pitch level & control,0.0
+C__down_u,Tara: pitch contrasts,Pitch level & control,0.1
+C__updown_asym_u,Tara: pitch contrasts,Pitch level & control,0.1
+C__glide_sd_u,Tara: pitch contrasts,Pitch level & control,0.3
+C__glide_range_u,Tara: pitch contrasts,Pitch level & control,0.3
+C__cpps_cost_up_u,Tara: pitch contrasts,Cost of pitch change,0.0
+C__jit_cost_up_u,Tara: pitch contrasts,Cost of pitch change,0.6
+C__hnr_cost_up_u,Tara: pitch contrasts,Cost of pitch change,0.0
+C__cq_shift_up_u,Tara: pitch contrasts,Vocal-fold contact (EGG),3.5
+C__cq_shift_dn_u,Tara: pitch contrasts,Vocal-fold contact (EGG),2.2
+C__sd_cost_up_u,Tara: pitch contrasts,Cost of pitch change,0.0
+C__sd_cost_dn_u,Tara: pitch contrasts,Cost of pitch change,0.1
+C__range_MEAN,Tara: pitch contrasts,Pitch level & control,0.1
+C__range_CV,Tara: pitch contrasts,Consistency across tasks,0.1
+C__up_MEAN,Tara: pitch contrasts,Pitch level & control,0.0
+C__up_CV,Tara: pitch contrasts,Consistency across tasks,0.0
+C__down_MEAN,Tara: pitch contrasts,Pitch level & control,0.1
+C__down_CV,Tara: pitch contrasts,Consistency across tasks,0.1
+C__glide_sd_MEAN,Tara: pitch contrasts,Pitch level & control,0.3
+C__glide_sd_CV,Tara: pitch contrasts,Consistency across tasks,0.3
+C__cpps_cost_up_MEAN,Tara: pitch contrasts,Cost of pitch change,0.0
+C__cpps_cost_up_CV,Tara: pitch contrasts,Consistency across tasks,0.0
+C__cq_shift_up_MEAN,Tara: pitch contrasts,Vocal-fold contact (EGG),1.7
+C__cq_shift_up_CV,Tara: pitch contrasts,Consistency across tasks,2.8
+P__egg_rise_frac,Sheylle: physiology,Vocal-fold contact (EGG),0.0
+P__egg_periodicity_med,Sheylle: physiology,Vocal-fold contact (EGG),0.0
+P__mic_egg_agreement,Sheylle: physiology,Vocal-fold contact (EGG),0.0
+P__egg_shape_irreg,Sheylle: physiology,Vocal-fold contact (EGG),0.0
+P__inconsistency,Sheylle: physiology,Consistency across tasks,0.0
+P__sentence_vowel_gap,Sheylle: physiology,Consistency across tasks,0.0
+P__inconsistency_adj,Sheylle: physiology,Consistency across tasks,0.0
