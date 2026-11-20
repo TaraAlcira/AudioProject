@@ -51,6 +51,8 @@ PHYSIO_RECORDING = ["egg_rise_frac", "egg_periodicity_med", "mic_egg_agreement",
 CONSISTENCY_TASKS = ["a_n", "a_h", "a_l", "i_n", "i_h", "i_l", "u_n", "u_h", "u_l", "phrase"]
 CONSISTENCY_FEATURES = {"jitter_local": 1, "shimmer_local": 1, "hnr_mean": -1, "cpps": -1}  # sign: + = worse
 EGG_CYCLE_POINTS = 100
+# Sheylle's per-task features (step 3b): one S__<task>__<feature> column per task
+SHEYLLE_TASKS = ["a_n", "a_h", "a_l", "a_lhl", "i_n", "u_n", "phrase"]
 
 # Physiological grouping of every feature (first matching rule wins); used later for SHAP shares
 PHYS_GROUPS = [

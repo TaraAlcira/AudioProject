@@ -7,6 +7,7 @@ Column prefixes:
   P__  S's physiology features:
          egg_rise_frac, egg_periodicity_med, mic_egg_agreement, egg_shape_irreg  (mean over sustained vowels)
          inconsistency, inconsistency_adj, sentence_vowel_gap                    (consistency across tasks)
+  S__  S's per-task features, S__<task>__<feature>, only if step 3b has been run
 
 The consistency measures z-score each task against healthy speakers of the same sex. That
 reference, and the severity correction in inconsistency_adj, use only speakers OUTSIDE the
@@ -36,7 +37,7 @@ VOWELS = ["a", "i", "u"]
 F0, F0SD, F0RANGE = ("F0semitoneFrom27.5Hz_sma3nz_amean", "F0semitoneFrom27.5Hz_sma3nz_stddevNorm",
                      "F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2")
 SOURCE = {"T": "Tara: eGeMAPS + Praat + EGG (mean over recordings)", "C": "Tara: pitch contrasts",
-          "P": "Sheylle: physiology"}
+          "P": "Sheylle: physiology", "S": "Sheylle: per-task features"}
 
 
 def tara_contrasts(df):
@@ -105,6 +106,14 @@ def consistency(rec, meta):
     return out
 
 
+def sheylle_block(s):
+    """S's per-task features: mean over the episode's sessions, one column per task x feature."""
+    feats = [c for c in s.select_dtypes("number").columns if c not in META | {"session_id"} | set(PHYSIO_RECORDING)]
+    wide = s.groupby(KEY + ["utterance"])[feats].mean().unstack("utterance")
+    wide.columns = [f"S__{t}__{f}" for f, t in wide.columns]
+    return wide
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--features", default=str(OUT / "features"))
@@ -128,7 +137,13 @@ def main():
 
     meta = ep.set_index(KEY)[["sex", "age", "fold", "demo_holdout", "source", "n_sessions"]]
     meta["n_recordings"] = rec.groupby(KEY).size()
-    df = meta.join(T, how="inner").join(C).join(P).reset_index()
+    df = meta.join(T, how="inner").join(C).join(P)
+    s_path = Path(args.features) / "features_sheylle.csv"
+    if s_path.exists():
+        df = df.join(sheylle_block(pd.read_csv(s_path)))
+    else:
+        print(f"No {s_path.name} yet (step 3b), building without the S block.")
+    df = df.reset_index()
     feats = [c for c in df.columns if "__" in c]
     keep = [c for c in feats if df[c].notna().mean() >= 0.5]
     dropped = sorted(set(feats) - set(keep))
