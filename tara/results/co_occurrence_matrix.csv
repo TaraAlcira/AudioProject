@@ -1,7 +1,0 @@
-,recurrent_laryngeal_paralysis,laryngitis,functional_dysphonia,hyperfunctional_dysphonia,psychogenic_dysphonia,spasmodic_dysphonia
-recurrent_laryngeal_paralysis,0,1,0,1,0,0
-laryngitis,1,0,0,7,0,0
-functional_dysphonia,0,0,0,0,14,0
-hyperfunctional_dysphonia,1,7,0,0,18,1
-psychogenic_dysphonia,0,0,14,18,0,0
-spasmodic_dysphonia,0,0,0,1,0,0

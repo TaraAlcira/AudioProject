@@ -1,0 +1,867 @@
+session_id,speaker_id,label,label_de,sex,age,date,fold,source,n_recordings
+5,5,healthy,healthy,m,22.220396988364133,1997-11-20,2,base_batch,13.0
+18,26,healthy,healthy,w,20.50650239561944,1997-11-21,3,base_batch,13.0
+19,20,healthy,healthy,w,23.416837782340863,1997-11-21,3,base_batch,13.0
+21,22,healthy,healthy,w,20.21081451060917,1997-11-21,1,base_batch,13.0
+22,23,healthy,healthy,w,21.683778234086244,1997-11-21,4,base_batch,13.0
+29,28,healthy,healthy,m,58.5845311430527,1997-12-05,4,base_batch,13.0
+30,29,healthy,healthy,w,56.1368925393566,1997-12-05,2,base_batch,13.0
+31,30,healthy,healthy,w,40.48459958932238,1997-12-05,1,base_batch,13.0
+32,31,healthy,healthy,m,45.16632443531827,1997-12-05,2,base_batch,13.0
+45,45,healthy,healthy,w,37.73305954825462,1997-12-18,0,base_batch,13.0
+46,46,healthy,healthy,w,28.032854209445585,1997-12-18,3,base_batch,13.0
+47,47,healthy,healthy,w,32.9637234770705,1998-01-08,4,base_batch,13.0
+63,63,healthy,healthy,m,44.9637234770705,1998-01-09,2,base_batch,13.0
+64,64,healthy,healthy,w,65.07871321013005,1998-01-12,0,base_batch,13.0
+65,65,healthy,healthy,w,73.69472963723477,1998-01-12,1,base_batch,13.0
+66,66,healthy,healthy,m,61.30869267624914,1998-01-12,3,base_batch,13.0
+67,69,healthy,healthy,m,59.40041067761807,1998-01-12,4,base_batch,13.0
+68,71,healthy,healthy,m,65.6125941136208,1998-01-12,2,base_batch,13.0
+69,72,healthy,healthy,m,50.614647501711154,1998-01-12,1,base_batch,13.0
+70,73,healthy,healthy,w,73.38261464750171,1998-01-12,3,base_batch,13.0
+71,74,healthy,healthy,w,53.776865160848736,1998-01-12,4,base_batch,13.0
+72,75,healthy,healthy,w,58.46680355920602,1998-01-12,2,base_batch,13.0
+74,77,healthy,healthy,m,57.76865160848734,1998-01-12,1,base_batch,13.0
+77,82,healthy,healthy,w,63.57563312799452,1998-01-13,4,base_batch,13.0
+78,79,healthy,healthy,w,62.72689938398357,1998-01-13,3,base_batch,13.0
+79,81,healthy,healthy,w,60.511978097193705,1998-01-13,2,base_batch,13.0
+80,83,healthy,healthy,w,49.53593429158111,1998-01-13,0,base_batch,13.0
+81,84,healthy,healthy,m,42.40383299110199,1998-01-13,1,base_batch,13.0
+82,87,healthy,healthy,w,49.738535249828885,1998-01-13,3,base_batch,13.0
+83,88,healthy,healthy,w,46.96235455167693,1998-01-13,1,base_batch,13.0
+84,89,healthy,healthy,m,60.55852156057495,1998-01-13,0,base_batch,13.0
+85,92,healthy,healthy,m,59.66324435318276,1998-01-15,4,base_batch,13.0
+86,94,healthy,healthy,w,61.72210814510609,1998-01-15,1,base_batch,13.0
+87,97,healthy,healthy,m,68.66255989048597,1998-01-15,0,base_batch,13.0
+88,100,healthy,healthy,w,45.5441478439425,1998-01-15,2,base_batch,13.0
+89,101,healthy,healthy,w,53.06502395619439,1998-01-15,3,base_batch,13.0
+90,104,healthy,healthy,w,75.20876112251882,1998-01-16,3,base_batch,13.0
+91,105,healthy,healthy,w,65.75770020533881,1998-01-16,1,base_batch,13.0
+92,108,healthy,healthy,m,68.75017111567419,1998-01-16,4,base_batch,13.0
+93,109,healthy,healthy,w,42.6694045174538,1998-01-16,2,base_batch,13.0
+94,110,healthy,healthy,w,55.05544147843943,1998-01-16,3,base_batch,13.0
+95,111,healthy,healthy,w,51.50444900752909,1998-01-16,2,base_batch,13.0
+96,112,healthy,healthy,m,69.97399041752224,1998-01-19,4,base_batch,13.0
+99,115,healthy,healthy,w,84.38056125941137,1998-01-19,3,base_batch,13.0
+100,117,healthy,healthy,m,66.55989048596851,1998-01-19,0,base_batch,13.0
+102,118,healthy,healthy,w,39.76454483230664,1998-01-20,1,base_batch,13.0
+104,120,healthy,healthy,w,48.56947296372348,1998-01-20,4,base_batch,13.0
+105,1302,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.26146475017111,1998-01-21,3,base_batch,13.0
+106,1303,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,59.44695414099932,1998-01-21,2,added,13.0
+107,1304,laryngitis,Laryngitis,m,60.09582477754962,1998-01-21,0,base_batch,13.0
+108,1305,recurrent_laryngeal_paralysis,Rekurrensparese,w,65.53045859000684,1998-01-21,1,base_batch,13.0
+112,122,healthy,healthy,w,31.7015742642026,1998-01-21,4,base_batch,13.0
+114,124,healthy,healthy,w,20.10130047912389,1998-01-21,0,base_batch,13.0
+116,126,healthy,healthy,w,40.8870636550308,1998-01-27,1,base_batch,13.0
+120,1312,recurrent_laryngeal_paralysis,Rekurrensparese,w,49.9356605065024,1998-01-28,3,base_batch,13.0
+121,128,healthy,healthy,w,21.00752908966461,1998-01-28,3,base_batch,13.0
+126,133,healthy,healthy,w,19.786447638603697,1998-01-28,3,base_batch,13.0
+128,1313,recurrent_laryngeal_paralysis,Rekurrensparese,m,47.460643394934976,1998-01-29,4,base_batch,13.0
+130,1316,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.07392197125257,1998-01-29,1,base_batch,13.0
+137,139,healthy,healthy,w,38.25872689938399,1998-01-29,4,base_batch,13.0
+138,1315,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.01574264202601,1998-01-29,0,base_batch,13.0
+139,1318,laryngitis,Laryngitis,m,18.10814510609172,1998-02-04,0,base_batch,13.0
+140,1319,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,44.6570841889117,1998-02-04,4,base_batch,13.0
+141,1320,laryngitis,Laryngitis,m,41.98220396988364,1998-02-04,2,base_batch,13.0
+142,1321,recurrent_laryngeal_paralysis,Rekurrensparese,w,62.49144421629021,1998-02-04,4,base_batch,13.0
+144,1323,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.593429158110883,1998-02-04,0,base_batch,13.0
+150,1329,recurrent_laryngeal_paralysis,Rekurrensparese,w,69.83983572895278,1998-02-11,3,base_batch,13.0
+151,81,psychogenic_dysphonia,Psychogene Dysphonie,w,60.59137577002053,1998-02-11,2,base_batch,13.0
+152,1331,recurrent_laryngeal_paralysis,Rekurrensparese,w,68.96646132785763,1998-02-11,1,base_batch,13.0
+153,1332,healthy,healthy,w,60.26283367556468,1998-02-11,2,base_batch,13.0
+155,1335,recurrent_laryngeal_paralysis,Rekurrensparese,m,44.78302532511978,1998-02-11,3,base_batch,13.0
+156,141,healthy,healthy,m,65.85352498288843,1998-02-11,4,base_batch,13.0
+157,142,healthy,healthy,w,54.09719370294319,1998-02-11,1,base_batch,13.0
+158,143,healthy,healthy,w,33.51129363449692,1998-02-11,2,base_batch,13.0
+159,1314,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,54.2258726899384,1998-02-11,0,base_batch,13.0
+160,1333,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,42.34907597535934,1998-02-12,1,base_batch,13.0
+348,1336,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,59.25530458590007,1998-03-03,2,base_batch,13.0
+350,1339,functional_dysphonia,Funktionelle Dysphonie,w,52.9034907597536,1998-03-04,3,base_batch,13.0
+351,1340,functional_dysphonia,Funktionelle Dysphonie,w,58.79534565366188,1998-03-04,4,base_batch,13.0
+352,1341,recurrent_laryngeal_paralysis,Rekurrensparese,m,74.9678302532512,1998-03-04,2,added,13.0
+355,120,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,48.68720054757016,1998-03-04,4,base_batch,13.0
+356,1342,recurrent_laryngeal_paralysis,Rekurrensparese,w,51.15400410677618,1998-03-11,1,base_batch,13.0
+358,1344,recurrent_laryngeal_paralysis,Rekurrensparese,m,69.45653661875428,1998-03-11,0,base_batch,13.0
+362,1305,recurrent_laryngeal_paralysis,Rekurrensparese,w,65.66461327857631,1998-03-11,1,base_batch,13.0
+363,1348,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.453798767967147,1998-03-18,3,base_batch,13.0
+364,1313,recurrent_laryngeal_paralysis,Rekurrensparese,m,47.59206023271732,1998-03-18,4,base_batch,13.0
+365,1350,recurrent_laryngeal_paralysis,Rekurrensparese,m,64.39698836413416,1998-03-18,0,base_batch,13.0
+366,1351,psychogenic_dysphonia,Psychogene Dysphonie,w,51.34565366187543,1998-03-19,4,base_batch,13.0
+448,1357,recurrent_laryngeal_paralysis,Rekurrensparese,w,34.776180698151954,1998-03-25,1,base_batch,13.0
+450,1359,recurrent_laryngeal_paralysis,Rekurrensparese,w,55.865845311430526,1998-03-25,2,base_batch,13.0
+492,1364,recurrent_laryngeal_paralysis,Rekurrensparese,m,73.7659137577002,1998-04-01,4,base_batch,13.0
+493,1365,laryngitis,Laryngitis,m,37.01848049281314,1998-04-01,0,base_batch,13.0
+497,1368,laryngitis,Laryngitis,m,39.52908966461328,1998-04-22,1,added,13.0
+498,1369,laryngitis,Laryngitis,w,26.51882272416153,1998-04-22,3,base_batch,13.0
+499,1372,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,28.90075290896646,1998-04-22,2,base_batch,13.0
+563,1378,laryngitis,Laryngitis,m,28.725530458590008,1998-04-29,4,base_batch,13.0
+565,1382,recurrent_laryngeal_paralysis,Rekurrensparese,w,54.5927446954141,1998-04-29,1,base_batch,13.0
+568,1379,laryngitis,Laryngitis,w,59.29911019849418,1998-04-29,0,base_batch,13.0
+627,1383,recurrent_laryngeal_paralysis,Rekurrensparese,w,45.18001368925393,1998-05-06,2,added,13.0
+629,1385,recurrent_laryngeal_paralysis,Rekurrensparese,m,50.30527036276523,1998-05-06,3,base_batch,13.0
+631,1388,functional_dysphonia,Funktionelle Dysphonie,m,62.71594798083505,1998-05-06,0,base_batch,13.0
+632,1389,recurrent_laryngeal_paralysis,Rekurrensparese,w,56.580424366872,1998-05-06,3,added,13.0
+633,1390,recurrent_laryngeal_paralysis,Rekurrensparese,w,69.42642026009582,1998-05-06,1,base_batch,13.0
+634,1391,functional_dysphonia,Funktionelle Dysphonie,m,49.492128678986994,1998-05-06,2,base_batch,13.0
+669,1396,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.169062286105408,1998-05-13,2,base_batch,13.0
+670,1397,recurrent_laryngeal_paralysis,Rekurrensparese,m,76.7173169062286,1998-05-13,3,base_batch,13.0
+671,1398,recurrent_laryngeal_paralysis,Rekurrensparese,w,66.02600958247776,1998-05-13,4,base_batch,13.0
+676,604,healthy,healthy,w,20.9637234770705,1998-05-14,0,base_batch,13.0
+697,622,healthy,healthy,w,20.04928131416838,1998-05-15,2,base_batch,13.0
+712,1404,recurrent_laryngeal_paralysis,Rekurrensparese,w,42.21218343600274,1998-05-20,2,base_batch,13.0
+715,1407,laryngitis,Laryngitis,w,63.68788501026694,1998-05-20,0,added,13.0
+716,1408,recurrent_laryngeal_paralysis,Rekurrensparese,w,43.11019849418207,1998-05-20,4,base_batch,13.0
+718,1410,functional_dysphonia,Funktionelle Dysphonie,m,54.25051334702259,1998-05-20,0,added,13.0
+722,1414,functional_dysphonia,Funktionelle Dysphonie,w,58.77344284736482,1998-05-27,1,base_batch,13.0
+723,1416,functional_dysphonia,Funktionelle Dysphonie,m,37.32511978097194,1998-05-27,2,added,13.0
+724,1417,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,45.57700205338809,1998-05-27,2,base_batch,13.0
+725,1419,recurrent_laryngeal_paralysis,Rekurrensparese,w,65.97672826830937,1998-05-27,4,base_batch,13.0
+726,1420,recurrent_laryngeal_paralysis,Rekurrensparese,m,66.3025325119781,1998-05-27,3,base_batch,13.0
+727,1415,functional_dysphonia,Funktionelle Dysphonie,w,36.681724845995895,1998-05-27,0,base_batch,13.0
+728,1305,recurrent_laryngeal_paralysis,Rekurrensparese,w,65.8754277891855,1998-05-27,1,base_batch,13.0
+729,1421,functional_dysphonia,Funktionelle Dysphonie,w,36.45722108145106,1998-05-28,2,base_batch,13.0
+730,1422,functional_dysphonia,Funktionelle Dysphonie,m,60.35044490075291,1998-05-28,3,base_batch,13.0
+741,1351,psychogenic_dysphonia,Psychogene Dysphonie,w,51.53730321697468,1998-05-28,4,base_batch,13.0
+743,647,healthy,healthy,w,31.923340177960306,1998-05-29,2,base_batch,13.0
+818,1430,laryngitis,Laryngitis,m,72.11498973305955,1998-06-10,1,added,13.0
+823,1435,psychogenic_dysphonia,Psychogene Dysphonie,m,49.88637919233402,1998-06-24,4,base_batch,13.0
+825,1437,recurrent_laryngeal_paralysis,Rekurrensparese,w,49.02669404517454,1998-06-24,0,base_batch,13.0
+827,1439,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,39.50171115674196,1998-06-24,1,base_batch,13.0
+828,1440,laryngitis,Laryngitis,w,50.16837782340863,1998-06-24,1,added,13.0
+829,1441,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,71.41957563312799,1998-06-24,3,base_batch,13.0
+831,719,healthy,healthy,w,57.06776180698152,1998-06-24,1,base_batch,13.0
+848,1447,psychogenic_dysphonia,Psychogene Dysphonie,w,50.2340862422998,1998-07-01,2,base_batch,13.0
+849,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,73.94113620807666,1998-07-01,4,base_batch,13.0
+850,1449,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,62.20123203285421,1998-07-01,0,added,13.0
+851,1450,functional_dysphonia,Funktionelle Dysphonie,w,53.30595482546201,1998-07-01,2,added,13.0
+852,732,healthy,healthy,w,63.17864476386037,1998-07-01,3,base_batch,13.0
+854,1452,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,23.04449007529089,1998-07-08,4,base_batch,13.0
+855,1453,recurrent_laryngeal_paralysis,Rekurrensparese,w,72.8268309377139,1998-07-08,3,base_batch,13.0
+857,1457,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,41.97125256673511,1998-07-08,0,base_batch,13.0
+859,1459,recurrent_laryngeal_paralysis,Rekurrensparese,w,53.77138945927447,1998-07-08,1,added,13.0
+864,1456,recurrent_laryngeal_paralysis,Rekurrensparese,w,27.479808350444905,1998-07-08,0,base_batch,13.0
+868,1461,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,49.497604380561256,1998-07-15,3,base_batch,13.0
+869,1462,recurrent_laryngeal_paralysis,Rekurrensparese,w,67.74811772758385,1998-07-15,2,base_batch,13.0
+871,1467,laryngitis,Laryngitis,w,59.26078028747433,1998-07-15,4,base_batch,13.0
+874,1470,recurrent_laryngeal_paralysis,Rekurrensparese,w,50.67214236824093,1998-07-15,4,base_batch,13.0
+877,1414,psychogenic_dysphonia,Psychogene Dysphonie,w,58.90759753593429,1998-07-15,1,base_batch,13.0
+878,1358,functional_dysphonia,Funktionelle Dysphonie,w,58.91581108829569,1998-07-15,0,base_batch,13.0
+879,1398,recurrent_laryngeal_paralysis,Rekurrensparese,w,66.19849418206708,1998-07-15,4,base_batch,13.0
+880,1473,recurrent_laryngeal_paralysis,Rekurrensparese,w,56.24093086926762,1998-07-22,2,base_batch,13.0
+883,1477,recurrent_laryngeal_paralysis,Rekurrensparese,m,65.42642026009582,1998-07-22,1,base_batch,13.0
+884,1478,laryngitis,Laryngitis,m,71.82477754962355,1998-07-22,3,added,13.0
+885,1479,psychogenic_dysphonia,Psychogene Dysphonie,w,53.91101984941821,1998-07-22,1,base_batch,13.0
+886,1480,laryngitis,Laryngitis,w,50.54346338124572,1998-07-22,0,added,13.0
+887,1386,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.90896646132786,1998-07-22,4,base_batch,13.0
+888,1482,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,43.45516769336072,1998-07-22,2,base_batch,13.0
+890,120,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,49.1170431211499,1998-08-08,4,base_batch,13.0
+893,1488,recurrent_laryngeal_paralysis,Rekurrensparese,w,50.217659137577,1998-08-26,3,base_batch,13.0
+894,1489,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,73.33607118412047,1998-08-26,1,base_batch,13.0
+896,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,74.09445585215606,1998-08-26,4,base_batch,13.0
+897,1484,recurrent_laryngeal_paralysis,Rekurrensparese,m,81.28131416837782,1998-08-26,3,base_batch,13.0
+898,1490,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,28.70636550308008,1998-09-02,2,base_batch,13.0
+902,1495,laryngitis,Laryngitis,m,68.75290896646133,1998-09-02,3,base_batch,13.0
+904,1498,laryngitis,Laryngitis,m,48.93908281998631,1998-09-02,4,base_batch,13.0
+908,1385,recurrent_laryngeal_paralysis,Rekurrensparese,m,50.63107460643395,1998-09-02,3,base_batch,13.0
+909,1501,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,49.86173853524983,1998-09-09,4,base_batch,13.0
+910,1502,laryngitis,Laryngitis,m,40.68720054757016,1998-09-09,0,added,13.0
+911,1503,psychogenic_dysphonia,Psychogene Dysphonie,m,28.903490759753595,1998-09-09,1,base_batch,13.0
+912,1477,recurrent_laryngeal_paralysis,Rekurrensparese,m,65.56057494866529,1998-09-09,1,base_batch,13.0
+913,1505,functional_dysphonia,Funktionelle Dysphonie,w,38.25872689938399,1998-09-09,2,base_batch,13.0
+914,1313,recurrent_laryngeal_paralysis,Rekurrensparese,m,48.07118412046543,1998-09-09,4,base_batch,13.0
+917,1510,psychogenic_dysphonia,Psychogene Dysphonie,w,58.34907597535934,1998-09-09,4,base_batch,13.0
+918,1495,laryngitis,Laryngitis,m,68.77207392197126,1998-09-09,3,base_batch,13.0
+919,1511,laryngitis,Laryngitis,w,25.806981519507183,1998-09-16,3,base_batch,13.0
+922,1514,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,61.724845995893226,1998-09-16,0,base_batch,13.0
+924,1516,recurrent_laryngeal_paralysis,Rekurrensparese,w,73.43737166324435,1998-09-16,1,base_batch,13.0
+926,1518,recurrent_laryngeal_paralysis,Rekurrensparese,w,21.45106091718001,1998-09-30,2,base_batch,13.0
+928,1521,recurrent_laryngeal_paralysis,Rekurrensparese,w,25.76865160848734,1998-09-30,3,base_batch,13.0
+929,74,recurrent_laryngeal_paralysis,Rekurrensparese,w,54.49144421629021,1998-09-30,4,base_batch,13.0
+930,1522,laryngitis,Laryngitis,m,22.04791238877481,1998-10-07,4,added,13.0
+931,1523,laryngitis,Laryngitis,w,52.8952772073922,1998-10-07,0,base_batch,13.0
+934,1526,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,26.050650239561943,1998-10-14,2,base_batch,13.0
+935,1527,laryngitis,Laryngitis,m,32.72553045859001,1998-10-14,4,added,13.0
+941,745,healthy,healthy,m,50.012320328542096,1998-10-26,3,base_batch,13.0
+942,746,healthy,healthy,m,32.71184120465435,1998-10-26,0,base_batch,13.0
+943,747,healthy,healthy,m,45.62354551676933,1998-10-26,1,base_batch,13.0
+945,750,healthy,healthy,m,48.6652977412731,1998-10-26,2,base_batch,13.0
+946,751,healthy,healthy,m,37.327857631759066,1998-10-26,3,base_batch,13.0
+947,752,healthy,healthy,m,42.65571526351814,1998-10-26,4,base_batch,13.0
+949,755,healthy,healthy,m,39.36481861738535,1998-10-26,2,base_batch,13.0
+950,758,healthy,healthy,m,34.261464750171115,1998-10-26,1,base_batch,13.0
+951,754,healthy,healthy,m,32.29295003422313,1998-10-26,1,base_batch,13.0
+952,756,healthy,healthy,m,32.92539356605065,1998-10-26,4,base_batch,13.0
+953,757,healthy,healthy,m,37.59342915811088,1998-10-26,2,base_batch,13.0
+954,759,healthy,healthy,m,49.80698151950719,1998-10-26,0,base_batch,13.0
+956,740,healthy,healthy,m,34.82546201232033,1998-10-26,4,base_batch,13.0
+958,742,healthy,healthy,m,42.88569472963724,1998-10-26,0,base_batch,13.0
+959,743,healthy,healthy,m,40.2217659137577,1998-10-26,1,base_batch,13.0
+960,744,healthy,healthy,m,49.90828199863108,1998-10-26,2,base_batch,13.0
+961,762,healthy,healthy,m,36.92539356605065,1998-10-27,0,base_batch,13.0
+962,763,healthy,healthy,w,30.466803559206024,1998-10-27,0,base_batch,13.0
+963,764,healthy,healthy,m,44.80492813141684,1998-10-27,2,base_batch,13.0
+964,765,healthy,healthy,m,40.26830937713895,1998-10-27,3,base_batch,13.0
+965,766,healthy,healthy,m,38.19301848049281,1998-10-27,1,base_batch,13.0
+967,770,healthy,healthy,m,28.580424366872005,1998-10-27,4,base_batch,13.0
+968,771,healthy,healthy,m,36.380561259411365,1998-10-27,2,base_batch,13.0
+969,773,healthy,healthy,m,32.440793976728266,1998-10-27,4,base_batch,13.0
+970,774,healthy,healthy,m,41.61533196440794,1998-10-27,1,base_batch,13.0
+972,776,healthy,healthy,m,27.84120465434634,1998-10-27,0,base_batch,13.0
+973,777,healthy,healthy,m,35.75085557837098,1998-10-27,0,base_batch,13.0
+974,778,healthy,healthy,m,41.89733059548254,1998-10-27,1,base_batch,13.0
+975,779,healthy,healthy,m,35.1047227926078,1998-10-27,2,base_batch,13.0
+978,782,healthy,healthy,m,40.59958932238193,1998-10-27,3,base_batch,13.0
+980,760,healthy,healthy,m,41.74948665297741,1998-10-27,4,base_batch,13.0
+981,768,healthy,healthy,m,31.457905544147845,1998-10-27,2,base_batch,13.0
+982,772,healthy,healthy,m,34.195756331279945,1998-10-27,3,base_batch,13.0
+983,785,healthy,healthy,m,44.31759069130732,1998-10-27,1,base_batch,13.0
+984,790,healthy,healthy,m,32.24914442162902,1998-10-27,2,base_batch,13.0
+985,761,healthy,healthy,m,38.3709787816564,1998-10-27,3,base_batch,13.0
+986,769,healthy,healthy,m,32.290212183436005,1998-10-27,3,base_batch,13.0
+987,784,healthy,healthy,m,34.444900752908964,1998-10-28,4,base_batch,13.0
+988,786,healthy,healthy,m,34.59822039698837,1998-10-28,3,base_batch,13.0
+989,787,healthy,healthy,m,40.257357973990416,1998-10-28,0,base_batch,13.0
+991,789,healthy,healthy,m,40.74743326488706,1998-10-28,4,base_batch,13.0
+996,796,healthy,healthy,m,31.381245722108144,1998-10-28,0,base_batch,13.0
+1003,802,healthy,healthy,m,35.4113620807666,1998-10-29,1,base_batch,13.0
+1004,803,healthy,healthy,m,33.65366187542779,1998-10-29,3,base_batch,13.0
+1005,804,healthy,healthy,m,43.10198494182067,1998-10-29,4,base_batch,13.0
+1006,805,healthy,healthy,w,32.580424366872,1998-10-29,0,base_batch,13.0
+1007,806,healthy,healthy,m,42.392881587953454,1998-10-29,1,base_batch,13.0
+1008,808,healthy,healthy,m,50.71047227926078,1998-10-29,4,base_batch,13.0
+1009,809,healthy,healthy,m,40.35044490075291,1998-10-29,3,base_batch,13.0
+1010,810,healthy,healthy,m,31.572895277207397,1998-10-29,1,base_batch,13.0
+1013,814,healthy,healthy,m,44.82956878850103,1998-10-29,2,base_batch,13.0
+1014,815,healthy,healthy,m,40.02464065708419,1998-10-29,3,base_batch,13.0
+1015,816,healthy,healthy,m,37.5523613963039,1998-10-29,4,base_batch,13.0
+1016,818,healthy,healthy,m,38.26694045174538,1998-10-29,2,base_batch,13.0
+1017,820,healthy,healthy,m,40.06297056810404,1998-10-29,0,base_batch,13.0
+1018,801,healthy,healthy,m,39.49623545516769,1998-10-29,2,base_batch,13.0
+1019,811,healthy,healthy,m,48.98015058179329,1998-10-29,0,base_batch,13.0
+1021,807,healthy,healthy,m,41.13620807665982,1998-10-29,2,base_batch,13.0
+1022,821,healthy,healthy,w,45.5523613963039,1998-11-01,1,base_batch,13.0
+1023,822,healthy,healthy,m,41.1170431211499,1998-11-02,3,base_batch,13.0
+1024,823,healthy,healthy,w,37.81519507186858,1998-11-02,2,base_batch,13.0
+1025,824,healthy,healthy,m,42.392881587953454,1998-11-02,3,base_batch,13.0
+1026,825,healthy,healthy,m,42.6776180698152,1998-11-02,4,base_batch,13.0
+1027,826,healthy,healthy,m,48.610540725530456,1998-11-02,4,base_batch,13.0
+1028,827,healthy,healthy,m,41.94387405886379,1998-11-02,4,base_batch,13.0
+1029,828,healthy,healthy,w,41.07597535934291,1998-11-02,2,base_batch,13.0
+1030,829,healthy,healthy,m,49.223819301848046,1998-11-02,0,base_batch,13.0
+1031,830,healthy,healthy,m,44.19164955509925,1998-11-02,1,base_batch,13.0
+1032,833,healthy,healthy,m,37.50855578370979,1998-11-02,1,base_batch,13.0
+1033,834,healthy,healthy,m,45.95208761122519,1998-11-02,3,base_batch,13.0
+1036,831,healthy,healthy,m,39.252566735112936,1998-11-02,3,base_batch,13.0
+1037,1533,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,50.8062970568104,1998-11-04,3,base_batch,13.0
+1040,1536,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.74401095140315,1998-11-04,1,base_batch,13.0
+1042,1538,psychogenic_dysphonia,Psychogene Dysphonie,m,47.23887748117728,1998-11-04,2,base_batch,13.0
+1043,1539,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,42.57631759069131,1998-11-11,3,base_batch,13.0
+1044,1540,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.55920602327173,1998-11-11,1,added,13.0
+1046,1542,laryngitis,Laryngitis,w,47.21697467488022,1998-11-11,4,added,13.0
+1047,1543,laryngitis,Laryngitis,w,54.40930869267625,1998-11-11,0,added,13.0
+1049,1545,recurrent_laryngeal_paralysis,Rekurrensparese,w,50.53251197809719,1998-11-11,1,base_batch,13.0
+1050,1546,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,36.18891170431211,1998-11-11,1,base_batch,13.0
+1053,1551,psychogenic_dysphonia,Psychogene Dysphonie,w,37.04859685147159,1998-11-18,2,base_batch,13.0
+1054,1552,recurrent_laryngeal_paralysis,Rekurrensparese,w,24.67898699520876,1998-11-18,4,base_batch,13.0
+1058,1355,psychogenic_dysphonia,Psychogene Dysphonie,m,58.52703627652293,1998-11-18,3,base_batch,13.0
+1062,839,healthy,healthy,m,31.644079397672822,1998-11-19,0,base_batch,13.0
+1063,840,healthy,healthy,m,34.65571526351814,1998-11-19,0,base_batch,13.0
+1065,842,healthy,healthy,w,19.73716632443532,1998-11-19,1,base_batch,13.0
+1067,844,healthy,healthy,w,33.75496235455168,1998-11-19,2,base_batch,13.0
+1071,850,healthy,healthy,m,29.190965092402465,1998-11-19,3,base_batch,13.0
+1072,851,healthy,healthy,m,32.511978097193705,1998-11-19,2,base_batch,13.0
+1074,854,healthy,healthy,m,32.02190280629706,1998-11-19,4,base_batch,13.0
+1075,855,healthy,healthy,m,30.527036276522928,1998-11-19,0,base_batch,13.0
+1077,858,healthy,healthy,m,33.034907597535934,1998-11-19,2,base_batch,13.0
+1078,846,healthy,healthy,m,31.301848049281315,1998-11-19,4,base_batch,13.0
+1079,849,healthy,healthy,m,35.12936344969199,1998-11-19,0,base_batch,13.0
+1080,852,healthy,healthy,m,32.2217659137577,1998-11-19,1,base_batch,13.0
+1081,857,healthy,healthy,m,32.68993839835729,1998-11-19,1,base_batch,13.0
+1083,1555,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,50.050650239561946,1998-11-25,0,base_batch,13.0
+1085,1557,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,43.70704996577687,1998-11-25,3,added,13.0
+1088,1562,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,55.98631074606434,1998-11-25,0,base_batch,13.0
+1091,860,healthy,healthy,m,34.21218343600274,1998-11-26,3,base_batch,13.0
+1092,861,healthy,healthy,m,31.874058863791923,1998-11-26,0,base_batch,13.0
+1093,862,healthy,healthy,m,28.692676249144423,1998-11-26,1,base_batch,13.0
+1101,872,healthy,healthy,w,18.98425735797399,1998-11-26,4,base_batch,13.0
+1104,877,healthy,healthy,w,18.55989048596852,1998-11-26,4,base_batch,13.0
+1112,876,healthy,healthy,w,19.28268309377139,1998-11-26,1,base_batch,13.0
+1113,1563,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,26.537987679671456,1998-12-02,4,base_batch,12.0
+1118,1569,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.75496235455168,1998-12-02,2,base_batch,13.0
+1119,1570,laryngitis,Laryngitis,w,62.40657084188912,1998-12-02,4,base_batch,13.0
+1120,1350,recurrent_laryngeal_paralysis,Rekurrensparese,m,65.10609171800137,1998-12-02,0,base_batch,13.0
+1128,890,healthy,healthy,w,19.68240930869268,1998-12-03,2,base_batch,13.0
+1149,913,healthy,healthy,w,19.920602327173167,1998-12-04,0,base_batch,13.0
+1161,1578,laryngitis,Laryngitis,m,33.054072553045856,1998-12-09,0,base_batch,13.0
+1163,1495,laryngitis,Laryngitis,m,69.02121834360027,1998-12-09,3,base_batch,13.0
+1166,1581,recurrent_laryngeal_paralysis,Rekurrensparese,w,54.28062970568104,1998-12-10,1,base_batch,13.0
+1181,934,healthy,healthy,m,32.26557152635181,1998-12-10,3,base_batch,13.0
+1188,1587,laryngitis,Laryngitis,w,28.34496919917865,1998-12-16,4,added,13.0
+1189,1588,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,25.65366187542779,1998-12-16,0,base_batch,13.0
+1192,1570,laryngitis,Laryngitis,w,62.44490075290896,1998-12-16,4,base_batch,13.0
+1193,1586,functional_dysphonia,Funktionelle Dysphonie,w,63.75359342915811,1998-12-16,3,added,13.0
+1198,1510,psychogenic_dysphonia,Psychogene Dysphonie,w,58.67488021902806,1999-01-06,4,base_batch,13.0
+1200,1596,functional_dysphonia,Funktionelle Dysphonie,w,44.276522929500345,1999-01-13,0,base_batch,13.0
+1204,1601,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.032169746748803,1999-01-13,1,base_batch,13.0
+1206,1386,recurrent_laryngeal_paralysis,Rekurrensparese,w,65.38809034907598,1999-01-13,4,base_batch,13.0
+1214,938,healthy,healthy,w,31.498973305954827,1999-01-14,0,base_batch,13.0
+1221,1550,laryngitis,Laryngitis,w,32.99383983572896,1999-01-20,3,added,13.0
+1222,1466,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.44558521560575,1999-01-20,4,base_batch,13.0
+1223,1611,recurrent_laryngeal_paralysis,Rekurrensparese,m,36.865160848733744,1999-01-27,2,base_batch,13.0
+1225,1613,psychogenic_dysphonia,Psychogene Dysphonie,m,59.20876112251882,1999-01-27,2,base_batch,13.0
+1228,1616,laryngitis,Laryngitis,w,47.83299110198495,1999-01-27,3,base_batch,13.0
+1229,1617,laryngitis,Laryngitis,w,37.637234770705,1999-01-27,4,added,13.0
+1233,1619,laryngitis,Laryngitis,w,43.54551676933607,1999-02-03,1,base_batch,13.0
+1235,1621,laryngitis,Laryngitis,m,53.20191649555099,1999-02-03,2,base_batch,13.0
+1237,1623,laryngitis,Laryngitis,m,45.57426420260096,1999-02-03,3,base_batch,13.0
+1240,1627,functional_dysphonia,Funktionelle Dysphonie,w,54.83093771389459,1999-02-17,4,base_batch,13.0
+1241,1628,functional_dysphonia,Funktionelle Dysphonie,w,38.80082135523614,1999-02-17,4,added,13.0
+1244,1593,functional_dysphonia,Funktionelle Dysphonie,w,39.7864476386037,1999-02-17,3,base_batch,13.0
+1246,1621,laryngitis,Laryngitis,m,53.24024640657084,1999-02-17,2,base_batch,13.0
+1248,1634,laryngitis,Laryngitis,w,59.79192334017796,1999-02-24,1,added,13.0
+1249,1635,recurrent_laryngeal_paralysis,Rekurrensparese,w,33.87268993839836,1999-02-24,0,base_batch,13.0
+1254,1593,functional_dysphonia,Funktionelle Dysphonie,w,39.80561259411362,1999-02-24,3,base_batch,13.0
+1256,1642,recurrent_laryngeal_paralysis,Rekurrensparese,w,40.629705681040384,1999-03-03,4,base_batch,13.0
+1257,1643,laryngitis,Laryngitis,w,32.21081451060917,1999-03-03,1,base_batch,13.0
+1259,1645,laryngitis,Laryngitis,m,47.90965092402464,1999-03-03,1,base_batch,13.0
+1260,1649,laryngitis,Laryngitis,w,30.031485284052017,1999-03-03,2,base_batch,13.0
+1262,1614,recurrent_laryngeal_paralysis,Rekurrensparese,w,42.48596851471595,1999-03-03,1,base_batch,13.0
+1263,1635,recurrent_laryngeal_paralysis,Rekurrensparese,w,33.89185489390828,1999-03-03,0,base_batch,13.0
+1264,1646,laryngitis,Laryngitis,m,65.35797399041752,1999-03-03,0,base_batch,13.0
+1265,1652,laryngitis,Laryngitis,w,49.073237508555785,1999-03-10,3,base_batch,13.0
+1269,1311,laryngitis,Laryngitis,m,58.95687885010267,1999-03-10,2,base_batch,13.0
+1270,1641,recurrent_laryngeal_paralysis,Rekurrensparese,m,60.65982203969884,1999-03-10,3,base_batch,13.0
+1271,1385,recurrent_laryngeal_paralysis,Rekurrensparese,m,51.16769336071184,1999-03-17,3,base_batch,13.0
+1272,1658,recurrent_laryngeal_paralysis,Rekurrensparese,w,27.789185489390828,1999-03-17,4,base_batch,13.0
+1274,1617,laryngitis,Laryngitis,w,37.77138945927447,1999-03-17,4,added,13.0
+1277,1641,recurrent_laryngeal_paralysis,Rekurrensparese,m,60.67898699520876,1999-03-17,3,base_batch,13.0
+1278,946,healthy,healthy,w,34.09719370294319,1999-03-17,3,base_batch,13.0
+1280,936,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,19.980835044490075,1999-03-17,1,base_batch,13.0
+1281,1663,functional_dysphonia,Funktionelle Dysphonie,w,22.168377823408623,1999-03-17,0,base_batch,13.0
+1282,1668,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,40.93360711841205,1999-03-24,2,base_batch,13.0
+1283,1669,laryngitis,Laryngitis,m,36.73100616016427,1999-03-24,4,base_batch,13.0
+1284,1671,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,33.68104038329911,1999-03-24,4,base_batch,13.0
+1285,1673,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,64.22176591375771,1999-03-24,0,added,13.0
+1289,1641,recurrent_laryngeal_paralysis,Rekurrensparese,m,60.69815195071869,1999-03-24,3,base_batch,13.0
+1292,1614,recurrent_laryngeal_paralysis,Rekurrensparese,w,42.54346338124572,1999-03-24,1,base_batch,13.0
+1293,1678,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.09034907597535,1999-04-14,2,base_batch,13.0
+1294,1679,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,39.54551676933607,1999-04-14,3,added,13.0
+1295,1680,laryngitis,Laryngitis,w,41.83436002737851,1999-04-14,3,base_batch,13.0
+1300,1685,laryngitis,Laryngitis,w,30.546201232032853,1999-04-21,1,base_batch,13.0
+1301,1686,laryngitis,Laryngitis,m,60.23545516769336,1999-04-21,0,base_batch,13.0
+1304,1689,recurrent_laryngeal_paralysis,Rekurrensparese,m,61.163586584531146,1999-04-21,1,base_batch,13.0
+1306,1691,psychogenic_dysphonia,Psychogene Dysphonie,w,48.61327857631759,1999-04-21,2,base_batch,13.0
+1307,1692,laryngitis,Laryngitis,m,48.79123887748118,1999-04-21,3,base_batch,13.0
+1308,947,healthy,healthy,m,28.550308008213552,1999-04-21,2,base_batch,13.0
+1309,1694,functional_dysphonia,Funktionelle Dysphonie,w,42.68856947296372,1999-04-28,0,added,13.0
+1310,1695,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,26.313483915126625,1999-04-28,4,base_batch,13.0
+1311,1697,laryngitis,Laryngitis,w,53.13073237508556,1999-04-28,1,base_batch,13.0
+1314,1397,recurrent_laryngeal_paralysis,Rekurrensparese,m,77.67556468172485,1999-04-28,3,base_batch,13.0
+1315,1693,laryngitis,Laryngitis,m,57.30047912388775,1999-04-29,2,base_batch,13.0
+1318,1702,functional_dysphonia,Funktionelle Dysphonie,m,40.38603696098563,1999-05-05,3,base_batch,13.0
+1319,1705,psychogenic_dysphonia,Psychogene Dysphonie,w,39.279945242984255,1999-05-05,4,base_batch,13.0
+1324,1708,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,47.61943874058864,1999-05-12,0,base_batch,13.0
+1325,1611,recurrent_laryngeal_paralysis,Rekurrensparese,m,37.15263518138261,1999-05-12,2,base_batch,13.0
+1326,1710,functional_dysphonia,Funktionelle Dysphonie,w,56.67077344284736,1999-05-12,1,base_batch,13.0
+1327,1712,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,36.473648186173854,1999-05-12,2,base_batch,13.0
+1328,1713,functional_dysphonia,Funktionelle Dysphonie,m,32.3668720054757,1999-05-12,3,base_batch,13.0
+1329,1714,psychogenic_dysphonia,Psychogene Dysphonie,w,51.8631074606434,1999-05-12,4,base_batch,13.0
+1330,1716,recurrent_laryngeal_paralysis,Rekurrensparese,w,59.71252566735113,1999-05-12,3,base_batch,13.0
+1331,1401,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,42.392881587953454,1999-05-12,1,base_batch,13.0
+1336,1719,healthy,healthy,m,49.8507871321013,1999-05-19,0,base_batch,13.0
+1337,1722,psychogenic_dysphonia,Psychogene Dysphonie,w,41.889117043121146,1999-05-19,4,base_batch,13.0
+1340,1699,psychogenic_dysphonia,Psychogene Dysphonie,w,51.115674195756334,1999-05-19,1,base_batch,13.0
+1352,962,healthy,healthy,w,35.115674195756334,1999-05-20,4,base_batch,13.0
+1359,23,healthy,healthy,w,23.17590691307324,1999-05-20,4,base_batch,13.0
+1379,1727,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,38.58726899383984,1999-05-26,2,base_batch,13.0
+1380,1729,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,48.7501711156742,1999-05-26,0,base_batch,13.0
+1382,1733,recurrent_laryngeal_paralysis,Rekurrensparese,w,48.87337440109514,1999-05-26,3,added,13.0
+1384,1699,psychogenic_dysphonia,Psychogene Dysphonie,w,51.134839151266256,1999-05-26,1,base_batch,13.0
+1388,1739,laryngitis,Laryngitis,w,56.44900752908966,1999-06-02,1,base_batch,13.0
+1390,1678,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.22450376454483,1999-06-02,2,base_batch,13.0
+1394,1415,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,37.6974674880219,1999-06-02,0,base_batch,13.0
+1397,1747,recurrent_laryngeal_paralysis,Rekurrensparese,w,67.38124572210815,1999-06-09,2,base_batch,13.0
+1399,1751,recurrent_laryngeal_paralysis,Rekurrensparese,m,72.25462012320328,1999-06-09,0,base_batch,13.0
+1402,1614,recurrent_laryngeal_paralysis,Rekurrensparese,w,42.75427789185489,1999-06-09,1,base_batch,13.0
+1404,1755,laryngitis,Laryngitis,w,59.14305270362765,1999-06-16,1,base_batch,13.0
+1405,1756,laryngitis,Laryngitis,w,36.0082135523614,1999-06-16,4,base_batch,13.0
+1406,1757,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.460643394934976,1999-06-16,2,base_batch,13.0
+1407,1758,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.02943189596167,1999-06-16,0,base_batch,13.0
+1408,1759,psychogenic_dysphonia,Psychogene Dysphonie,w,65.17453798767967,1999-06-16,3,base_batch,13.0
+1414,1765,laryngitis,Laryngitis,m,60.16974674880219,1999-06-23,1,base_batch,13.0
+1415,1766,functional_dysphonia,Funktionelle Dysphonie,w,55.32101300479124,1999-06-23,3,base_batch,13.0
+1421,1699,psychogenic_dysphonia,Psychogene Dysphonie,w,51.21149897330596,1999-06-23,1,base_batch,13.0
+1424,1772,recurrent_laryngeal_paralysis,Rekurrensparese,m,62.47775496235455,1999-06-30,4,base_batch,13.0
+1425,1773,psychogenic_dysphonia,Psychogene Dysphonie,m,57.74948665297741,1999-06-30,2,base_batch,13.0
+1426,1776,laryngitis,Laryngitis,m,46.23956194387406,1999-06-30,4,base_batch,13.0
+1431,1779,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,35.16495550992471,1999-08-11,1,base_batch,13.0
+1434,1781,recurrent_laryngeal_paralysis,Rekurrensparese,m,70.54620123203286,1999-08-18,4,base_batch,13.0
+1435,1729,functional_dysphonia,Funktionelle Dysphonie,w,48.98015058179329,1999-08-18,0,base_batch,13.0
+1436,1785,laryngitis,Laryngitis,w,65.34976043805612,1999-08-18,0,added,13.0
+1437,1786,recurrent_laryngeal_paralysis,Rekurrensparese,w,79.5564681724846,1999-08-18,3,base_batch,13.0
+1440,1756,laryngitis,Laryngitis,w,36.18069815195072,1999-08-18,4,base_batch,13.0
+1441,1782,functional_dysphonia,Funktionelle Dysphonie,w,36.18069815195072,1999-08-18,2,base_batch,13.0
+1442,1789,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.589322381930184,1999-08-25,1,base_batch,13.0
+1443,1790,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,53.63175906913073,1999-08-25,3,added,13.0
+1444,1794,recurrent_laryngeal_paralysis,Rekurrensparese,w,43.24709103353867,1999-08-25,0,base_batch,13.0
+1447,1617,laryngitis,Laryngitis,w,38.21218343600274,1999-08-25,4,added,13.0
+1456,1804,laryngitis,Laryngitis,m,22.34633812457221,1999-09-08,2,base_batch,13.0
+1460,985,healthy,healthy,m,49.38809034907597,1999-09-09,1,base_batch,13.0
+1462,1808,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,43.39219712525667,1999-09-15,4,added,13.0
+1463,1811,laryngitis,Laryngitis,m,71.69883641341546,1999-09-15,0,base_batch,13.0
+1464,1319,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,46.26694045174538,1999-09-15,4,base_batch,13.0
+1466,1689,recurrent_laryngeal_paralysis,Rekurrensparese,m,61.56605065023956,1999-09-15,1,base_batch,13.0
+1468,1505,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,39.370294318959616,1999-10-20,2,base_batch,13.0
+1470,1818,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.39698836413415,1999-10-20,0,base_batch,13.0
+1471,936,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,20.57494866529774,1999-10-20,1,base_batch,13.0
+1472,1636,laryngitis,Laryngitis,m,72.72005475701575,1999-10-20,2,added,13.0
+1476,1824,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,42.30527036276523,1999-10-27,1,base_batch,13.0
+1477,1825,psychogenic_dysphonia,Psychogene Dysphonie,m,45.44010951403149,1999-10-27,2,base_batch,13.0
+1478,1826,recurrent_laryngeal_paralysis,Rekurrensparese,m,77.26762491444217,1999-10-27,3,added,13.0
+1479,1827,psychogenic_dysphonia,Psychogene Dysphonie,w,33.07871321013005,1999-10-27,0,base_batch,13.0
+1484,1832,recurrent_laryngeal_paralysis,Rekurrensparese,w,72.68720054757016,1999-11-03,1,base_batch,13.0
+1489,1835,recurrent_laryngeal_paralysis,Rekurrensparese,w,33.28952772073922,1999-11-10,4,base_batch,13.0
+1492,1838,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,41.72758384668035,1999-11-10,3,base_batch,13.0
+1500,1846,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,73.07049965776865,1999-11-24,0,added,13.0
+1511,993,healthy,healthy,w,38.220396988364136,1999-11-25,1,base_batch,13.0
+1523,1000,healthy,healthy,w,42.94318959616701,1999-11-25,2,base_batch,13.0
+1526,1007,healthy,healthy,m,24.50650239561944,1999-11-26,3,base_batch,13.0
+1542,1023,healthy,healthy,w,20.098562628336754,1999-11-26,4,base_batch,13.0
+1547,1854,recurrent_laryngeal_paralysis,Rekurrensparese,w,63.23340177960301,1999-12-01,4,base_batch,13.0
+1548,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,75.35934291581108,1999-12-01,4,base_batch,13.0
+1549,1856,recurrent_laryngeal_paralysis,Rekurrensparese,m,42.10540725530458,1999-12-08,1,base_batch,13.0
+1552,1861,functional_dysphonia,Funktionelle Dysphonie,w,29.97946611909651,1999-12-08,4,base_batch,13.0
+1553,1863,recurrent_laryngeal_paralysis,Rekurrensparese,w,51.81930184804928,1999-12-08,2,base_batch,13.0
+1554,1498,laryngitis,Laryngitis,m,50.20396988364134,1999-12-08,4,base_batch,13.0
+1555,1865,recurrent_laryngeal_paralysis,Rekurrensparese,m,62.32991101984942,1999-12-08,3,base_batch,10.0
+1562,1869,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.700205338809035,1999-12-15,0,base_batch,13.0
+1564,1397,recurrent_laryngeal_paralysis,Rekurrensparese,m,78.30800821355236,1999-12-15,3,base_batch,13.0
+1567,1844,laryngitis,Laryngitis,m,51.351129363449694,2000-01-05,2,base_batch,13.0
+1568,1875,psychogenic_dysphonia,Psychogene Dysphonie,m,43.69062286105408,2000-01-05,1,base_batch,13.0
+1569,1876,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,31.586584531143053,2000-01-05,3,base_batch,13.0
+1570,1877,recurrent_laryngeal_paralysis,Rekurrensparese,w,68.6050650239562,2000-01-05,4,base_batch,13.0
+1571,1878,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,47.8631074606434,2000-01-05,0,base_batch,13.0
+1577,1883,healthy,healthy,m,57.960301163586585,2000-01-12,4,base_batch,13.0
+1578,1884,laryngitis,Laryngitis,m,45.17453798767967,2000-01-12,3,base_batch,13.0
+1579,46,healthy,healthy,w,30.09993155373032,2000-01-12,3,base_batch,13.0
+1581,1832,recurrent_laryngeal_paralysis,Rekurrensparese,w,72.8788501026694,2000-01-12,1,base_batch,13.0
+1583,1030,healthy,healthy,w,20.700889801505816,2000-01-13,0,base_batch,13.0
+1589,1889,functional_dysphonia,Funktionelle Dysphonie,w,41.661875427789184,2000-01-19,2,base_batch,13.0
+1593,1893,psychogenic_dysphonia,Psychogene Dysphonie,w,60.6570841889117,2000-01-26,2,base_batch,13.0
+1594,1894,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,64.76386036960986,2000-01-26,1,base_batch,13.0
+1598,1898,healthy,healthy,w,55.49075975359343,2000-01-26,1,base_batch,13.0
+1599,1899,laryngitis,Laryngitis,m,32.71731690622861,2000-02-02,0,added,13.0
+1601,1902,recurrent_laryngeal_paralysis,Rekurrensparese,m,56.02737850787132,2000-02-02,2,base_batch,13.0
+1602,1907,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,29.793292265571527,2000-02-02,4,base_batch,13.0
+1604,1419,recurrent_laryngeal_paralysis,Rekurrensparese,w,67.66324435318275,2000-02-02,4,base_batch,13.0
+1605,46,healthy,healthy,w,30.15742642026009,2000-02-02,3,base_batch,13.0
+1607,1601,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,30.086242299794662,2000-02-02,1,base_batch,13.0
+1608,1727,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,39.27720739219713,2000-02-02,2,base_batch,13.0
+1609,1909,functional_dysphonia,Funktionelle Dysphonie,w,32.062970568104035,2000-02-09,3,base_batch,13.0
+1611,1911,functional_dysphonia,Funktionelle Dysphonie,w,46.76796714579056,2000-02-09,0,base_batch,13.0
+1613,1913,laryngitis,Laryngitis,m,36.46543463381246,2000-02-09,0,added,13.0
+1614,1311,laryngitis,Laryngitis,m,59.89596167008898,2000-02-16,2,base_batch,13.0
+1617,1917,laryngitis,Laryngitis,m,58.57631759069131,2000-02-16,2,added,13.0
+1620,1921,recurrent_laryngeal_paralysis,Rekurrensparese,w,47.9233401779603,2000-02-16,2,base_batch,13.0
+1624,1923,recurrent_laryngeal_paralysis,Rekurrensparese,w,47.75359342915811,2000-02-23,3,base_batch,13.0
+1626,1863,recurrent_laryngeal_paralysis,Rekurrensparese,w,52.03011635865845,2000-02-23,2,base_batch,13.0
+1627,1926,functional_dysphonia,Funktionelle Dysphonie,w,55.0280629705681,2000-02-23,4,base_batch,13.0
+1629,1928,laryngitis,Laryngitis,m,51.12388774811773,2000-02-23,1,added,13.0
+1630,1929,recurrent_laryngeal_paralysis,Rekurrensparese,m,75.4031485284052,2000-03-01,4,base_batch,13.0
+1631,1930,recurrent_laryngeal_paralysis,Rekurrensparese,w,53.39630390143737,2000-03-01,2,base_batch,7.0
+1637,1937,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,45.412731006160165,2000-03-01,1,base_batch,13.0
+1638,1932,recurrent_laryngeal_paralysis,Rekurrensparese,m,56.34770704996578,2000-03-01,3,base_batch,13.0
+1640,1940,functional_dysphonia,Funktionelle Dysphonie,w,36.38329911019849,2000-03-22,3,added,13.0
+1641,1942,recurrent_laryngeal_paralysis,Rekurrensparese,m,63.950718685831625,2000-03-22,0,base_batch,13.0
+1642,1944,functional_dysphonia,Funktionelle Dysphonie,m,21.960301163586585,2000-03-22,4,base_batch,13.0
+1643,1946,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,40.96098562628337,2000-03-22,1,added,13.0
+1644,1819,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.24777549623545,2000-03-22,1,base_batch,13.0
+1645,47,functional_dysphonia,Funktionelle Dysphonie,w,35.16495550992471,2000-03-22,4,base_batch,13.0
+1648,1947,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,36.89801505817933,2000-03-29,3,base_batch,13.0
+1653,1953,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,56.1533196440794,2000-03-29,2,base_batch,13.0
+1655,1818,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.837782340862425,2000-03-29,0,base_batch,13.0
+1658,1910,recurrent_laryngeal_paralysis,Rekurrensparese,w,44.72553045859001,2000-04-05,1,base_batch,13.0
+1660,1960,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,33.01848049281314,2000-04-05,2,base_batch,13.0
+1661,1961,psychogenic_dysphonia,Psychogene Dysphonie,w,56.64887063655031,2000-04-05,4,base_batch,13.0
+1662,1902,recurrent_laryngeal_paralysis,Rekurrensparese,m,56.19986310746064,2000-04-05,2,base_batch,13.0
+1663,1965,psychogenic_dysphonia,Psychogene Dysphonie,w,39.73442847364819,2000-04-05,0,base_batch,13.0
+1664,1716,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.61327857631759,2000-04-05,3,base_batch,13.0
+1665,1928,laryngitis,Laryngitis,m,51.23887748117728,2000-04-05,1,added,13.0
+1671,1970,recurrent_laryngeal_paralysis,Rekurrensparese,m,30.72689938398357,2000-04-12,3,base_batch,13.0
+1673,1973,psychogenic_dysphonia,Psychogene Dysphonie,w,49.20465434633813,2000-05-03,2,base_batch,13.0
+1675,1976,psychogenic_dysphonia,Psychogene Dysphonie,w,40.492813141683776,2000-05-03,0,base_batch,13.0
+1676,1818,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.93360711841205,2000-05-03,0,base_batch,13.0
+1681,1980,functional_dysphonia,Funktionelle Dysphonie,w,60.56125941136208,2000-05-17,1,added,13.0
+1682,1981,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.412731006160165,2000-05-17,3,base_batch,13.0
+1683,1781,recurrent_laryngeal_paralysis,Rekurrensparese,m,71.29363449691992,2000-05-17,4,base_batch,13.0
+1685,1984,functional_dysphonia,Funktionelle Dysphonie,w,51.15947980835045,2000-05-17,4,base_batch,13.0
+1686,1985,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,58.392881587953454,2000-05-17,3,base_batch,13.0
+1688,1987,functional_dysphonia,Funktionelle Dysphonie,w,41.61259411362081,2000-05-17,0,base_batch,13.0
+1691,1990,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.48117727583847,2000-05-24,1,base_batch,13.0
+1694,1993,functional_dysphonia,Funktionelle Dysphonie,w,66.79808350444901,2000-05-24,2,added,13.0
+1700,1041,healthy,healthy,m,30.258726899383984,2000-05-25,3,base_batch,13.0
+1703,1044,healthy,healthy,w,36.96646132785763,2000-05-25,2,base_batch,13.0
+1710,1051,healthy,healthy,w,50.6694045174538,2000-05-25,0,base_batch,13.0
+1713,1716,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.766598220396986,2000-05-31,3,base_batch,13.0
+1722,1819,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.45859000684463,2000-06-07,1,base_batch,13.0
+1736,1067,healthy,healthy,m,34.63107460643395,2000-06-08,4,base_batch,13.0
+1741,2005,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,61.333333333333336,2000-06-14,4,added,13.0
+1742,1981,functional_dysphonia,Funktionelle Dysphonie,w,21.489390828199863,2000-06-14,3,base_batch,13.0
+1743,2007,recurrent_laryngeal_paralysis,Rekurrensparese,w,58.27515400410677,2000-06-14,4,base_batch,13.0
+1744,2008,psychogenic_dysphonia,Psychogene Dysphonie,w,68.12867898699521,2000-06-14,0,added,13.0
+1745,2009,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,27.66050650239562,2000-06-21,1,added,13.0
+1748,1942,recurrent_laryngeal_paralysis,Rekurrensparese,m,64.19986310746064,2000-06-21,0,base_batch,13.0
+1754,2019,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,59.611225188227245,2000-06-28,3,base_batch,13.0
+1755,1559,recurrent_laryngeal_paralysis,Rekurrensparese,m,75.34565366187543,2000-06-28,2,base_batch,13.0
+1758,2022,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,56.87337440109514,2000-07-05,0,base_batch,13.0
+1760,2024,recurrent_laryngeal_paralysis,Rekurrensparese,w,55.441478439425055,2000-07-05,1,base_batch,13.0
+1767,2032,psychogenic_dysphonia,Psychogene Dysphonie,w,57.054072553045856,2000-08-02,2,base_batch,13.0
+1775,2039,healthy,healthy,m,23.64681724845996,2000-08-09,4,base_batch,13.0
+1776,2040,recurrent_laryngeal_paralysis,Rekurrensparese,w,55.5482546201232,2000-08-09,3,base_batch,13.0
+1777,2041,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,43.4715947980835,2000-08-09,2,base_batch,13.0
+1778,1966,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,53.75770020533881,2000-08-09,1,added,13.0
+1783,2049,laryngitis,Laryngitis,m,55.40041067761807,2000-08-16,0,added,13.0
+1784,1877,recurrent_laryngeal_paralysis,Rekurrensparese,w,69.21834360027378,2000-08-16,4,base_batch,13.0
+1785,1818,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.22108145106092,2000-08-16,0,base_batch,13.0
+1786,2050,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,56.0848733744011,2000-09-06,1,base_batch,13.0
+1787,2052,psychogenic_dysphonia,Psychogene Dysphonie,w,47.32101300479124,2000-09-06,3,base_batch,13.0
+1788,2053,recurrent_laryngeal_paralysis,Rekurrensparese,w,59.91786447638604,2000-09-06,4,base_batch,13.0
+1789,2054,recurrent_laryngeal_paralysis,Rekurrensparese,m,60.95003422313484,2000-09-06,0,base_batch,13.0
+1792,2056,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.61806981519507,2000-09-13,2,base_batch,13.0
+1794,2060,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,22.22861054072553,2000-09-20,4,base_batch,13.0
+1795,2059,laryngitis,Laryngitis,m,34.72689938398357,2000-09-20,1,base_batch,13.0
+1796,2061,laryngitis,Laryngitis,m,69.02121834360027,2000-09-20,1,base_batch,13.0
+1798,2032,functional_dysphonia,Funktionelle Dysphonie,w,57.18822724161533,2000-09-20,2,base_batch,13.0
+1800,2065,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,23.633127994524298,2000-09-27,3,base_batch,13.0
+1801,2066,functional_dysphonia,Funktionelle Dysphonie,m,59.775496235455165,2000-09-27,2,base_batch,13.0
+1802,2067,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,57.44010951403149,2000-09-27,0,added,13.0
+1803,2069,recurrent_laryngeal_paralysis,Rekurrensparese,w,71.32101300479124,2000-09-27,3,base_batch,13.0
+1806,2072,laryngitis,Laryngitis,w,27.123887748117728,2000-10-18,1,base_batch,13.0
+1809,2074,laryngitis,Laryngitis,w,31.991786447638603,2000-10-25,4,base_batch,13.0
+1812,2079,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,58.73511293634497,2000-10-25,0,base_batch,13.0
+1813,2080,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,59.88227241615332,2000-10-25,3,added,13.0
+1815,2082,healthy,healthy,w,56.22724161533196,2000-10-25,2,base_batch,13.0
+1816,1981,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.853524982888437,2000-10-25,3,base_batch,13.0
+1818,2083,recurrent_laryngeal_paralysis,Rekurrensparese,m,59.43600273785079,2000-11-08,4,base_batch,13.0
+1820,2085,recurrent_laryngeal_paralysis,Rekurrensparese,w,70.58179329226557,2000-11-08,2,base_batch,13.0
+1822,2086,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,26.510609171800137,2000-11-15,0,base_batch,13.0
+1823,2088,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,47.67419575633128,2000-11-15,1,base_batch,13.0
+1824,2089,functional_dysphonia,Funktionelle Dysphonie,w,57.24024640657084,2000-11-15,3,base_batch,13.0
+1825,2090,recurrent_laryngeal_paralysis,Rekurrensparese,w,67.564681724846,2000-11-15,4,base_batch,13.0
+1826,2091,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.69472963723477,2000-11-15,3,base_batch,13.0
+1827,2093,functional_dysphonia,Funktionelle Dysphonie,m,36.19986310746064,2000-11-22,2,base_batch,13.0
+1829,2095,recurrent_laryngeal_paralysis,Rekurrensparese,w,41.43463381245722,2000-11-22,0,base_batch,13.0
+1830,2097,recurrent_laryngeal_paralysis,Rekurrensparese,m,78.87200547570157,2000-11-22,1,base_batch,13.0
+1831,2098,recurrent_laryngeal_paralysis,Rekurrensparese,w,55.28268309377139,2000-11-22,4,added,13.0
+1832,2100,recurrent_laryngeal_paralysis,Rekurrensparese,m,62.521560574948666,2000-11-22,1,base_batch,13.0
+1835,2091,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.71389459274469,2000-11-22,3,base_batch,13.0
+1836,2103,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.12251882272416,2000-11-22,2,base_batch,13.0
+1837,1070,healthy,healthy,w,33.87542778918549,2000-11-22,1,base_batch,13.0
+1854,1087,healthy,healthy,m,20.930869267624917,2000-11-23,4,base_batch,13.0
+1860,1093,healthy,healthy,w,44.42436687200548,2000-11-23,2,base_batch,13.0
+1861,2104,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,26.16016427104723,2000-11-27,3,base_batch,13.0
+1862,1,functional_dysphonia,Funktionelle Dysphonie,w,23.64134154688569,2000-11-27,1,base_batch,13.0
+1863,2007,recurrent_laryngeal_paralysis,Rekurrensparese,w,58.73511293634497,2000-11-29,4,base_batch,13.0
+1865,1094,healthy,healthy,w,48.35044490075291,2000-11-29,3,base_batch,13.0
+1867,2108,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.71321013004791,2000-12-06,4,base_batch,13.0
+1868,2109,psychogenic_dysphonia,Psychogene Dysphonie,w,48.68720054757016,2000-12-06,0,base_batch,13.0
+1875,1100,healthy,healthy,w,20.10403832991102,2000-12-07,1,base_batch,13.0
+1887,2111,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.52908966461328,2000-12-13,3,added,13.0
+1888,2112,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.40041067761807,2000-12-13,0,base_batch,13.0
+1892,1990,recurrent_laryngeal_paralysis,Rekurrensparese,w,58.03696098562629,2000-12-13,1,base_batch,13.0
+1895,1987,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,42.20670773442848,2000-12-20,0,base_batch,13.0
+1898,2121,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,34.15195071868583,2000-12-20,1,base_batch,13.0
+1899,2123,functional_dysphonia,Funktionelle Dysphonie,w,20.70362765229295,2000-12-20,4,base_batch,13.0
+1901,1419,recurrent_laryngeal_paralysis,Rekurrensparese,w,68.5448323066393,2000-12-20,4,base_batch,13.0
+1903,2126,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,22.21492128678987,2001-01-10,0,base_batch,13.0
+1904,2127,psychogenic_dysphonia,Psychogene Dysphonie,m,58.58179329226557,2001-01-10,1,added,13.0
+1906,2129,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,45.54688569472964,2001-01-10,2,added,13.0
+1922,1119,healthy,healthy,w,41.776865160848736,2001-01-18,0,base_batch,13.0
+1927,2138,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,19.86858316221766,2001-01-24,3,added,13.0
+1928,2142,psychogenic_dysphonia,Psychogene Dysphonie,w,35.61670088980151,2001-01-24,4,added,13.0
+1929,2065,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,23.958932238193015,2001-01-24,3,base_batch,13.0
+1930,1311,laryngitis,Laryngitis,m,60.83504449007529,2001-01-24,2,base_batch,13.0
+1931,1699,psychogenic_dysphonia,Psychogene Dysphonie,w,52.80219028062971,2001-01-24,1,base_batch,13.0
+1934,2145,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,50.13278576317591,2001-01-31,0,base_batch,13.0
+1935,2146,functional_dysphonia,Funktionelle Dysphonie,w,20.87337440109514,2001-01-31,1,base_batch,13.0
+1936,2147,functional_dysphonia,Funktionelle Dysphonie,w,61.57426420260096,2001-01-31,2,base_batch,13.0
+1939,2150,recurrent_laryngeal_paralysis,Rekurrensparese,w,75.21423682409309,2001-02-07,4,base_batch,13.0
+1940,2152,laryngitis,Laryngitis,w,55.31553730321698,2001-02-07,0,added,13.0
+1944,2060,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,22.611909650924023,2001-02-07,4,base_batch,13.0
+1951,1499,psychogenic_dysphonia,Psychogene Dysphonie,w,52.20260095824778,2001-02-14,0,base_batch,13.0
+1952,2161,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,45.40999315537303,2001-02-21,3,base_batch,13.0
+1953,2163,laryngitis,Laryngitis,m,27.52361396303901,2001-02-21,1,base_batch,13.0
+1955,2090,recurrent_laryngeal_paralysis,Rekurrensparese,w,67.83299110198494,2001-02-21,4,base_batch,13.0
+1956,2166,healthy,healthy,m,60.3586584531143,2001-02-21,2,base_batch,13.0
+1959,2169,psychogenic_dysphonia,Psychogene Dysphonie,w,41.16632443531827,2001-02-21,4,base_batch,13.0
+1965,2175,laryngitis,Laryngitis,w,68.0930869267625,2001-03-07,3,base_batch,13.0
+1966,2176,functional_dysphonia,Funktionelle Dysphonie,m,57.99041752224504,2001-03-07,0,base_batch,13.0
+1969,1524,healthy,healthy,w,63.9151266255989,2001-03-07,0,base_batch,13.0
+1970,2108,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.96235455167694,2001-03-07,4,base_batch,13.0
+1973,2183,laryngitis,Laryngitis,m,59.29637234770705,2001-03-14,0,base_batch,13.0
+1974,2184,healthy,healthy,m,63.85763175906913,2001-03-14,1,base_batch,13.0
+1976,2187,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,73.9356605065024,2001-03-14,2,base_batch,13.0
+1977,2188,functional_dysphonia,Funktionelle Dysphonie,w,59.9151266255989,2001-03-14,3,base_batch,13.0
+1982,2192,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,36.049281314168375,2001-03-21,4,base_batch,13.0
+1983,2193,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,57.98494182067078,2001-03-21,3,base_batch,13.0
+1987,2197,laryngitis,Laryngitis,m,48.79397672826831,2001-03-28,4,added,13.0
+1990,2201,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,60.662559890485966,2001-03-28,3,base_batch,13.0
+1993,1959,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,35.73442847364819,2001-03-28,4,base_batch,13.0
+2002,2211,recurrent_laryngeal_paralysis,Rekurrensparese,w,60.629705681040384,2001-04-04,4,base_batch,13.0
+2003,2212,laryngitis,Laryngitis,m,77.60985626283367,2001-04-04,1,added,13.0
+2006,2215,functional_dysphonia,Funktionelle Dysphonie,m,29.796030116358654,2001-05-02,3,base_batch,13.0
+2007,2216,recurrent_laryngeal_paralysis,Rekurrensparese,m,70.16563997262149,2001-05-02,1,base_batch,13.0
+2009,2219,recurrent_laryngeal_paralysis,Rekurrensparese,m,63.05817932922656,2001-05-02,0,base_batch,13.0
+2014,2222,recurrent_laryngeal_paralysis,Rekurrensparese,w,52.95003422313484,2001-05-09,3,base_batch,13.0
+2021,2228,laryngitis,Laryngitis,w,51.07460643394935,2001-05-16,2,base_batch,13.0
+2024,2233,recurrent_laryngeal_paralysis,Rekurrensparese,w,71.36481861738535,2001-05-23,2,base_batch,13.0
+2025,2234,psychogenic_dysphonia,Psychogene Dysphonie,w,60.06570841889117,2001-05-23,4,added,13.0
+2028,2236,laryngitis,Laryngitis,m,36.03832991101985,2001-05-23,1,added,13.0
+2033,2242,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.22108145106092,2001-05-30,0,base_batch,13.0
+2034,2225,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,29.44284736481862,2001-05-30,0,added,13.0
+2058,2247,recurrent_laryngeal_paralysis,Rekurrensparese,m,25.36618754277892,2001-06-06,2,base_batch,13.0
+2062,2251,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,28.59958932238193,2001-06-13,4,base_batch,13.0
+2067,2256,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,56.80219028062971,2001-07-25,0,base_batch,13.0
+2071,2263,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,60.85968514715948,2001-08-01,4,base_batch,13.0
+2073,2265,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.14236824093086,2001-08-01,3,base_batch,13.0
+2074,2266,psychogenic_dysphonia,Psychogene Dysphonie,w,62.69952087611225,2001-08-01,0,added,13.0
+2075,2267,laryngitis,Laryngitis,m,54.390143737166326,2001-08-01,2,added,13.0
+2077,1961,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,57.97125256673511,2001-08-01,4,base_batch,13.0
+2078,1970,recurrent_laryngeal_paralysis,Rekurrensparese,m,32.030116358658454,2001-08-01,3,base_batch,13.0
+2079,2272,laryngitis,Laryngitis,w,26.275154004106778,2001-08-08,4,added,13.0
+2080,2269,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,44.309377138945926,2001-08-08,3,base_batch,13.0
+2081,2268,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,28.02737850787132,2001-08-08,1,base_batch,13.0
+2083,1990,recurrent_laryngeal_paralysis,Rekurrensparese,w,58.68856947296372,2001-08-08,1,base_batch,13.0
+2085,2276,psychogenic_dysphonia,Psychogene Dysphonie,w,38.59548254620123,2001-08-22,2,base_batch,13.0
+2086,2275,recurrent_laryngeal_paralysis,Rekurrensparese,w,75.60027378507871,2001-08-22,0,base_batch,13.0
+2088,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,77.08418891170432,2001-08-22,4,base_batch,13.0
+2090,2279,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,41.84804928131417,2001-08-22,1,added,13.0
+2097,2283,laryngitis,Laryngitis,w,30.70773442847365,2001-08-29,4,added,13.0
+2100,2289,recurrent_laryngeal_paralysis,Rekurrensparese,m,43.19233401779603,2001-09-05,0,base_batch,13.0
+2101,2290,laryngitis,Laryngitis,m,41.74948665297741,2001-09-05,3,added,13.0
+2102,2291,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,54.32169746748802,2001-09-05,3,added,13.0
+2105,2294,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,54.91307323750856,2001-09-12,1,base_batch,13.0
+2108,2297,healthy,healthy,w,59.81108829568789,2001-09-12,4,base_batch,13.0
+2109,2040,recurrent_laryngeal_paralysis,Rekurrensparese,w,56.64065708418891,2001-09-12,3,base_batch,13.0
+2110,2299,laryngitis,Laryngitis,w,77.6290212183436,2001-09-12,2,added,13.0
+2114,2304,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,38.59822039698837,2001-09-19,3,added,13.0
+2115,2305,recurrent_laryngeal_paralysis,Rekurrensparese,w,66.28884325804243,2001-09-19,0,base_batch,13.0
+2120,1307,laryngitis,Laryngitis,m,66.55167693360711,2001-09-26,4,added,13.0
+2121,2310,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,69.02669404517454,2001-09-26,4,added,13.0
+2122,2311,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,59.86858316221766,2001-09-26,1,base_batch,13.0
+2124,2313,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,64.09582477754962,2001-09-26,2,added,13.0
+2126,2315,laryngitis,Laryngitis,m,65.30869267624914,2001-09-26,2,added,13.0
+2128,2317,laryngitis,Laryngitis,w,63.044490075290895,2001-09-26,0,base_batch,13.0
+2134,2323,psychogenic_dysphonia,Psychogene Dysphonie,w,27.44695414099932,2001-10-17,0,base_batch,13.0
+2135,2324,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,63.52087611225189,2001-10-17,1,added,13.0
+2138,2327,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,61.18001368925393,2001-10-24,3,base_batch,13.0
+2139,2328,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,48.60780287474333,2001-10-24,1,base_batch,13.0
+2142,2331,healthy,healthy,m,45.42094455852156,2001-10-24,4,base_batch,13.0
+2148,2345,recurrent_laryngeal_paralysis,Rekurrensparese,m,23.42231348391513,2001-11-14,3,base_batch,13.0
+2150,1614,recurrent_laryngeal_paralysis,Rekurrensparese,w,45.18822724161533,2001-11-14,1,base_batch,13.0
+2151,2019,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,60.99110198494182,2001-11-14,3,base_batch,13.0
+2152,2349,recurrent_laryngeal_paralysis,Rekurrensparese,m,51.35660506502396,2001-11-21,4,added,13.0
+2153,2350,recurrent_laryngeal_paralysis,Rekurrensparese,w,52.79123887748118,2001-11-21,0,base_batch,13.0
+2155,2211,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.2621492128679,2001-11-21,4,base_batch,13.0
+2156,2353,laryngitis,Laryngitis,m,33.3388090349076,2001-11-21,2,base_batch,13.0
+2160,2357,recurrent_laryngeal_paralysis,Rekurrensparese,w,40.41889117043121,2001-11-21,1,base_batch,13.0
+2182,2359,recurrent_laryngeal_paralysis,Rekurrensparese,m,70.31348391512662,2001-12-05,0,base_batch,13.0
+2184,2361,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,18.190280629705683,2001-12-05,1,added,13.0
+2185,2362,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,61.83709787816564,2001-12-05,2,base_batch,13.0
+2186,2120,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,32.09582477754962,2001-12-05,2,base_batch,13.0
+2190,1990,recurrent_laryngeal_paralysis,Rekurrensparese,w,59.03353867214237,2001-12-12,1,base_batch,13.0
+2191,2368,laryngitis,Laryngitis,m,38.91307323750856,2001-12-12,4,base_batch,13.0
+2192,2369,recurrent_laryngeal_paralysis,Rekurrensparese,m,76.78028747433265,2001-12-12,3,base_batch,13.0
+2213,2261,psychogenic_dysphonia,Psychogene Dysphonie,m,48.610540725530456,2001-12-19,2,base_batch,13.0
+2215,2376,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,34.91033538672142,2001-12-19,3,base_batch,13.0
+2216,2377,recurrent_laryngeal_paralysis,Rekurrensparese,w,36.10677618069816,2001-12-19,4,base_batch,13.0
+2218,2379,recurrent_laryngeal_paralysis,Rekurrensparese,w,52.90622861054072,2002-01-02,3,base_batch,13.0
+2219,2380,laryngitis,Laryngitis,m,62.53798767967146,2002-01-02,4,added,13.0
+2221,2383,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,29.05407255304586,2002-01-02,1,base_batch,13.0
+2224,2385,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,27.23340177960301,2002-01-02,0,base_batch,13.0
+2225,2386,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,50.58726899383984,2002-01-02,2,base_batch,13.0
+2228,2390,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,36.75564681724846,2002-01-09,3,base_batch,13.0
+2229,2391,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,24.292950034223136,2002-01-09,0,base_batch,13.0
+2230,2392,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,53.333333333333336,2002-01-09,1,base_batch,13.0
+2231,2393,functional_dysphonia,Funktionelle Dysphonie,m,37.02395619438741,2002-01-09,2,added,13.0
+2232,2389,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,52.02190280629706,2002-01-09,3,base_batch,13.0
+2233,2395,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,35.57563312799452,2002-01-16,0,base_batch,13.0
+2235,2396,recurrent_laryngeal_paralysis,Rekurrensparese,m,58.38740588637919,2002-01-16,1,base_batch,13.0
+2237,2397,recurrent_laryngeal_paralysis,Rekurrensparese,w,45.67008898015058,2002-01-16,4,base_batch,13.0
+2239,2400,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,51.969883641341546,2002-01-16,4,base_batch,13.0
+2240,2401,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,47.52087611225189,2002-01-16,0,base_batch,13.0
+2241,2402,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,63.16495550992471,2002-01-23,1,base_batch,13.0
+2242,2403,laryngitis,Laryngitis,w,35.644079397672826,2002-01-23,2,added,13.0
+2243,1970,recurrent_laryngeal_paralysis,Rekurrensparese,m,32.50924024640657,2002-01-23,3,base_batch,13.0
+2244,2405,healthy,healthy,m,66.24503764544832,2002-01-23,3,base_batch,13.0
+2245,2406,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,62.11088295687885,2002-01-23,2,base_batch,13.0
+2246,1714,psychogenic_dysphonia,Psychogene Dysphonie,w,54.56536618754278,2002-01-23,4,base_batch,13.0
+2247,2408,recurrent_laryngeal_paralysis,Rekurrensparese,w,48.61875427789185,2002-01-23,0,base_batch,13.0
+2252,1187,healthy,healthy,w,30.74332648870637,2002-01-25,2,base_batch,13.0
+2254,1189,healthy,healthy,w,21.462012320328544,2002-01-25,3,base_batch,13.0
+2259,1194,healthy,healthy,w,20.51471594798084,2002-01-25,4,base_batch,13.0
+2265,2409,functional_dysphonia,Funktionelle Dysphonie,m,68.14236824093086,2002-01-30,3,added,13.0
+2267,2411,functional_dysphonia,Funktionelle Dysphonie,w,65.55783709787816,2002-01-30,1,base_batch,13.0
+2270,2414,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,45.36344969199179,2002-02-06,4,base_batch,13.0
+2272,2416,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,28.06570841889117,2002-02-06,2,base_batch,13.0
+2274,2418,recurrent_laryngeal_paralysis,Rekurrensparese,w,47.58110882956879,2002-02-06,4,base_batch,13.0
+2275,2419,psychogenic_dysphonia,Psychogene Dysphonie,w,50.85010266940452,2002-02-06,1,base_batch,13.0
+2276,2420,laryngitis,Laryngitis,w,73.44010951403149,2002-02-06,3,base_batch,13.0
+2278,1200,healthy,healthy,w,47.20602327173169,2002-02-08,1,base_batch,13.0
+2288,2422,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,49.3305954825462,2002-02-20,2,base_batch,13.0
+2290,2424,functional_dysphonia,Funktionelle Dysphonie,w,47.26899383983573,2002-02-20,0,added,13.0
+2292,2426,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,35.69883641341547,2002-02-27,4,base_batch,13.0
+2293,2174,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,47.67967145790554,2002-02-27,2,base_batch,13.0
+2296,1311,laryngitis,Laryngitis,m,61.927446954141,2002-02-27,2,base_batch,13.0
+2297,2431,functional_dysphonia,Funktionelle Dysphonie,w,53.79603011635866,2002-02-27,3,base_batch,13.0
+2298,2432,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,52.92539356605065,2002-02-27,0,base_batch,13.0
+2301,2435,laryngitis,Laryngitis,m,47.15400410677618,2002-02-27,1,base_batch,13.0
+2305,2439,laryngitis,Laryngitis,m,66.91854893908283,2002-03-06,2,added,13.0
+2307,2441,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,75.95071868583162,2002-03-06,3,added,13.0
+2308,2442,functional_dysphonia,Funktionelle Dysphonie,w,35.75906913073238,2002-03-06,4,added,13.0
+2313,2448,functional_dysphonia,Funktionelle Dysphonie,m,33.17453798767967,2002-03-06,1,added,13.0
+2314,2447,functional_dysphonia,Funktionelle Dysphonie,m,56.65434633812457,2002-03-06,0,base_batch,13.0
+2315,2449,laryngitis,Laryngitis,w,69.33607118412047,2002-03-13,4,base_batch,13.0
+2316,2450,psychogenic_dysphonia,Psychogene Dysphonie,m,63.6413415468857,2002-03-13,2,base_batch,13.0
+2318,2452,functional_dysphonia,Funktionelle Dysphonie,m,61.28405201916495,2002-03-13,3,base_batch,13.0
+2321,2455,laryngitis,Laryngitis,m,60.84325804243669,2002-03-13,0,base_batch,13.0
+2327,2461,functional_dysphonia,Funktionelle Dysphonie,m,60.55304585900068,2002-04-24,1,added,13.0
+2328,2462,laryngitis,Laryngitis,m,64.5886379192334,2002-04-24,2,base_batch,13.0
+2330,2350,recurrent_laryngeal_paralysis,Rekurrensparese,w,53.21286789869952,2002-04-24,0,base_batch,13.0
+2331,2465,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,23.920602327173167,2002-04-24,3,base_batch,13.0
+2337,2471,psychogenic_dysphonia,Psychogene Dysphonie,m,61.38261464750171,2002-05-08,4,base_batch,13.0
+2338,2472,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,24.418891170431213,2002-05-08,0,base_batch,13.0
+2339,2473,psychogenic_dysphonia,Psychogene Dysphonie,m,58.04791238877481,2002-05-08,4,base_batch,13.0
+2340,2474,functional_dysphonia,Funktionelle Dysphonie,m,54.96235455167693,2002-05-08,2,added,13.0
+2341,2246,recurrent_laryngeal_paralysis,Rekurrensparese,m,26.92676249144421,2002-05-15,1,base_batch,13.0
+2342,2476,recurrent_laryngeal_paralysis,Rekurrensparese,m,65.59890485968515,2002-05-15,3,base_batch,13.0
+2346,2480,recurrent_laryngeal_paralysis,Rekurrensparese,m,46.431211498973305,2002-05-15,4,base_batch,13.0
+2351,1931,laryngitis,Laryngitis,m,59.20876112251882,2002-05-22,0,added,13.0
+2357,2491,functional_dysphonia,Funktionelle Dysphonie,w,41.53867214236824,2002-06-12,4,base_batch,13.0
+2359,2493,functional_dysphonia,Funktionelle Dysphonie,w,49.86721423682409,2002-06-12,2,base_batch,13.0
+2360,714,functional_dysphonia,Funktionelle Dysphonie,m,22.60369609856263,2002-06-12,0,base_batch,13.0
+2363,1601,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,32.46269678302532,2002-06-19,1,base_batch,13.0
+2365,2500,functional_dysphonia,Funktionelle Dysphonie,m,49.22929500342232,2002-06-19,0,base_batch,13.0
+2367,2497,functional_dysphonia,Funktionelle Dysphonie,w,74.16837782340862,2002-06-19,3,base_batch,13.0
+2372,2506,psychogenic_dysphonia,Psychogene Dysphonie,w,67.73169062286105,2002-07-03,1,base_batch,13.0
+2374,2508,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,40.380561259411365,2002-08-07,3,base_batch,13.0
+2382,2258,functional_dysphonia,Funktionelle Dysphonie,m,52.36139630390144,2002-08-14,1,base_batch,13.0
+2393,2527,recurrent_laryngeal_paralysis,Rekurrensparese,m,63.78370978781656,2002-08-21,0,base_batch,13.0
+2394,2528,recurrent_laryngeal_paralysis,Rekurrensparese,w,72.38603696098562,2002-08-21,1,base_batch,13.0
+2395,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,78.08076659822039,2002-08-21,4,base_batch,13.0
+2398,2532,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,94.70773442847364,2002-09-04,4,added,13.0
+2399,2533,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,31.18685831622177,2002-09-04,0,base_batch,13.0
+2404,2538,laryngitis,Laryngitis,m,52.58316221765914,2002-09-04,2,base_batch,13.0
+2407,2541,healthy,healthy,w,63.79192334017796,2002-09-18,1,base_batch,13.0
+2408,2542,recurrent_laryngeal_paralysis,Rekurrensparese,m,64.77481177275838,2002-09-18,0,base_batch,13.0
+2410,2484,functional_dysphonia,Funktionelle Dysphonie,w,34.502395619438744,2002-09-18,0,base_batch,13.0
+2413,1314,functional_dysphonia,Funktionelle Dysphonie,m,58.82546201232033,2002-09-18,0,base_batch,13.0
+2414,2548,recurrent_laryngeal_paralysis,Rekurrensparese,w,48.76386036960986,2002-09-18,3,base_batch,13.0
+2416,2550,functional_dysphonia,Funktionelle Dysphonie,m,63.0362765229295,2002-09-25,1,base_batch,13.0
+2417,2550,functional_dysphonia,Funktionelle Dysphonie,m,63.0362765229295,2002-09-25,1,base_batch,13.0
+2418,2552,recurrent_laryngeal_paralysis,Rekurrensparese,m,59.98904859685147,2002-09-25,2,base_batch,13.0
+2419,2553,functional_dysphonia,Funktionelle Dysphonie,m,65.62354551676934,2002-09-25,4,added,13.0
+2420,2554,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,36.10677618069816,2002-09-25,1,added,13.0
+2424,2558,laryngitis,Laryngitis,m,50.18754277891855,2002-10-02,2,base_batch,13.0
+2425,2559,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,35.0362765229295,2002-10-02,3,base_batch,13.0
+2427,2561,functional_dysphonia,Funktionelle Dysphonie,w,62.26146475017112,2002-10-02,4,base_batch,13.0
+2429,2563,functional_dysphonia,Funktionelle Dysphonie,m,20.851471594798085,2002-10-02,3,base_batch,13.0
+2430,2357,recurrent_laryngeal_paralysis,Rekurrensparese,w,41.3388090349076,2002-10-23,1,base_batch,13.0
+2432,2525,functional_dysphonia,Funktionelle Dysphonie,w,66.34360027378509,2002-10-30,2,base_batch,13.0
+2433,2541,psychogenic_dysphonia,Psychogene Dysphonie,w,63.90691307323751,2002-10-30,1,base_batch,13.0
+2435,2569,laryngitis,Laryngitis,m,56.35592060232717,2002-10-30,2,base_batch,13.0
+2438,2483,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,48.446269678302535,2002-11-06,1,base_batch,13.0
+2441,2575,psychogenic_dysphonia,Psychogene Dysphonie,w,58.49691991786448,2002-11-06,3,base_batch,13.0
+2442,2521,functional_dysphonia,Funktionelle Dysphonie,m,32.58316221765914,2002-11-13,4,base_batch,13.0
+2443,2577,laryngitis,Laryngitis,m,50.12183436002738,2002-11-13,4,added,13.0
+2444,2578,functional_dysphonia,Funktionelle Dysphonie,m,71.61943874058863,2002-11-13,4,base_batch,13.0
+2445,2579,functional_dysphonia,Funktionelle Dysphonie,w,53.13620807665982,2002-11-13,0,base_batch,13.0
+2446,2580,functional_dysphonia,Funktionelle Dysphonie,w,63.04175222450377,2002-11-13,3,base_batch,13.0
+2447,2581,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,52.2217659137577,2002-11-20,0,base_batch,13.0
+2448,2582,functional_dysphonia,Funktionelle Dysphonie,w,57.23477070499658,2002-11-20,2,base_batch,13.0
+2449,2583,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,65.62354551676934,2002-11-20,1,added,13.0
+2450,2584,recurrent_laryngeal_paralysis,Rekurrensparese,m,49.98220396988364,2002-11-20,1,base_batch,13.0
+2452,2586,psychogenic_dysphonia,Psychogene Dysphonie,w,55.80013689253936,2002-12-04,2,base_batch,13.0
+2454,2588,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,64.86789869952088,2002-12-04,0,base_batch,13.0
+2455,1448,recurrent_laryngeal_paralysis,Rekurrensparese,m,78.36824093086926,2002-12-04,4,base_batch,13.0
+2457,2591,functional_dysphonia,Funktionelle Dysphonie,w,61.01300479123888,2002-12-04,3,base_batch,13.0
+2459,2593,functional_dysphonia,Funktionelle Dysphonie,w,56.681724845995895,2002-12-11,4,base_batch,13.0
+2460,2594,recurrent_laryngeal_paralysis,Rekurrensparese,w,57.70020533880904,2003-01-08,1,base_batch,13.0
+2462,2596,healthy,healthy,w,30.573579739904176,2003-01-08,2,base_batch,13.0
+2463,2597,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,38.76249144421629,2003-01-15,3,base_batch,13.0
+2464,2598,recurrent_laryngeal_paralysis,Rekurrensparese,w,74.16563997262149,2003-01-15,0,base_batch,13.0
+2465,2599,recurrent_laryngeal_paralysis,Rekurrensparese,w,50.47501711156742,2003-01-15,1,base_batch,13.0
+2466,2600,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,45.15811088295688,2003-01-15,4,added,13.0
+2469,1614,recurrent_laryngeal_paralysis,Rekurrensparese,w,46.37645448323067,2003-01-22,1,base_batch,13.0
+2471,2605,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,47.26899383983573,2003-02-05,0,base_batch,13.0
+2476,2610,recurrent_laryngeal_paralysis,Rekurrensparese,w,54.06707734428473,2003-02-12,3,base_batch,13.0
+2477,2022,functional_dysphonia,Funktionelle Dysphonie,w,59.49897330595483,2003-02-19,0,base_batch,13.0
+2478,2612,healthy,healthy,m,55.35386721423682,2003-02-19,4,base_batch,13.0
+2479,2613,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,46.97330595482546,2003-02-19,2,base_batch,13.0
+2480,2614,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,46.8145106091718,2003-02-19,0,base_batch,13.0
+2481,2615,functional_dysphonia,Funktionelle Dysphonie,m,62.67488021902806,2003-03-05,1,base_batch,13.0
+2482,2088,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,49.973990417522245,2003-03-05,1,base_batch,13.0
+2483,2402,functional_dysphonia,Funktionelle Dysphonie,m,64.27652292950035,2003-03-05,1,base_batch,13.0
+2489,2623,psychogenic_dysphonia,Psychogene Dysphonie,m,55.17864476386037,2003-06-04,3,added,13.0
+2491,2001,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.93634496919918,2003-06-04,2,added,13.0
+2492,2626,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,34.20123203285421,2003-06-11,1,added,13.0
+2493,2627,recurrent_laryngeal_paralysis,Rekurrensparese,w,62.365503080082135,2003-06-11,4,base_batch,13.0
+2496,2630,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.27310061601643,2003-06-11,2,base_batch,13.0
+2497,2631,functional_dysphonia,Funktionelle Dysphonie,m,28.45448323066393,2003-07-09,0,base_batch,13.0
+2499,2633,functional_dysphonia,Funktionelle Dysphonie,w,49.86173853524983,2003-07-09,2,base_batch,13.0
+2501,2635,recurrent_laryngeal_paralysis,Rekurrensparese,w,46.757015742642025,2003-07-09,4,base_batch,13.0
+2502,2636,functional_dysphonia,Funktionelle Dysphonie,w,56.90896646132786,2003-07-09,0,base_batch,13.0
+2504,2467,functional_dysphonia,Funktionelle Dysphonie,w,32.550308008213555,2003-07-16,1,base_batch,13.0
+2505,2639,functional_dysphonia,Funktionelle Dysphonie,w,48.580424366872,2003-07-16,0,base_batch,13.0
+2506,2640,functional_dysphonia,Funktionelle Dysphonie,m,66.20396988364134,2003-07-16,3,added,13.0
+2507,2641,recurrent_laryngeal_paralysis,Rekurrensparese,w,38.02053388090349,2003-07-16,2,base_batch,13.0
+2508,2642,recurrent_laryngeal_paralysis,Rekurrensparese,m,48.65434633812457,2003-10-29,3,base_batch,13.0
+2510,2644,laryngitis,Laryngitis,w,39.90417522245038,2003-11-05,1,base_batch,13.0
+2511,2645,laryngitis,Laryngitis,m,54.36824093086927,2003-11-05,4,base_batch,13.0
+2512,1357,recurrent_laryngeal_paralysis,Rekurrensparese,w,40.39151266255989,2003-11-05,1,base_batch,13.0
+2514,2648,laryngitis,Laryngitis,w,49.44832306639288,2003-11-05,1,base_batch,13.0
+2516,2650,laryngitis,Laryngitis,w,54.362765229295,2003-11-05,2,base_batch,13.0
+2520,2654,psychogenic_dysphonia,Psychogene Dysphonie,m,55.49623545516769,2003-11-12,3,base_batch,13.0
+2523,2657,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,66.91307323750856,2003-11-12,0,base_batch,13.0
+2524,2658,functional_dysphonia,Funktionelle Dysphonie,m,40.75290896646133,2003-11-19,4,added,13.0
+2525,2659,laryngitis,Laryngitis,m,70.46954140999316,2003-11-19,1,added,13.0
+2527,2661,recurrent_laryngeal_paralysis,Rekurrensparese,m,60.766598220396986,2003-11-19,3,base_batch,13.0
+2533,2336,psychogenic_dysphonia,Psychogene Dysphonie,w,63.813826146475016,2003-11-26,2,base_batch,13.0
+2534,2668,psychogenic_dysphonia,Psychogene Dysphonie,w,62.42573579739904,2003-11-26,0,base_batch,13.0
+2535,2669,psychogenic_dysphonia,Psychogene Dysphonie,w,64.18069815195072,2003-11-26,2,base_batch,13.0
+2536,1818,recurrent_laryngeal_paralysis,Rekurrensparese,w,64.49828884325804,2003-11-26,0,base_batch,13.0
+2538,2672,recurrent_laryngeal_paralysis,Rekurrensparese,w,46.3791923340178,2003-11-26,4,base_batch,13.0
+2539,2673,recurrent_laryngeal_paralysis,Rekurrensparese,m,70.6009582477755,2003-11-26,1,base_batch,13.0
+2540,2674,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,56.48459958932238,2003-11-26,0,base_batch,13.0
+2541,2675,laryngitis,Laryngitis,m,62.92402464065709,2003-12-03,0,base_batch,13.0
+2542,2676,laryngitis,Laryngitis,m,54.6694045174538,2003-12-03,2,base_batch,13.0
+2545,2679,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,66.32443531827515,2003-12-03,0,base_batch,13.0
+2546,2680,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,57.58521560574949,2003-12-03,4,base_batch,13.0
+2553,2687,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,42.98973305954826,2003-12-17,3,base_batch,13.0
+2555,2691,laryngitis,Laryngitis,m,52.41067761806981,2003-12-17,1,added,13.0
+2556,2689,laryngitis,Laryngitis,m,63.77275838466804,2003-12-17,0,added,13.0
+2561,2695,healthy,healthy,w,50.94045174537988,2004-01-07,2,base_batch,13.0
+2562,2696,recurrent_laryngeal_paralysis,Rekurrensparese,w,66.95687885010267,2004-01-07,1,base_batch,13.0
+2563,2697,recurrent_laryngeal_paralysis,Rekurrensparese,w,62.30800821355236,2004-01-07,3,base_batch,13.0
+2564,2007,recurrent_laryngeal_paralysis,Rekurrensparese,w,61.83983572895277,2004-01-07,4,base_batch,13.0
+2565,2699,recurrent_laryngeal_paralysis,Rekurrensparese,w,66.46132785763176,2004-01-07,4,base_batch,13.0
+2567,2701,laryngitis,Laryngitis,m,70.1327857631759,2004-03-03,2,base_batch,13.0
+2570,2704,recurrent_laryngeal_paralysis,Rekurrensparese,m,54.10814510609172,2004-03-03,0,base_batch,13.0
+2572,2706,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,m,38.87200547570158,2004-03-10,3,added,13.0
+2574,2708,laryngitis,Laryngitis,m,69.66735112936345,2004-03-10,1,base_batch,13.0
+2576,1695,healthy,healthy,m,31.1813826146475,2004-03-10,4,base_batch,13.0
+2578,2712,laryngitis,Laryngitis,w,44.34770704996578,2004-03-17,4,base_batch,13.0
+2581,2715,recurrent_laryngeal_paralysis,Rekurrensparese,w,41.19917864476386,2004-03-17,3,base_batch,13.0
+2582,2716,laryngitis,Laryngitis,m,62.28336755646817,2004-03-24,0,base_batch,13.0
+2585,2719,laryngitis,Laryngitis,m,62.49691991786448,2004-03-31,4,base_batch,13.0
+2588,2722,laryngitis,Laryngitis,w,45.38809034907597,2004-04-21,2,added,13.0
+2589,2723,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.93018480492813,2004-04-21,1,base_batch,13.0
+2590,2724,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,24.63244353182752,2004-04-21,0,base_batch,13.0
+2591,2725,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,41.45653661875428,2004-04-21,4,added,13.0
+2600,2726,laryngitis,Laryngitis,m,43.36208076659822,2004-05-05,2,base_batch,13.0
+2601,2727,functional_dysphonia,Funktionelle Dysphonie,w,64.65982203969884,2004-05-05,3,added,13.0
+2602,2728,laryngitis,Laryngitis,w,60.64065708418891,2004-05-12,0,base_batch,13.0
+2603,2729,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,21.201916495550996,2004-05-12,1,base_batch,13.0
+2604,2730,hyperfunctional_dysphonia,Hyperfunktionelle Dysphonie,w,40.95277207392197,2004-05-12,2,base_batch,13.0
+2605,2731,laryngitis,Laryngitis,m,59.605749486652975,2004-05-12,0,base_batch,13.0
+2610,2736,laryngitis,Laryngitis,w,73.69199178644764,2004-06-16,3,base_batch,13.0

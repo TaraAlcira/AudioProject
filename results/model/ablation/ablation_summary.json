@@ -1,0 +1,13 @@
+{
+  "best_cv_set": "T+C+P",
+  "equivalent_sets": {
+    "eGeMAPS only": 72,
+    "T": 78,
+    "T+C": 128,
+    "T+P": 85,
+    "T+C+P": 135
+  },
+  "rule_pick": "eGeMAPS only",
+  "repeats": 5,
+  "add_age_sex": false
+}
