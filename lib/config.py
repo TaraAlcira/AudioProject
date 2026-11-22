@@ -65,12 +65,12 @@ PHYS_GROUPS = [
     ("Cost of pitch change", r"_cost_"),
     ("Vocal-fold contact (EGG)", r"egg|cq_shift"),
     ("Loudness / effort", r"loudness|equivalentsoundlevel"),
-    ("Formants / articulation", r"(^|_)f[123](frequency|bandwidth|amplitude)"),
+    ("Formants / articulation", r"(^|_)f[123](frequency|bandwidth|amplitude)|(^|_)f[12]_(mean|sd)$"),
     ("Perturbation (jitter/shimmer)", r"jitter|shimmer"),
     ("Noise / cepstral (HNR, CPP)", r"hnr|cpp|periodicity"),
-    ("Spectral tilt (breathy/pressed)", r"alpha|hammarberg|slope|h1-h2|h1-a3"),
+    ("Spectral tilt (breathy/pressed)", r"alpha|hammarberg|slope|h1-h2|h1_h2|h1-a3|lh_ratio"),
+    ("Voicing / breaks", r"voicedsegment|unvoicedsegment|unvoiced_frac|voice_breaks|failed_f0"),
     ("Pitch level & control", r"f0|semitone|range|(^|_)up_|down_|glide|updown"),
-    ("Voicing / breaks", r"voicedsegment|unvoicedsegment"),
 ]
 
 

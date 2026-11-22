@@ -14,8 +14,9 @@ psychogenic dysphonia.
 02_convert.py      SVD zips (.nsp / .egg) -> 50 kHz WAV
 03_features.py     features per recording (eGeMAPS, Praat, EGG, physiology, per-task detail)
 04_dataset.py      one row per speaker episode -> results/dataset/dataset.csv
-05_model.py        ablation of feature blocks + final model, hold-out test, SHAP
+05_model.py        ablation of feature blocks, vowels vs sentence, final model, hold-out test, SHAP
 06_physiology.py   severity vs type, pairwise separability, physiology scorecard, EGG cycles
+07_app.py          demo: pick an unseen speaker, listen, see the prediction and why
 lib/               shared code: config.py (all settings), features.py, features_detail.py, models.py,
                    cohort_base.csv (base batch of speakers)
 results/           everything the scripts produce (pushed to GitHub)
@@ -40,8 +41,9 @@ python 02_convert.py
 python 03_features.py --test 10          # quick check first
 python 03_features.py --workers 8        # skips parts that are already done
 python 04_dataset.py
-python 05_model.py
+python 05_model.py --set "T+C+P"
 python 06_physiology.py
+python 07_app.py                         # opens the demo at http://127.0.0.1:7860
 ```
 
 Every step reads the previous step's output from `results/`, so you can start at any step.
@@ -53,6 +55,7 @@ Every step reads the previous step's output from `results/`, so you can start at
 | Can the diagnosis be predicted on unseen speakers? | `05_model.py` | `results/model/final/confusion_holdout.png`, hold-out UAR |
 | Does each feature block add anything, beyond age and sex? | `05_model.py` | `results/model/ablation*/ablation_plot.png` |
 | Which features drive each diagnosis, in women and men? | `05_model.py` | `results/model/final/shap_share_by_physiology_group.png` |
+| Do the sustained vowels or the sentence carry the information? | `05_model.py` | `results/model/tasks/task_comparison.png` |
 | Do the features measure *how* dysphonic, or *which* disorder? | `06_physiology.py` | `results/physiology/severity_by_diagnosis.png`, `pairwise_auc.png` |
 | Do the differences match voice physiology? | `06_physiology.py` | `results/physiology/physiology_scorecard.png`, `egg_mean_cycles.png` |
 
@@ -66,21 +69,37 @@ Every step reads the previous step's output from `results/`, so you can start at
 - **No leakage:** within-sex normalisation against healthy speakers, the consistency measures and the correlation-based feature reduction (|Spearman| > 0.9) are all fitted inside each training fold.
 - **Statistics:** feature sets are compared with the corrected resampled t-test (Nadeau & Bengio 2003) and Holm correction.
 
-## Results so far (LightGBM, before block S)
+## Results
 
-- **Classification is modest.**
-  - The best set (T+P) reaches CV UAR 0.335 and hold-out UAR 0.327, with chance at 0.167.
-  - Age + sex alone reach 0.313. No feature set beats age + sex significantly, and no block adds significantly to another.
-- **The features mainly measure severity.**
-  - On the severity axis, recurrent laryngeal paralysis lies furthest from healthy, then laryngitis.
-  - Functional, hyperfunctional and psychogenic dysphonia lie close to healthy.
-- **Physiology partly matches:**
-  - **Laryngitis:** higher jitter and shimmer and lower HNR, in both sexes, as swollen folds predict.
-  - **Paralysis:** lower HNR and CPPS and a smaller pitch range, as an air leak and loss of fold control predict.
-  - **EGG contact:** the contact quotient of paralysis is *higher*, not lower. The average EGG cycle shows why: the cycle of a paralysed larynx never fully opens.
-  - **Hyperfunctional dysphonia:** the "pressed voice" markers (contact quotient, H1–H2, spectral tilt) are not found, or go the other way.
+Final model: T+C+P (voice quality + pitch control + physiology), LightGBM. No feature set was
+significantly better than another, so the set was chosen to answer the physiology question.
 
-Rerunning `05_model.py` and `06_physiology.py` updates these numbers.
+- **Classification on unseen speakers is modest.**
+  - Hold-out UAR is 0.318 (95% CI 0.26–0.38); chance is 0.167. CV UAR of all real feature sets is 0.32–0.34.
+  - Age + sex alone reach 0.313. Per-task detail (S) adds nothing on top of the averaged features.
+  - Recall: healthy 0.64, recurrent laryngeal paralysis 0.64, hyperfunctional 0.40, laryngitis 0.19, functional 0.05, psychogenic 0.
+- **Organic disorders separate well, functional ones do not** (pairwise AUC, voice features vs age + sex only):
+
+  | Pair | Voice features | Age + sex |
+  |---|---|---|
+  | Healthy vs paralysis | 0.92 | 0.76 |
+  | Healthy vs laryngitis | 0.83 | 0.61 |
+  | Paralysis vs hyperfunctional | 0.82 | 0.67 |
+  | Functional vs psychogenic vs hyperfunctional | 0.58–0.63 | 0.62–0.65 |
+
+  The organic separations remain after removing the severity axis.
+- **Laryngitis matches physiology:** jitter and shimmer are up, and HNR and sentence CPP are down, in both sexes and with both extraction methods. HNR and shimmer are among the model's top features.
+- **Recurrent laryngeal paralysis shows the air-leak signature:** CPPS and HNR are much lower (d ≈ −1 to −1.5) and the pitch range is smaller. EGG cycle irregularity and EGG periodicity are its top model features.
+- **Recurrent laryngeal paralysis does not look breathy:** H1–H2 and spectral tilt are unchanged.
+- **The EGG contact quotient is higher in paralysis, not lower.** The average EGG cycle never fully opens, which is either compensation by the healthy fold or an artefact of a relative EGG measure.
+- **Hyperfunctional dysphonia shows no "pressed voice" signature.** In men, the contact quotient and spectral tilt even go the opposite way.
+- **Functional and psychogenic dysphonia** differ little from healthy. The model uses inconsistency across tasks for psychogenic dysphonia, but the group difference is not significant.
+- **Vowels vs sentence:** any single recording gives CV UAR 0.25–0.28; one /a/ at normal pitch equals the sentence
+  (0.274 vs 0.281). The five sustained vowels together reach 0.318, a trend over the sentence (+0.037, p = 0.05,
+  not significant after Holm correction), and adding the sentence and glide adds nothing (+0.002).
+
+Limitations: small hold-out classes (9 psychogenic speakers); severity is removed as one linear axis only;
+the EGG contact quotient is relative to each cycle's amplitude.
 
 ## Who did what
 

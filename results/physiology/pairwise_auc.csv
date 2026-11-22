@@ -1,0 +1,16 @@
+class_a,class_b,n_a,n_b,auc_full,auc_full_sd,auc_severity_removed,auc_age_sex,drop_without_severity,gain_over_age_sex
+healthy,recurrent_laryngeal_paralysis,162,128,0.915,0.029,0.892,0.759,0.023,0.157
+healthy,laryngitis,162,89,0.834,0.06,0.837,0.612,-0.003,0.222
+healthy,hyperfunctional_dysphonia,162,126,0.763,0.059,0.774,0.64,-0.011,0.123
+healthy,functional_dysphonia,162,70,0.704,0.068,0.682,0.67,0.022,0.034
+healthy,psychogenic_dysphonia,162,44,0.738,0.091,0.757,0.719,-0.019,0.019
+recurrent_laryngeal_paralysis,laryngitis,128,89,0.723,0.073,0.681,0.644,0.043,0.08
+recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,128,126,0.816,0.051,0.81,0.672,0.006,0.144
+recurrent_laryngeal_paralysis,functional_dysphonia,128,70,0.769,0.079,0.756,0.656,0.013,0.113
+recurrent_laryngeal_paralysis,psychogenic_dysphonia,128,44,0.634,0.063,0.655,0.584,-0.02,0.051
+laryngitis,hyperfunctional_dysphonia,89,126,0.705,0.057,0.756,0.644,-0.051,0.061
+laryngitis,functional_dysphonia,89,70,0.707,0.049,0.692,0.703,0.015,0.004
+laryngitis,psychogenic_dysphonia,89,44,0.558,0.112,0.578,0.677,-0.02,-0.119
+hyperfunctional_dysphonia,functional_dysphonia,126,70,0.611,0.088,0.601,0.624,0.01,-0.013
+hyperfunctional_dysphonia,psychogenic_dysphonia,126,44,0.628,0.096,0.695,0.647,-0.067,-0.02
+functional_dysphonia,psychogenic_dysphonia,70,44,0.577,0.112,0.594,0.63,-0.017,-0.053

@@ -1,18 +1,5 @@
 """
-Step 3 - Features per RECORDING (one row per session x recording type).
-
-Three parts; each is skipped when its output already exists (use --redo to force):
-  main     blocks T + P: 88 eGeMAPS + 5 Praat + 5 EGG measures + 4 EGG physiology measures
-           -> features_recordings.csv, egg_cycles.csv            (the long part: Praat + EGG)
-  egemaps  fills in eGeMAPS only, if features_recordings.csv exists but was made without openSMILE
-  detail   block S: per-task Praat, spectral and EGG measures (lib/features_detail.py)
-           -> features_detail.csv
-
-Usage:
-    python 03_features.py --test 10          # quick check on 10 sessions (writes to results/features_test/)
-    python 03_features.py --workers 8        # everything that is not done yet
-    python 03_features.py --part detail      # only one part
-Problems (missing files, failed measures) go to feature_errors.csv / features_detail_errors.csv.
+Features per RECORDING (one row per session x recording type).
 """
 import argparse
 import shutil
@@ -20,10 +7,8 @@ import time
 import warnings
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
-
 from lib import features as fl
 from lib import features_detail as fd
 from lib.config import DATA, DETAIL_TASKS, OUT, RECORDING_TYPES, SUSTAINED
@@ -52,10 +37,7 @@ def run_parallel(fn, jobs, workers, label):
     print(f"[{label}] done in {(time.time() - t0) / 60:.1f} min")
     return results
 
-
-# ----------------------------------------------------------------------------
 # main: blocks T + P
-# ----------------------------------------------------------------------------
 def main_one(job):
     sid, task, sex, wav_root = job
     mic = Path(wav_root) / str(sid) / f"{sid}-{task}.wav"
@@ -93,7 +75,6 @@ def part_main(sessions, args, out):
     rows = [r for r, _, _ in res if r]
     errors = [e for _, err, _ in res for e in err]
     cycles = {(r["session_id"], r["utterance"]): c for r, _, c in res if r and c is not None}
-
     meta = sessions[["session_id", "speaker_id", "sex", "age", "label", "fold"]]
     df = meta.merge(pd.DataFrame(rows), on="session_id")
     df.insert(df.columns.get_loc("utterance") + 1, "recording_type",
@@ -106,15 +87,12 @@ def part_main(sessions, args, out):
         cyc.round(4).to_csv(out / "egg_cycles.csv")
     pd.DataFrame({"error": errors}).to_csv(out / "feature_errors.csv", index=False)
     print(f"  {len(df)} recordings, {df.shape[1] - len(META)} features, {len(errors)} problems")
-    check = [c for c in ["f0_mean", "jitter_local", "hnr_mean", "cpps", "egg_cq_mean", "egg_shape_irreg",
-                         EGEMAPS_CHECK] if c in df]
+    check = [c for c in ["f0_mean", "jitter_local", "hnr_mean", "cpps", "egg_cq_mean", "egg_shape_irreg", EGEMAPS_CHECK] if c in df]
     print("  Sanity check, medians per label (a_n):")
     print(df[df.utterance == "a_n"].groupby("label")[check].median().round(3).to_string())
 
 
-# ----------------------------------------------------------------------------
-# egemaps: repair a table made without openSMILE
-# ----------------------------------------------------------------------------
+# egemaps
 def egemaps_one(job):
     sid, task, wav_root = job
     try:
@@ -134,8 +112,7 @@ def part_egemaps(args, out):
     backup = out / "features_recordings_before_egemaps.csv"
     if not backup.exists():
         shutil.copy(path, backup)
-    res = run_parallel(egemaps_one, [(r.session_id, r.utterance, args.wav) for r in todo.itertuples()],
-                       args.workers, "egemaps")
+    res = run_parallel(egemaps_one, [(r.session_id, r.utterance, args.wav) for r in todo.itertuples()],args.workers, "egemaps")
     new = pd.DataFrame.from_dict({(s, t): f for s, t, f, _ in res if f is not None}, orient="index")
     errors = [e for *_, e in res if e]
     if len(new):
@@ -153,10 +130,7 @@ def part_egemaps(args, out):
     pd.DataFrame({"error": list(old[~old.str.contains("egemaps", case=False)]) + errors}).to_csv(ep, index=False)
     print(f"  filled {len(new)} recordings, {len(errors)} failed")
 
-
-# ----------------------------------------------------------------------------
 # detail: block S
-# ----------------------------------------------------------------------------
 def detail_one(job):
     sid, task, sex, wav_root = job
     mic = Path(wav_root) / str(sid) / f"{sid}-{task}.wav"

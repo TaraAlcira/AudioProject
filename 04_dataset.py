@@ -1,6 +1,4 @@
 """
-Step 4 - Speaker-level dataset for modelling: one row per diagnostic episode (speaker_id, label).
-
 Column prefixes (feature blocks):
   T__  Voice quality: eGeMAPS + Praat + EGG, averaged over all of the episode's recordings
   C__  Pitch control: within-speaker contrasts between normal, high and low pitch
@@ -8,20 +6,9 @@ Column prefixes (feature blocks):
          egg_rise_frac, egg_periodicity_med, mic_egg_agreement, egg_shape_irreg  (mean over sustained vowels)
          inconsistency, inconsistency_adj, sentence_vowel_gap                    (consistency across tasks)
   S__  Per-task detail, S__<task>__<feature>, once step 3 --part detail has been run
-
-The consistency measures z-score each task against healthy speakers of the same sex. That
-reference, and the severity correction in inconsistency_adj, use only speakers OUTSIDE the
-hold-out (fold != 0), so the hold-out stays unseen.
-
-Usage:   python 04_dataset.py
-Outputs (results/dataset/):
-    dataset.csv          meta (speaker_id, label, sex, age, fold, demo_holdout, source) + T__/C__/P__ features
-    feature_info.csv     every feature: source, physiology group, % missing
-    egg_mean_cycles.csv  average EGG cycle (/a/ normal) per episode, for the physiology figure and the app
 """
 import argparse
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
 
@@ -30,12 +17,10 @@ from lib.config import (CONSISTENCY_FEATURES, CONSISTENCY_TASKS, OUT, PHYSIO_REC
 
 KEY = ["speaker_id", "label"]
 META = {"speaker_id", "session_id", "sex", "age", "label", "fold", "utterance", "recording_type"}
-DROP = {"egg_n_cycles"}                       # bookkeeping count, not a voice feature
+DROP = {"egg_n_cycles"} # bookkeeping count, not a voice feature
 VOWELS = ["a", "i", "u"]
-F0, F0SD, F0RANGE = ("F0semitoneFrom27.5Hz_sma3nz_amean", "F0semitoneFrom27.5Hz_sma3nz_stddevNorm",
-                     "F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2")
-SOURCE = {"T": "Voice quality (eGeMAPS + Praat + EGG, mean over recordings)", "C": "Pitch control (contrasts)",
-          "P": "Physiology (EGG cycle shape + consistency)", "S": "Per-task detail"}
+F0, F0SD, F0RANGE = ("F0semitoneFrom27.5Hz_sma3nz_amean", "F0semitoneFrom27.5Hz_sma3nz_stddevNorm", "F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2")
+SOURCE = {"T": "Voice quality (eGeMAPS + Praat + EGG, mean over recordings)", "C": "Pitch control (contrasts)", "P": "Physiology (EGG cycle shape + consistency)", "S": "Per-task detail"}
 
 
 def pitch_contrasts(df):
@@ -92,8 +77,7 @@ def consistency(rec, meta):
     level = Z.mean(axis=1)
     vowel_tasks = [t for t in tasks if t != "phrase"]
     if "phrase" in tasks:
-        out["sentence_vowel_gap"] = (Z.xs("phrase", axis=1, level=1).mean(axis=1)
-                                     - Z.loc[:, Z.columns.get_level_values(1).isin(vowel_tasks)].mean(axis=1))
+        out["sentence_vowel_gap"] = (Z.xs("phrase", axis=1, level=1).mean(axis=1) - Z.loc[:, Z.columns.get_level_values(1).isin(vowel_tasks)].mean(axis=1))
     out["inconsistency_adj"] = np.nan
     for sex in ("w", "m"):
         s = (m.sex == sex).values & out.inconsistency.notna().values & level.notna().values
@@ -120,7 +104,6 @@ def main():
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-
     rec = pd.read_csv(Path(args.features) / "features_recordings.csv")
     ep = pd.read_csv(Path(args.cohort) / "episodes.csv")
     feat_cols = [c for c in rec.select_dtypes("number").columns if c not in META | DROP]
@@ -156,8 +139,7 @@ def main():
     cyc_path = Path(args.features) / "egg_cycles.csv"
     if cyc_path.exists():
         cyc = pd.read_csv(cyc_path)
-        cyc = cyc[cyc.utterance == "a_n"].merge(rec[["session_id", "speaker_id", "label"]].drop_duplicates(),
-                                                 on="session_id")
+        cyc = cyc[cyc.utterance == "a_n"].merge(rec[["session_id", "speaker_id", "label"]].drop_duplicates(), on="session_id")
         cyc.groupby(KEY)[[c for c in cyc.columns if c.startswith("p")]].mean().round(4) \
            .to_csv(out / "egg_mean_cycles.csv")
 

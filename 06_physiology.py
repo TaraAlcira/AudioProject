@@ -1,32 +1,14 @@
 """
-Step 6 - Do the features measure HOW dysphonic someone is, or WHICH disorder? And do they match
+Do the features measure HOW dysphonic someone is, or WHICH disorder? And do they match
 voice physiology?
-
-  A. Severity score: first principal component of the voice-quality features (block T), normalised
-     within sex against healthy speakers. Plotted per diagnosis and sex.
-  B. Pairwise separability: all 15 pairs of classes, LightGBM AUC with
-       all features | the severity axis removed | age + sex only.
-     A pair that stays separable once severity is removed differs in TYPE, not only in degree.
-     CV speakers only (folds 1-4), speaker-grouped; everything fitted inside the training fold.
-  C. Physiology scorecard: predictions written from physiology (PREDICTIONS below), tested against
-     the data (Cohen's d with a 95% CI, per sex, vs healthy speakers aged >= --healthy-min-age) and
-     against the final model (is the feature in the top --top-k TreeSHAP features of that diagnosis?).
-  D. Average EGG cycle per diagnosis and sex (vocal-fold contact over one vibration).
-
-Usage:
-    python 06_physiology.py                 # set for B = the final model's set (step 5)
-    python 06_physiology.py --set "T+C+P" --repeats 3
-Outputs: results/physiology/
 """
 import argparse
 import json
 import warnings
 from itertools import combinations
-
 import matplotlib
 import numpy as np
 import pandas as pd
-
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from sklearn.decomposition import PCA  # noqa: E402
@@ -34,17 +16,17 @@ from sklearn.metrics import roc_auc_score  # noqa: E402
 from sklearn.model_selection import StratifiedGroupKFold  # noqa: E402
 
 from lib.models import (CLASSES, CONSISTENCY_OUT, OUT, SEED, SHORT, FoldConsistency,  # noqa: E402
-                        SexNormaliser, cluster_representatives, feature_sets, load_data, make_lgbm)
+SexNormaliser, cluster_representatives, feature_sets, load_data, make_lgbm)
 
 warnings.filterwarnings("ignore")
 PDIR = OUT / "physiology"
 MIN_N = 15
 
-# ----------------------------------------------------------------------------
+
 # Physiology predictions: (hypothesis, group, reference, feature, direction, reason)
 # direction +1 higher than the reference, -1 lower, 0 about the same (|d| < 0.3)
 # S__ features need step 3 --part detail; predictions on missing features are skipped.
-# ----------------------------------------------------------------------------
+
 R, L, H, F, P, HL = ("recurrent_laryngeal_paralysis", "laryngitis", "hyperfunctional_dysphonia",
                      "functional_dysphonia", "psychogenic_dysphonia", "healthy")
 PREDICTIONS = [
@@ -98,9 +80,7 @@ VCOL = {"found + used": "#1a9850", "found": "#91cf60", "found, not used": "#91cf
 COLORS = {R: "#0072B2", L: "#009E73", H: "#D55E00", F: "#E69F00", P: "#CC79A7"}
 
 
-# ============================================================================
 # A + B. Severity axis and pairwise separability
-# ============================================================================
 class PairModel:
     """normalise (vs healthy reference) -> standardise -> [remove severity] -> reduce -> LightGBM.
     `ref` holds the healthy training speakers, so patient-only pairs are normalised the same way."""
@@ -236,9 +216,7 @@ def plot_pairwise(pw, path, set_name):
     plt.close(fig)
 
 
-# ============================================================================
 # C. Scorecard
-# ============================================================================
 def cohens_d(a, b):
     a, b = pd.Series(a).dropna(), pd.Series(b).dropna()
     n1, n2 = len(a), len(b)
@@ -331,9 +309,7 @@ def plot_scorecard(sc, path, top_k):
     plt.close(fig)
 
 
-# ============================================================================
 # D. EGG cycles
-# ============================================================================
 def plot_cycles(df, cycles, healthy_min_age, path):
     cyc = cycles.set_index(["speaker_id", "label"])
     meta = df.set_index(["speaker_id", "label"])[["sex", "age"]]

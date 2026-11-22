@@ -1,16 +1,5 @@
 """
 Convert the cohort's recordings from .nsp/.egg (inside the zips) to 50 kHz WAV.
-
-Only the cohort sessions and the 13 recordings (a/i/u at normal, high, low, glide + phrase),
-microphone and EGG. Existing WAVs are skipped, so it can be rerun safely.
-
-Usage:
-    python 02_convert.py                     # default WAV folder: AudioProject/data/wav
-    python 02_convert.py --wav D:\\svd_wav --workers 8
-    python 02_convert.py --limit 20          # quick test on 20 sessions
-
-Output: <wav>/<session_id>/<session_id>-<task>.wav and <session_id>-<task>-egg.wav
-Requires ffmpeg on PATH.
 """
 import argparse
 import shutil
@@ -19,15 +8,11 @@ import tempfile
 import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-
 import pandas as pd
-
 from lib.config import DATA, OUT, RECORDING_TYPES
-
 
 def wav_path(wav_root, session_id, task, egg=False):
     return Path(wav_root) / str(session_id) / f"{session_id}-{task}{'-egg' if egg else ''}.wav"
-
 
 def convert_one(row, wav_root):
     target = wav_path(wav_root, row.session_id, row.task, row.signal == "egg")
@@ -37,8 +22,7 @@ def convert_one(row, wav_root):
     with zipfile.ZipFile(row.zip_path) as zf, tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / Path(row.member).name
         src.write_bytes(zf.read(row.member))
-        res = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src),
-                              "-c:a", "pcm_s16le", str(target)], capture_output=True, text=True)
+        res = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-c:a", "pcm_s16le", str(target)], capture_output=True, text=True)
     return ("ok" if res.returncode == 0 else f"FAILED: {res.stderr.strip()[:200]}"), target
 
 

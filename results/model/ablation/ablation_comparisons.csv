@@ -1,13 +1,18 @@
 type,question,set,vs,delta_uar,ci_lo,ci_hi,p_corrected,splits_better,p_holm
-planned,Does physiology add to Tara's static features?,T+P,T,0.0109,-0.0191,0.0409,0.4604,20/25,1.0
-planned,Do Tara's pitch contrasts add?,T+C,T,0.0045,-0.0381,0.0472,0.8282,15/25,1.0
-planned,Does physiology add on top of all of Tara's features?,T+C+P,T+C,0.0065,-0.0234,0.0364,0.6561,16/25,1.0
+planned,Does physiology add to the voice-quality features?,T+P,T,0.0109,-0.0191,0.0409,0.4604,20/25,1.0
+planned,Does pitch control add?,T+C,T,0.0045,-0.0381,0.0472,0.8282,15/25,1.0
+planned,Does physiology add on top of voice quality + pitch control?,T+C+P,T+C,0.0065,-0.0234,0.0364,0.6561,16/25,1.0
 planned,Control: is the P gain more than adding random columns?,T+P,T + shuffled P,0.0158,-0.0216,0.0531,0.3926,18/25,1.0
 planned,Do Praat + EGG add to eGeMAPS?,T,eGeMAPS only,0.006,-0.0255,0.0376,0.6962,12/25,1.0
+planned,Per task vs averaged over tasks?,S,T,-0.004,-0.0394,0.0315,0.8201,13/25,1.0
+planned,Does per-task detail add to T+P?,T+P+S,T+P,0.0005,-0.0314,0.0323,0.9756,12/25,1.0
 vs baseline,Does eGeMAPS only beat age + sex (LogReg)?,eGeMAPS only,Age + sex baseline (LogReg),0.0048,-0.0479,0.0574,0.8525,14/25,
 vs baseline,Does T beat age + sex (LogReg)?,T,Age + sex baseline (LogReg),0.0108,-0.0393,0.0609,0.6595,16/25,
 vs baseline,Does T+C beat age + sex (LogReg)?,T+C,Age + sex baseline (LogReg),0.0154,-0.0367,0.0675,0.5486,16/25,
 vs baseline,Does T+P beat age + sex (LogReg)?,T+P,Age + sex baseline (LogReg),0.0217,-0.0332,0.0767,0.4224,15/25,
 vs baseline,Does T+C+P beat age + sex (LogReg)?,T+C+P,Age + sex baseline (LogReg),0.0219,-0.0315,0.0753,0.4057,18/25,
 vs baseline,Does P only beat age + sex (LogReg)?,P only,Age + sex baseline (LogReg),-0.0514,-0.113,0.0101,0.0975,5/25,
+vs baseline,Does S beat age + sex (LogReg)?,S,Age + sex baseline (LogReg),0.0069,-0.0542,0.0679,0.8181,14/25,
+vs baseline,Does T+S beat age + sex (LogReg)?,T+S,Age + sex baseline (LogReg),0.0265,-0.0354,0.0884,0.386,16/25,
+vs baseline,Does T+P+S beat age + sex (LogReg)?,T+P+S,Age + sex baseline (LogReg),0.0222,-0.0281,0.0726,0.3714,17/25,
 vs baseline,Does T + shuffled P beat age + sex (LogReg)?,T + shuffled P,Age + sex baseline (LogReg),0.006,-0.0542,0.0662,0.839,13/25,

@@ -1,35 +1,11 @@
-"""
-Step 1 - Cohort: who is in the study, which sessions are used, and the folds.
-
-Cohort = the base batch (lib/cohort_base.csv: healthy speakers batched by age + patients)
-       + patients that pass the rules below but are missing from it (ADD_MISSING_PATIENTS).
-Unit = diagnostic episode (speaker_id, label); a speaker recorded under two diagnoses gives two
-episodes, kept in the same fold. Fold 0 = demo hold-out, never trained on.
-
-A session is used when it is in the metadata and the zips, has a_n audio + EGG and phrase audio,
-has exactly one pathology label (the episode's) and was recorded at age >= 18.
-
-Usage:
-    python 01_cohort.py --raw "D:\\...\\Mini_Project"            # folder with the 7 zips
-    python 01_cohort.py --raw <zips> --metadata <path>\\Metadata.xlsx
-
-Outputs (results/cohort/):
-    episodes.csv               one row per episode: label, sex, age, fold, demo_holdout, source
-    sessions.csv               one row per session used, with its episode
-    session_availability.csv   which of the 13 recordings x (audio, EGG) every session has
-    inventory_files.csv        every file in the zips (used by step 2; local paths, do not push)
-    cohort_summary.csv         counts per label x sex x source
-"""
 import argparse
 import re
 import zipfile
 from pathlib import Path
-
 import pandas as pd
 from sklearn.model_selection import StratifiedGroupKFold
 
-from lib.config import (ADD_MISSING_PATIENTS, COHORT_BASE, CORE_FILES, LABEL_EN, MIN_AGE, N_FOLDS,
-                        OUT, RECORDING_TYPES, SEED)
+from lib.config import (ADD_MISSING_PATIENTS, COHORT_BASE, CORE_FILES, LABEL_EN, MIN_AGE, N_FOLDS, OUT, RECORDING_TYPES, SEED)
 
 FILE_RE = re.compile(
     r"(?P<sid>\d+)-(?P<task>phrase|iau|[aiu]_(?:n|h|l|lhl))(?P<egg>-egg)?\.(?P<ext>nsp|egg)$", re.I)
@@ -75,7 +51,7 @@ def main():
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    # ---- files in the zips ------------------------------------------------
+    # files in the zips 
     print("Scanning zips ...")
     files, unparsed = scan_zips(args.raw)
     files = files.drop_duplicates(["session_id", "task", "signal"])     # session in two zips: one copy
@@ -91,7 +67,7 @@ def main():
     avail["n_recordings"] = avail[[f"{t}_audio" for t in RECORDING_TYPES]].sum(axis=1)
     avail["has_core"] = avail[CORE_FILES].all(axis=1)
 
-    # ---- metadata -----------------------------------------------------------
+    # metadata
     md = pd.read_excel(args.metadata or Path(args.raw) / "Metadata.xlsx")
     md["Pathologies"] = md["Pathologies"].map(fix_encoding).str.strip()
     md["age"] = (md["Recording Date"] - md["Date of Birth"]).dt.days / 365.25
@@ -101,26 +77,22 @@ def main():
                    label_de=("Pathologies", lambda s: ";".join(sorted(set(s)))),
                    n_labels=("Pathologies", "nunique"))
               .rename_axis("session_id"))
-    sess = sess.join(avail[["n_recordings", "has_core"] + sorted(c for c in avail if c.endswith(("_audio", "_egg")))],
-                     how="left")
+    sess = sess.join(avail[["n_recordings", "has_core"] + sorted(c for c in avail if c.endswith(("_audio", "_egg")))], how="left")
     sess["in_zips"] = sess.has_core.notna()
     sess["has_core"] = sess.has_core.astype("boolean").fillna(False).astype(bool)
     sess.reset_index().to_csv(out / "session_availability.csv", index=False)
-
-    usable = sess[sess.in_zips & sess.has_core & (sess.n_labels == 1) & (sess.age >= MIN_AGE)
-                  & sess.label_de.isin(LABEL_EN)].reset_index()
+    usable = sess[sess.in_zips & sess.has_core & (sess.n_labels == 1) & (sess.age >= MIN_AGE) & sess.label_de.isin(LABEL_EN)].reset_index()
     usable["label"] = usable.label_de.map(LABEL_EN)
     usable["speaker_id"] = usable.speaker_id.astype(int)
 
-    # ---- episodes -------------------------------------------------------------
+    # episodes 
     base = pd.read_csv(COHORT_BASE)
     base["source"] = "base_batch"
     episodes = base
     if ADD_MISSING_PATIENTS:
         n_labels = md.groupby("Speaker ID").Pathologies.nunique()
         single = set(n_labels[n_labels == 1].index)
-        rule = usable[(usable.label != "healthy") & usable.speaker_id.isin(single)][["speaker_id", "label"]] \
-            .drop_duplicates()
+        rule = usable[(usable.label != "healthy") & usable.speaker_id.isin(single)][["speaker_id", "label"]].drop_duplicates()
         added = rule.merge(base[["speaker_id", "label"]], how="left", indicator=True)
         added = added[added._merge == "left_only"].drop(columns="_merge").assign(source="added")
         episodes = pd.concat([base, added], ignore_index=True)
@@ -142,7 +114,7 @@ def main():
                        n_sessions=("session_id", "nunique"), first_session=("session_id", "first"))
                   .reset_index())
 
-    # ---- folds: stratified on label x sex, grouped by speaker -----------------
+    # folds: stratified on label x sex, grouped by speaker
     strat = ep.label + "_" + ep.sex
     strat = strat.where(strat.map(strat.value_counts()) >= N_FOLDS, "rare")
     sgkf = StratifiedGroupKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
@@ -154,8 +126,7 @@ def main():
     ep.to_csv(out / "episodes.csv", index=False)
 
     sessions = sessions.merge(ep[["speaker_id", "label", "fold"]], on=["speaker_id", "label"])
-    keep = ["session_id", "speaker_id", "label", "label_de", "sex", "age", "date", "fold", "source",
-            "n_recordings"]
+    keep = ["session_id", "speaker_id", "label", "label_de", "sex", "age", "date", "fold", "source", "n_recordings"]
     sessions[keep].sort_values("session_id").to_csv(out / "sessions.csv", index=False)
 
     summary = pd.crosstab([ep.label, ep.sex], [ep.source, ep.fold == 0], margins=True)
