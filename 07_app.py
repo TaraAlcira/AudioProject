@@ -1,11 +1,13 @@
 """
 Demo app: pick a hold-out speaker the model has never seen, listen, and see
   * the recording: waveform and spectrogram
-  * the predicted diagnosis (probabilities) next to the true one
-  * why: the features that pushed the model towards its prediction (TreeSHAP of this speaker)
-  * this speaker vs healthy speakers of the same sex (aged 40+): key voice measures
+  * the model's two most likely diagnoses next to the true one, and healthy vs disorder
+  * why: which aspects of the voice pushed the model towards its prediction
+    (TreeSHAP of this speaker, summed per physiological group)
+  * this speaker vs healthy speakers of the same sex and similar age: key voice measures
   * this speaker's average EGG cycle (vocal-fold contact) vs the healthy average
-.
+Guided examples pick hold-out speakers that show the main result: organic disorders are
+recognised, functional ones are not.
 Usage:  python 07_app.py            then open the link it prints (http://127.0.0.1:7860)
 """
 import json
@@ -18,11 +20,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from scipy import signal  # noqa: E402
 from scipy.io import wavfile  # noqa: E402
-from lib.config import DATA, OUT  # noqa: E402
-from lib.models import CLASSES, SHORT, load_data, pretty  # noqa: E402
+from lib.config import DATA, OUT, phys_group, set_label  # noqa: E402
+from lib.models import CLASSES, SHORT, load_data  # noqa: E402
 
 warnings.filterwarnings("ignore")
-HEALTHY_MIN_AGE = 40
+AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 TASKS = [("/a/ normal pitch", "a_n"), ("/a/ high pitch", "a_h"), ("/a/ low pitch", "a_l"),
          ("/a/ pitch glide", "a_lhl"), ("/i/ normal pitch", "i_n"), ("/u/ normal pitch", "u_n"),
          ("Sentence", "phrase")]
@@ -36,6 +38,12 @@ LONG = {"healthy": "Healthy", "recurrent_laryngeal_paralysis": "Recurrent laryng
         "functional_dysphonia": "Functional dysphonia", "psychogenic_dysphonia": "Psychogenic dysphonia"}
 SEX = {"w": "woman", "m": "man"}
 SEXES = {"w": "women", "m": "men"}
+# (true diagnosis, predicted diagnosis, what the example shows)
+EXAMPLES = [("recurrent_laryngeal_paralysis", "recurrent_laryngeal_paralysis",
+             "Paralysis: an organic disorder the model recognises"),
+            ("laryngitis", "laryngitis", "Laryngitis: an organic disorder the model recognises"),
+            ("healthy", "healthy", "Healthy speaker, for comparison"),
+            ("functional_dysphonia", "healthy", "Functional dysphonia: to the model this voice sounds healthy")]
 
 # Data and model (loaded once)
 class Store:
@@ -52,8 +60,28 @@ class Store:
         self.sessions = pd.read_csv(OUT / "cohort" / "sessions.csv")
         cyc = OUT / "dataset" / "egg_mean_cycles.csv"
         self.cycles = pd.read_csv(cyc).set_index(["speaker_id", "label"]) if cyc.exists() else None
-        self.healthy = self.cv[(self.cv.label == "healthy") & (self.cv.age >= HEALTHY_MIN_AGE)]
+        self.healthy = self.cv[self.cv.label == "healthy"]
         self.hold = self.hold.sort_values(["label", "speaker_id"]).reset_index(drop=True)
+        self.proba = self.fm.predict_proba(self.hold)
+        self.examples = self.pick_examples()
+
+    def pick_examples(self):
+        """For each example, the hold-out speaker with that true and predicted diagnosis the model is most sure of."""
+        pred = np.array(self.classes)[self.proba.argmax(1)]
+        out = []
+        for label, predicted, note in EXAMPLES:
+            ok = (self.hold.label == label) & (pred == predicted)
+            if ok.any():
+                i = self.proba.max(1)[ok.values].argmax()
+                r = self.hold[ok].iloc[i]
+                out.append((note, f"{r.speaker_id}|{r.label}"))
+        return out
+
+    def healthy_ref(self, sex, age):
+        """Healthy speakers of the same sex and similar age (window widened if too few)."""
+        h = self.healthy[self.healthy.sex == sex]
+        near = h[(h.age - age).abs() <= AGE_WINDOW]
+        return near if len(near) >= MIN_HEALTHY else h.loc[(h.age - age).abs().nsmallest(MIN_HEALTHY).index]
 
     def choices(self, diagnosis="All"):
         h = self.hold if diagnosis == "All" else self.hold[self.hold.label == diagnosis]
@@ -125,26 +153,27 @@ def contributions(store, row, k):
     return pd.Series(c[k], index=X.columns), X.iloc[0]
 
 
-def fig_contrib(res, cls, n=10):
+def fig_contrib(res, cls):
     fig, ax = plt.subplots(figsize=(8, 4.2))
     if res is None:
         ax.text(.5, .5, "Needs LightGBM (pip install lightgbm)", ha="center", va="center", transform=ax.transAxes)
         return fig
-    sv, z = res
-    top = sv.reindex(sv.abs().sort_values(ascending=False).index[:n])[::-1]
-    ax.barh(range(len(top)), top.values, color=["#d73027" if v > 0 else "#4575b4" for v in top.values])
-    ax.set_yticks(range(len(top)), [f"{pretty(f)}   (z = {z[f]:+.1f})" for f in top.index], fontsize=8)
+    sv, _ = res
+    # SHAP values add up, so summing per group gives each aspect's share of the push
+    g = sv.groupby(sv.index.map(phys_group)).sum()
+    g = g.reindex(g.abs().sort_values().index)
+    ax.barh(range(len(g)), g.values, color=["#d73027" if v > 0 else "#4575b4" for v in g.values])
+    ax.set_yticks(range(len(g)), g.index, fontsize=9)
     ax.axvline(0, color="black", lw=.8)
-    ax.set_xlabel(f"contribution to '{SHORT[cls]}' (log-odds); red = towards, blue = against")
-    ax.set_title(f"Why the model says {SHORT[cls]}: top {n} features for this speaker\n"
-                 "(z = distance from healthy speakers of the same sex)", fontsize=10)
+    ax.set_xlabel(f"push towards '{SHORT[cls]}' (log-odds); red = towards, blue = against")
+    ax.set_title(f"Why the model says {SHORT[cls]}: which aspects of this voice it used", fontsize=10)
     fig.tight_layout()
     return fig
 
 
 def fig_healthy(store, row):
     r = row.iloc[0]
-    h = store.healthy[store.healthy.sex == r.sex]
+    h = store.healthy_ref(r.sex, r.age)
     feats = [(c, n) for c, n in KEY_FEATURES if c in store.df.columns]
     fig, ax = plt.subplots(figsize=(8, 0.48 * len(feats) + 1.3))
     for i, (c, name) in enumerate(feats[::-1]):
@@ -161,7 +190,8 @@ def fig_healthy(store, row):
     ax.set_yticks(range(len(feats)), [n for _, n in feats[::-1]], fontsize=9)
     ax.set_xlim(-6.2, 7.5)
     ax.set_xlabel("distance from the healthy median (in healthy IQRs)\nlight grey = healthy 5-95%, dark grey = 25-75%")
-    ax.set_title(f"This speaker (red) vs healthy {SEXES[r.sex]} aged {HEALTHY_MIN_AGE}+ (n={len(h)})", fontsize=10)
+    ax.set_title(f"This speaker (red) vs healthy {SEXES[r.sex]} aged {h.age.min():.0f}-{h.age.max():.0f} "
+                 f"(n={len(h)})", fontsize=10)
     fig.tight_layout()
     return fig
 
@@ -174,7 +204,7 @@ def fig_egg(store, row):
         return fig
     pts = [c for c in store.cycles.columns if c.startswith("p")]
     x = np.linspace(0, 100, len(pts), endpoint=False)
-    hk = [(s, "healthy") for s in store.healthy[store.healthy.sex == r.sex].speaker_id]
+    hk = [(s, "healthy") for s in store.healthy_ref(r.sex, r.age).speaker_id]
     hc = store.cycles.loc[[k for k in hk if k in store.cycles.index], pts].values
     if len(hc):
         lo, mid, hi = np.percentile(hc, [25, 50, 75], axis=0)
@@ -193,15 +223,20 @@ def analyse(store, key, task):
     row = store.row(key)
     r = row.iloc[0]
     proba = store.fm.predict_proba(row)[0]
-    k = int(np.argmax(proba))
-    pred = store.classes[k]
-    ok = "correct" if pred == r.label else "not correct"
-    text = (f"### Predicted: **{LONG[pred]}** ({proba[k]:.0%})\n"
-            f"True diagnosis: **{LONG[r.label]}** ({ok})  \n"
+    ranked = [store.classes[i] for i in np.argsort(proba)[::-1]]
+    k = store.classes.index(ranked[0])
+    rank = ranked.index(r.label) + 1
+    verdict = {1: "the model's first guess", 2: "the model's second guess"}.get(rank, f"ranked {rank} of {len(ranked)}")
+    says_disorder = proba[store.classes.index("healthy")] < 0.5
+    is_disorder = r.label != "healthy"
+    text = (f"### Most likely: **{LONG[ranked[0]]}**, then {LONG[ranked[1]]}\n"
+            f"True diagnosis: **{LONG[r.label]}** ({verdict})  \n"
+            f"Healthy or voice disorder: model says **{'disorder' if says_disorder else 'healthy'}** "
+            f"({'correct' if says_disorder == is_disorder else 'not correct'})  \n"
             f"Speaker {r.speaker_id}, {SEX[r.sex]}, {r.age:.0f} years. Never seen during training.")
     wav = store.wav(row, task)
     figs = [fig_signal(wav), fig_proba(proba, store.classes, r.label),
-            fig_contrib(contributions(store, row, k), pred), fig_healthy(store, row), fig_egg(store, row)]
+            fig_contrib(contributions(store, row, k), ranked[0]), fig_healthy(store, row), fig_egg(store, row)]
     for f in figs:
         plt.close(f)
     return (str(wav) if wav else None, figs[0], text, figs[1], figs[2], figs[3], figs[4])
@@ -212,13 +247,16 @@ def build_ui(store):
     import gradio as gr
     s = store.summary
     intro = (f"# Voice disorder explorer\n"
-             f"Saarbrücken Voice Database. Final model: **{store.set_name}** (LightGBM), hold-out UAR "
+             f"Saarbrücken Voice Database. Final model: **{set_label(store.set_name)}** (LightGBM), hold-out UAR "
              f"**{s.get('holdout_uar', float('nan')):.3f}** on {len(store.hold)} speakers it never saw "
-             f"(chance {1 / len(CLASSES):.3f}). Pick a speaker, choose a recording and press *Analyse*.")
+             f"(chance {1 / len(CLASSES):.3f}). Start with a guided example, or pick any speaker, choose a "
+             f"recording and press *Analyse*. The model tends to be overconfident, so read the probabilities "
+             f"as a ranking rather than as certainty.")
     diag_choices = [("All diagnoses", "All")] + [(LONG[c], c) for c in CLASSES]
     first = store.choices()
     with gr.Blocks(title="Voice disorder explorer") as demo:
         gr.Markdown(intro)
+        tour = gr.Radio([note for note, _ in store.examples], label="Guided examples")
         with gr.Row():
             diag = gr.Dropdown(diag_choices, value="All", label="Filter by true diagnosis")
             spk = gr.Dropdown(first, value=first[0][1], label="Hold-out speaker")
@@ -238,9 +276,15 @@ def build_ui(store):
             ch = store.choices(d)
             return gr.Dropdown(choices=ch, value=ch[0][1] if ch else None)
 
-        diag.change(update_speakers, diag, spk)
-        btn.click(lambda k, t: analyse(store, k, t), [spk, task],
-                  [audio, sig, result, proba, contrib, healthy, egg])
+        def pick_example(note):
+            key = dict(store.examples)[note]
+            label = key.split("|")[1]
+            return label, gr.Dropdown(choices=store.choices(label), value=key)
+
+        outputs = [audio, sig, result, proba, contrib, healthy, egg]
+        diag.input(update_speakers, diag, spk)
+        tour.input(pick_example, tour, [diag, spk]).then(lambda k, t: analyse(store, k, t), [spk, task], outputs)
+        btn.click(lambda k, t: analyse(store, k, t), [spk, task], outputs)
     return demo
 
 

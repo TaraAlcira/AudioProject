@@ -32,7 +32,7 @@ def plot_pairwise(path):
     ax.axvline(0.5, color="grey", ls=":", lw=1)
     ax.set_yticks(d.index, labels)
     ax.set_xlabel("AUC (CV); dotted line = chance")
-    ax.set_title("Which pairs of diagnoses can the voice tell apart?", fontsize=10)
+    ax.set_title("Pairwise AUC (CV): voice features vs age + sex only", fontsize=10)
     ax.legend(loc="lower right", fontsize=8)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
