@@ -1,0 +1,1621 @@
+diagnosis,sex,n,feature,feature_label,physiology_group,block,mean_abs_shap,rank
+functional_dysphonia,w,45,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.14301,23.0
+functional_dysphonia,w,45,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.25549,8.0
+functional_dysphonia,w,45,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.1348,28.0
+functional_dysphonia,w,45,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.1226,32.0
+functional_dysphonia,w,45,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.07837,62.0
+functional_dysphonia,w,45,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.1191,35.0
+functional_dysphonia,w,45,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.02659,129.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.03603,115.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.02916,126.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.0379,114.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04239,102.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04381,99.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.1539,19.0
+functional_dysphonia,w,45,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.10905,43.0
+functional_dysphonia,w,45,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.11949,34.0
+functional_dysphonia,w,45,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.05354,87.0
+functional_dysphonia,w,45,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.06732,69.0
+functional_dysphonia,w,45,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.09617,50.0
+functional_dysphonia,w,45,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.06254,76.0
+functional_dysphonia,w,45,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.03535,117.0
+functional_dysphonia,w,45,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.0505,91.0
+functional_dysphonia,w,45,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.12432,30.0
+functional_dysphonia,w,45,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.35031,2.0
+functional_dysphonia,w,45,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.13883,26.0
+functional_dysphonia,w,45,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.10332,47.0
+functional_dysphonia,w,45,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.03581,116.0
+functional_dysphonia,w,45,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.02155,130.0
+functional_dysphonia,w,45,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.12387,31.0
+functional_dysphonia,w,45,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.062,78.0
+functional_dysphonia,w,45,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.02004,132.0
+functional_dysphonia,w,45,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.08447,54.0
+functional_dysphonia,w,45,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.20606,13.0
+functional_dysphonia,w,45,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07196,68.0
+functional_dysphonia,w,45,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.07241,66.0
+functional_dysphonia,w,45,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07233,67.0
+functional_dysphonia,w,45,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.04399,98.0
+functional_dysphonia,w,45,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.02823,127.0
+functional_dysphonia,w,45,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.1513,20.0
+functional_dysphonia,w,45,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.0608,79.0
+functional_dysphonia,w,45,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.06337,74.0
+functional_dysphonia,w,45,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.05879,83.0
+functional_dysphonia,w,45,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.0804,60.0
+functional_dysphonia,w,45,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.08286,57.0
+functional_dysphonia,w,45,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.25679,7.0
+functional_dysphonia,w,45,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.08391,55.0
+functional_dysphonia,w,45,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.01401,135.0
+functional_dysphonia,w,45,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.31301,5.0
+functional_dysphonia,w,45,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.03898,113.0
+functional_dysphonia,w,45,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.0665,71.0
+functional_dysphonia,w,45,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.29609,6.0
+functional_dysphonia,w,45,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.10364,46.0
+functional_dysphonia,w,45,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05957,82.0
+functional_dysphonia,w,45,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03472,118.0
+functional_dysphonia,w,45,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.0179,133.0
+functional_dysphonia,w,45,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04511,97.0
+functional_dysphonia,w,45,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.09839,49.0
+functional_dysphonia,w,45,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.02704,128.0
+functional_dysphonia,w,45,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.23873,9.0
+functional_dysphonia,w,45,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.04555,96.0
+functional_dysphonia,w,45,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.1114,40.0
+functional_dysphonia,w,45,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.02926,125.0
+functional_dysphonia,w,45,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.07786,63.0
+functional_dysphonia,w,45,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.06051,80.0
+functional_dysphonia,w,45,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.06222,77.0
+functional_dysphonia,w,45,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.13943,25.0
+functional_dysphonia,w,45,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.03369,123.0
+functional_dysphonia,w,45,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.04327,100.0
+functional_dysphonia,w,45,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.04767,94.0
+functional_dysphonia,w,45,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.08014,61.0
+functional_dysphonia,w,45,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.18278,14.0
+functional_dysphonia,w,45,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.17766,15.0
+functional_dysphonia,w,45,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.06696,70.0
+functional_dysphonia,w,45,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.14877,22.0
+functional_dysphonia,w,45,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.15663,18.0
+functional_dysphonia,w,45,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.16562,17.0
+functional_dysphonia,w,45,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.04057,107.0
+functional_dysphonia,w,45,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.12094,33.0
+functional_dysphonia,w,45,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.04869,92.0
+functional_dysphonia,w,45,C__range_a,range a [C],Pitch level & control,C,0.08167,58.0
+functional_dysphonia,w,45,C__up_a,up a [C],Pitch level & control,C,0.02043,131.0
+functional_dysphonia,w,45,C__down_a,down a [C],Pitch level & control,C,0.03127,124.0
+functional_dysphonia,w,45,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.06553,72.0
+functional_dysphonia,w,45,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.04045,108.0
+functional_dysphonia,w,45,C__glide_range_a,glide range a [C],Pitch level & control,C,0.20833,12.0
+functional_dysphonia,w,45,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.0424,101.0
+functional_dysphonia,w,45,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.03423,120.0
+functional_dysphonia,w,45,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.10423,45.0
+functional_dysphonia,w,45,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.08583,53.0
+functional_dysphonia,w,45,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.17052,16.0
+functional_dysphonia,w,45,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.03962,110.0
+functional_dysphonia,w,45,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.05307,89.0
+functional_dysphonia,w,45,C__up_i,up i [C],Pitch level & control,C,0.05178,90.0
+functional_dysphonia,w,45,C__down_i,down i [C],Pitch level & control,C,0.3271,4.0
+functional_dysphonia,w,45,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03416,121.0
+functional_dysphonia,w,45,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.04231,103.0
+functional_dysphonia,w,45,C__glide_range_i,glide range i [C],Pitch level & control,C,0.03407,122.0
+functional_dysphonia,w,45,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.12836,29.0
+functional_dysphonia,w,45,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.05495,85.0
+functional_dysphonia,w,45,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.10291,48.0
+functional_dysphonia,w,45,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.34906,3.0
+functional_dysphonia,w,45,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.2353,10.0
+functional_dysphonia,w,45,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.13967,24.0
+functional_dysphonia,w,45,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.05703,84.0
+functional_dysphonia,w,45,C__range_u,range u [C],Pitch level & control,C,0.11089,42.0
+functional_dysphonia,w,45,C__up_u,up u [C],Pitch level & control,C,0.45134,1.0
+functional_dysphonia,w,45,C__down_u,down u [C],Pitch level & control,C,0.04075,106.0
+functional_dysphonia,w,45,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.08373,56.0
+functional_dysphonia,w,45,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.03467,119.0
+functional_dysphonia,w,45,C__glide_range_u,glide range u [C],Pitch level & control,C,0.06021,81.0
+functional_dysphonia,w,45,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.04842,93.0
+functional_dysphonia,w,45,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.08128,59.0
+functional_dysphonia,w,45,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.21746,11.0
+functional_dysphonia,w,45,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.054,86.0
+functional_dysphonia,w,45,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.11136,41.0
+functional_dysphonia,w,45,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.0397,109.0
+functional_dysphonia,w,45,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.11879,36.0
+functional_dysphonia,w,45,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.1488,21.0
+functional_dysphonia,w,45,C__range_CV,range CV [C],Consistency across tasks,C,0.07349,65.0
+functional_dysphonia,w,45,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.01612,134.0
+functional_dysphonia,w,45,C__up_CV,up CV [C],Consistency across tasks,C,0.06373,73.0
+functional_dysphonia,w,45,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.10565,44.0
+functional_dysphonia,w,45,C__down_CV,down CV [C],Consistency across tasks,C,0.09044,51.0
+functional_dysphonia,w,45,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.04124,105.0
+functional_dysphonia,w,45,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.03921,111.0
+functional_dysphonia,w,45,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.04177,104.0
+functional_dysphonia,w,45,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.039,112.0
+functional_dysphonia,w,45,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.08939,52.0
+functional_dysphonia,w,45,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.07388,64.0
+functional_dysphonia,w,45,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.13585,27.0
+functional_dysphonia,w,45,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.0533,88.0
+functional_dysphonia,w,45,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.04721,95.0
+functional_dysphonia,w,45,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.11379,38.0
+functional_dysphonia,w,45,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.11827,37.0
+functional_dysphonia,w,45,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.11365,39.0
+functional_dysphonia,w,45,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.06276,75.0
+functional_dysphonia,m,25,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.10798,38.0
+functional_dysphonia,m,25,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.22747,11.0
+functional_dysphonia,m,25,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.12061,31.0
+functional_dysphonia,m,25,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.11762,33.0
+functional_dysphonia,m,25,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.04242,106.0
+functional_dysphonia,m,25,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.10877,36.0
+functional_dysphonia,m,25,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.0207,132.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.07519,65.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.01915,133.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.02755,127.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04101,108.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04503,100.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.23167,10.0
+functional_dysphonia,m,25,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.06901,71.0
+functional_dysphonia,m,25,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.09077,50.0
+functional_dysphonia,m,25,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.07564,63.0
+functional_dysphonia,m,25,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.09159,48.0
+functional_dysphonia,m,25,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.07908,60.0
+functional_dysphonia,m,25,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.08826,53.0
+functional_dysphonia,m,25,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.03921,110.0
+functional_dysphonia,m,25,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.05579,89.0
+functional_dysphonia,m,25,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.13324,26.0
+functional_dysphonia,m,25,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.27938,5.0
+functional_dysphonia,m,25,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.12653,28.0
+functional_dysphonia,m,25,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.10405,40.0
+functional_dysphonia,m,25,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.0292,123.0
+functional_dysphonia,m,25,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.05943,82.0
+functional_dysphonia,m,25,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.12278,29.0
+functional_dysphonia,m,25,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.04431,101.0
+functional_dysphonia,m,25,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.0177,134.0
+functional_dysphonia,m,25,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.06327,79.0
+functional_dysphonia,m,25,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.17225,18.0
+functional_dysphonia,m,25,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.08466,56.0
+functional_dysphonia,m,25,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.06702,73.0
+functional_dysphonia,m,25,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.15777,21.0
+functional_dysphonia,m,25,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.08797,54.0
+functional_dysphonia,m,25,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.02142,130.0
+functional_dysphonia,m,25,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.30057,3.0
+functional_dysphonia,m,25,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.06179,80.0
+functional_dysphonia,m,25,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.06947,70.0
+functional_dysphonia,m,25,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03738,114.0
+functional_dysphonia,m,25,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.11186,35.0
+functional_dysphonia,m,25,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.08256,57.0
+functional_dysphonia,m,25,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.19322,15.0
+functional_dysphonia,m,25,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.09038,51.0
+functional_dysphonia,m,25,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.01766,135.0
+functional_dysphonia,m,25,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.23853,9.0
+functional_dysphonia,m,25,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.04409,102.0
+functional_dysphonia,m,25,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.04657,98.0
+functional_dysphonia,m,25,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.23873,8.0
+functional_dysphonia,m,25,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.0803,59.0
+functional_dysphonia,m,25,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.056,88.0
+functional_dysphonia,m,25,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.0287,125.0
+functional_dysphonia,m,25,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.02914,124.0
+functional_dysphonia,m,25,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07118,69.0
+functional_dysphonia,m,25,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.09307,47.0
+functional_dysphonia,m,25,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.03449,120.0
+functional_dysphonia,m,25,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.24141,7.0
+functional_dysphonia,m,25,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.07365,67.0
+functional_dysphonia,m,25,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.11398,34.0
+functional_dysphonia,m,25,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.05759,86.0
+functional_dysphonia,m,25,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.09098,49.0
+functional_dysphonia,m,25,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.05377,91.0
+functional_dysphonia,m,25,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.05835,83.0
+functional_dysphonia,m,25,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.12841,27.0
+functional_dysphonia,m,25,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.04366,103.0
+functional_dysphonia,m,25,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.05229,92.0
+functional_dysphonia,m,25,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.03707,115.0
+functional_dysphonia,m,25,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.05431,90.0
+functional_dysphonia,m,25,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.29485,4.0
+functional_dysphonia,m,25,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.1717,19.0
+functional_dysphonia,m,25,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.06546,75.0
+functional_dysphonia,m,25,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.10752,39.0
+functional_dysphonia,m,25,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.20684,13.0
+functional_dysphonia,m,25,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.14216,25.0
+functional_dysphonia,m,25,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.0479,97.0
+functional_dysphonia,m,25,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.11869,32.0
+functional_dysphonia,m,25,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.07614,62.0
+functional_dysphonia,m,25,C__range_a,range a [C],Pitch level & control,C,0.08939,52.0
+functional_dysphonia,m,25,C__up_a,up a [C],Pitch level & control,C,0.02178,129.0
+functional_dysphonia,m,25,C__down_a,down a [C],Pitch level & control,C,0.03776,113.0
+functional_dysphonia,m,25,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.04271,104.0
+functional_dysphonia,m,25,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.03319,121.0
+functional_dysphonia,m,25,C__glide_range_a,glide range a [C],Pitch level & control,C,0.0578,85.0
+functional_dysphonia,m,25,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.04249,105.0
+functional_dysphonia,m,25,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.03079,122.0
+functional_dysphonia,m,25,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.08648,55.0
+functional_dysphonia,m,25,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.06653,74.0
+functional_dysphonia,m,25,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.14385,24.0
+functional_dysphonia,m,25,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.02124,131.0
+functional_dysphonia,m,25,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.04217,107.0
+functional_dysphonia,m,25,C__up_i,up i [C],Pitch level & control,C,0.05172,93.0
+functional_dysphonia,m,25,C__down_i,down i [C],Pitch level & control,C,0.18767,16.0
+functional_dysphonia,m,25,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.04603,99.0
+functional_dysphonia,m,25,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.05828,84.0
+functional_dysphonia,m,25,C__glide_range_i,glide range i [C],Pitch level & control,C,0.02772,126.0
+functional_dysphonia,m,25,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.17417,17.0
+functional_dysphonia,m,25,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.05169,94.0
+functional_dysphonia,m,25,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.12238,30.0
+functional_dysphonia,m,25,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.40343,1.0
+functional_dysphonia,m,25,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.22613,12.0
+functional_dysphonia,m,25,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.15618,22.0
+functional_dysphonia,m,25,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.05743,87.0
+functional_dysphonia,m,25,C__range_u,range u [C],Pitch level & control,C,0.09568,45.0
+functional_dysphonia,m,25,C__up_u,up u [C],Pitch level & control,C,0.40153,2.0
+functional_dysphonia,m,25,C__down_u,down u [C],Pitch level & control,C,0.03568,116.0
+functional_dysphonia,m,25,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.09975,44.0
+functional_dysphonia,m,25,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.04958,96.0
+functional_dysphonia,m,25,C__glide_range_u,glide range u [C],Pitch level & control,C,0.07532,64.0
+functional_dysphonia,m,25,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.03558,117.0
+functional_dysphonia,m,25,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.10339,41.0
+functional_dysphonia,m,25,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.26621,6.0
+functional_dysphonia,m,25,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.06178,81.0
+functional_dysphonia,m,25,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.15893,20.0
+functional_dysphonia,m,25,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.03508,118.0
+functional_dysphonia,m,25,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.0746,66.0
+functional_dysphonia,m,25,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.15145,23.0
+functional_dysphonia,m,25,C__range_CV,range CV [C],Consistency across tasks,C,0.0673,72.0
+functional_dysphonia,m,25,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.02213,128.0
+functional_dysphonia,m,25,C__up_CV,up CV [C],Consistency across tasks,C,0.06335,78.0
+functional_dysphonia,m,25,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.07724,61.0
+functional_dysphonia,m,25,C__down_CV,down CV [C],Consistency across tasks,C,0.07313,68.0
+functional_dysphonia,m,25,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.03877,112.0
+functional_dysphonia,m,25,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.03501,119.0
+functional_dysphonia,m,25,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.05167,95.0
+functional_dysphonia,m,25,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.03937,109.0
+functional_dysphonia,m,25,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.1033,42.0
+functional_dysphonia,m,25,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.08166,58.0
+functional_dysphonia,m,25,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.20643,14.0
+functional_dysphonia,m,25,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.06391,77.0
+functional_dysphonia,m,25,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.03892,111.0
+functional_dysphonia,m,25,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.09463,46.0
+functional_dysphonia,m,25,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.10105,43.0
+functional_dysphonia,m,25,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.10815,37.0
+functional_dysphonia,m,25,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.06526,76.0
+healthy,w,69,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.08791,44.0
+healthy,w,69,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.18225,17.0
+healthy,w,69,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.04701,82.0
+healthy,w,69,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.32741,5.0
+healthy,w,69,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.01895,129.0
+healthy,w,69,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.20114,11.0
+healthy,w,69,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.08856,43.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.04266,86.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.06755,56.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.24031,7.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.44079,2.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.10075,37.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.07791,48.0
+healthy,w,69,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.07395,51.0
+healthy,w,69,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.10286,36.0
+healthy,w,69,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.02512,115.0
+healthy,w,69,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.12089,29.0
+healthy,w,69,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.02269,121.0
+healthy,w,69,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.10844,33.0
+healthy,w,69,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.20061,12.0
+healthy,w,69,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.19125,15.0
+healthy,w,69,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.10667,34.0
+healthy,w,69,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.02396,118.0
+healthy,w,69,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.02985,110.0
+healthy,w,69,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.06867,55.0
+healthy,w,69,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.14247,24.0
+healthy,w,69,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.35,4.0
+healthy,w,69,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.02047,127.0
+healthy,w,69,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.03049,107.0
+healthy,w,69,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.12439,27.0
+healthy,w,69,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.18765,16.0
+healthy,w,69,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.11846,30.0
+healthy,w,69,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02336,120.0
+healthy,w,69,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.15065,21.0
+healthy,w,69,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.06631,57.0
+healthy,w,69,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.11123,32.0
+healthy,w,69,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.01246,135.0
+healthy,w,69,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.05127,73.0
+healthy,w,69,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03107,106.0
+healthy,w,69,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05094,74.0
+healthy,w,69,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.0303,108.0
+healthy,w,69,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.04258,87.0
+healthy,w,69,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.02732,113.0
+healthy,w,69,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.05988,67.0
+healthy,w,69,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.14243,25.0
+healthy,w,69,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.19534,14.0
+healthy,w,69,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.04536,84.0
+healthy,w,69,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.04965,77.0
+healthy,w,69,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.03171,103.0
+healthy,w,69,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.07928,46.0
+healthy,w,69,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.07863,47.0
+healthy,w,69,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.10563,35.0
+healthy,w,69,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.09503,39.0
+healthy,w,69,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.06179,63.0
+healthy,w,69,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03705,96.0
+healthy,w,69,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.2374,8.0
+healthy,w,69,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.09803,38.0
+healthy,w,69,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04152,89.0
+healthy,w,69,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.03409,101.0
+healthy,w,69,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.06501,60.0
+healthy,w,69,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.03927,91.0
+healthy,w,69,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.03441,99.0
+healthy,w,69,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.0503,75.0
+healthy,w,69,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.06435,61.0
+healthy,w,69,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.01364,133.0
+healthy,w,69,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.17742,18.0
+healthy,w,69,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.05322,71.0
+healthy,w,69,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.05828,70.0
+healthy,w,69,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.03149,105.0
+healthy,w,69,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.3939,3.0
+healthy,w,69,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.02128,123.0
+healthy,w,69,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.07282,53.0
+healthy,w,69,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.01861,130.0
+healthy,w,69,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.03908,92.0
+healthy,w,69,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.02391,119.0
+healthy,w,69,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.09129,40.0
+healthy,w,69,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.09095,41.0
+healthy,w,69,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.08915,42.0
+healthy,w,69,C__range_a,range a [C],Pitch level & control,C,0.02397,117.0
+healthy,w,69,C__up_a,up a [C],Pitch level & control,C,0.04042,90.0
+healthy,w,69,C__down_a,down a [C],Pitch level & control,C,0.05253,72.0
+healthy,w,69,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.04588,83.0
+healthy,w,69,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.06153,64.0
+healthy,w,69,C__glide_range_a,glide range a [C],Pitch level & control,C,0.50484,1.0
+healthy,w,69,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.03168,104.0
+healthy,w,69,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.12702,26.0
+healthy,w,69,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.04752,79.0
+healthy,w,69,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.11141,31.0
+healthy,w,69,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.14792,22.0
+healthy,w,69,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.01843,131.0
+healthy,w,69,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.15286,20.0
+healthy,w,69,C__up_i,up i [C],Pitch level & control,C,0.02508,116.0
+healthy,w,69,C__down_i,down i [C],Pitch level & control,C,0.02584,114.0
+healthy,w,69,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.02889,112.0
+healthy,w,69,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.12427,28.0
+healthy,w,69,C__glide_range_i,glide range i [C],Pitch level & control,C,0.06095,66.0
+healthy,w,69,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.06099,65.0
+healthy,w,69,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.04745,80.0
+healthy,w,69,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.01354,134.0
+healthy,w,69,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.0502,76.0
+healthy,w,69,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.14594,23.0
+healthy,w,69,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.07354,52.0
+healthy,w,69,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.0711,54.0
+healthy,w,69,C__range_u,range u [C],Pitch level & control,C,0.02986,109.0
+healthy,w,69,C__up_u,up u [C],Pitch level & control,C,0.01679,132.0
+healthy,w,69,C__down_u,down u [C],Pitch level & control,C,0.03682,97.0
+healthy,w,69,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.03429,100.0
+healthy,w,69,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.21652,10.0
+healthy,w,69,C__glide_range_u,glide range u [C],Pitch level & control,C,0.1585,19.0
+healthy,w,69,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.19802,13.0
+healthy,w,69,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.03794,95.0
+healthy,w,69,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.03832,94.0
+healthy,w,69,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.02089,125.0
+healthy,w,69,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.06554,58.0
+healthy,w,69,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.04184,88.0
+healthy,w,69,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.02116,124.0
+healthy,w,69,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.06223,62.0
+healthy,w,69,C__range_CV,range CV [C],Consistency across tasks,C,0.04478,85.0
+healthy,w,69,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.02001,128.0
+healthy,w,69,C__up_CV,up CV [C],Consistency across tasks,C,0.05974,68.0
+healthy,w,69,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.02078,126.0
+healthy,w,69,C__down_CV,down CV [C],Consistency across tasks,C,0.07563,50.0
+healthy,w,69,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.0388,93.0
+healthy,w,69,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.05938,69.0
+healthy,w,69,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.06517,59.0
+healthy,w,69,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.03394,102.0
+healthy,w,69,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.03518,98.0
+healthy,w,69,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.04736,81.0
+healthy,w,69,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.04777,78.0
+healthy,w,69,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.25421,6.0
+healthy,w,69,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.08558,45.0
+healthy,w,69,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.2178,9.0
+healthy,w,69,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.02147,122.0
+healthy,w,69,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.07693,49.0
+healthy,w,69,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.02966,111.0
+healthy,m,93,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.08735,43.0
+healthy,m,93,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.1812,17.0
+healthy,m,93,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.04865,79.0
+healthy,m,93,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.33074,4.0
+healthy,m,93,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.01966,128.0
+healthy,m,93,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.19215,14.0
+healthy,m,93,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.08871,42.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.03653,94.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.06051,71.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.23808,7.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.4459,2.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.07984,47.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.07326,53.0
+healthy,m,93,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.06792,60.0
+healthy,m,93,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.10595,35.0
+healthy,m,93,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.02668,113.0
+healthy,m,93,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.13259,24.0
+healthy,m,93,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.02164,125.0
+healthy,m,93,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.10819,34.0
+healthy,m,93,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.20137,11.0
+healthy,m,93,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.19498,12.0
+healthy,m,93,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.09397,39.0
+healthy,m,93,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.02292,121.0
+healthy,m,93,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.02907,109.0
+healthy,m,93,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.06525,64.0
+healthy,m,93,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.15433,19.0
+healthy,m,93,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.37052,3.0
+healthy,m,93,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.02298,120.0
+healthy,m,93,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.03208,103.0
+healthy,m,93,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.11138,33.0
+healthy,m,93,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.18384,16.0
+healthy,m,93,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.11506,29.0
+healthy,m,93,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02654,114.0
+healthy,m,93,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.14306,22.0
+healthy,m,93,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07662,50.0
+healthy,m,93,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.11232,32.0
+healthy,m,93,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.01444,135.0
+healthy,m,93,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.04994,77.0
+healthy,m,93,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03171,104.0
+healthy,m,93,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05116,75.0
+healthy,m,93,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03166,105.0
+healthy,m,93,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.04791,81.0
+healthy,m,93,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.02562,115.0
+healthy,m,93,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.0606,70.0
+healthy,m,93,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.11809,27.0
+healthy,m,93,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.19493,13.0
+healthy,m,93,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.06947,58.0
+healthy,m,93,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.06402,66.0
+healthy,m,93,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.02927,108.0
+healthy,m,93,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.08319,45.0
+healthy,m,93,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.06968,57.0
+healthy,m,93,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.11324,31.0
+healthy,m,93,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.08943,41.0
+healthy,m,93,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.06557,63.0
+healthy,m,93,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0342,100.0
+healthy,m,93,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.22768,8.0
+healthy,m,93,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.10153,37.0
+healthy,m,93,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03602,96.0
+healthy,m,93,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.03588,97.0
+healthy,m,93,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0716,54.0
+healthy,m,93,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.04151,86.0
+healthy,m,93,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.03424,99.0
+healthy,m,93,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.049,78.0
+healthy,m,93,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.06624,62.0
+healthy,m,93,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.01678,131.0
+healthy,m,93,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.16812,18.0
+healthy,m,93,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.05027,76.0
+healthy,m,93,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.06071,69.0
+healthy,m,93,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.03648,95.0
+healthy,m,93,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.32032,5.0
+healthy,m,93,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.02184,123.0
+healthy,m,93,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.07082,56.0
+healthy,m,93,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.0156,133.0
+healthy,m,93,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.03825,91.0
+healthy,m,93,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.02258,122.0
+healthy,m,93,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.09011,40.0
+healthy,m,93,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.0841,44.0
+healthy,m,93,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.10496,36.0
+healthy,m,93,C__range_a,range a [C],Pitch level & control,C,0.02396,118.0
+healthy,m,93,C__up_a,up a [C],Pitch level & control,C,0.03989,88.0
+healthy,m,93,C__down_a,down a [C],Pitch level & control,C,0.05437,73.0
+healthy,m,93,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.03673,93.0
+healthy,m,93,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.06442,65.0
+healthy,m,93,C__glide_range_a,glide range a [C],Pitch level & control,C,0.52458,1.0
+healthy,m,93,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.02768,111.0
+healthy,m,93,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.11663,28.0
+healthy,m,93,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.04529,83.0
+healthy,m,93,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.11445,30.0
+healthy,m,93,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.1531,21.0
+healthy,m,93,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.01726,130.0
+healthy,m,93,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.1416,23.0
+healthy,m,93,C__up_i,up i [C],Pitch level & control,C,0.02676,112.0
+healthy,m,93,C__down_i,down i [C],Pitch level & control,C,0.02455,116.0
+healthy,m,93,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03057,106.0
+healthy,m,93,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.12354,26.0
+healthy,m,93,C__glide_range_i,glide range i [C],Pitch level & control,C,0.07668,49.0
+healthy,m,93,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.05296,74.0
+healthy,m,93,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.0411,87.0
+healthy,m,93,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.01522,134.0
+healthy,m,93,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.04167,85.0
+healthy,m,93,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.12741,25.0
+healthy,m,93,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.07621,51.0
+healthy,m,93,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.07133,55.0
+healthy,m,93,C__range_u,range u [C],Pitch level & control,C,0.03006,107.0
+healthy,m,93,C__up_u,up u [C],Pitch level & control,C,0.01617,132.0
+healthy,m,93,C__down_u,down u [C],Pitch level & control,C,0.0278,110.0
+healthy,m,93,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.03233,102.0
+healthy,m,93,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.18594,15.0
+healthy,m,93,C__glide_range_u,glide range u [C],Pitch level & control,C,0.15328,20.0
+healthy,m,93,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.2231,9.0
+healthy,m,93,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.03858,90.0
+healthy,m,93,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.03748,92.0
+healthy,m,93,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.01921,129.0
+healthy,m,93,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.06627,61.0
+healthy,m,93,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.04187,84.0
+healthy,m,93,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.02037,126.0
+healthy,m,93,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.06378,67.0
+healthy,m,93,C__range_CV,range CV [C],Consistency across tasks,C,0.04776,82.0
+healthy,m,93,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.02174,124.0
+healthy,m,93,C__up_CV,up CV [C],Consistency across tasks,C,0.04799,80.0
+healthy,m,93,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.02024,127.0
+healthy,m,93,C__down_CV,down CV [C],Consistency across tasks,C,0.09629,38.0
+healthy,m,93,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.03911,89.0
+healthy,m,93,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.06126,68.0
+healthy,m,93,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.0682,59.0
+healthy,m,93,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.03388,101.0
+healthy,m,93,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.03432,98.0
+healthy,m,93,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.07486,52.0
+healthy,m,93,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.05461,72.0
+healthy,m,93,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.25572,6.0
+healthy,m,93,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.08061,46.0
+healthy,m,93,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.21432,10.0
+healthy,m,93,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.02449,117.0
+healthy,m,93,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.07979,48.0
+healthy,m,93,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.02304,119.0
+hyperfunctional_dysphonia,w,95,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.05352,70.0
+hyperfunctional_dysphonia,w,95,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.03239,104.0
+hyperfunctional_dysphonia,w,95,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.08255,46.0
+hyperfunctional_dysphonia,w,95,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.01648,134.0
+hyperfunctional_dysphonia,w,95,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.0971,40.0
+hyperfunctional_dysphonia,w,95,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.03698,98.0
+hyperfunctional_dysphonia,w,95,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.17013,18.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.03139,108.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.04783,75.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.07442,53.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.02857,117.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.12975,30.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.06837,55.0
+hyperfunctional_dysphonia,w,95,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.05574,68.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.0296,113.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.01985,130.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.21091,10.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.05442,69.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.14434,24.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.05288,73.0
+hyperfunctional_dysphonia,w,95,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.04109,82.0
+hyperfunctional_dysphonia,w,95,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.09815,39.0
+hyperfunctional_dysphonia,w,95,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.03771,95.0
+hyperfunctional_dysphonia,w,95,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.06305,62.0
+hyperfunctional_dysphonia,w,95,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.05591,67.0
+hyperfunctional_dysphonia,w,95,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.08857,44.0
+hyperfunctional_dysphonia,w,95,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.19913,11.0
+hyperfunctional_dysphonia,w,95,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.07595,52.0
+hyperfunctional_dysphonia,w,95,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.06819,56.0
+hyperfunctional_dysphonia,w,95,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.03211,106.0
+hyperfunctional_dysphonia,w,95,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.03814,93.0
+hyperfunctional_dysphonia,w,95,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.07912,48.0
+hyperfunctional_dysphonia,w,95,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03664,99.0
+hyperfunctional_dysphonia,w,95,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.11134,34.0
+hyperfunctional_dysphonia,w,95,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04657,77.0
+hyperfunctional_dysphonia,w,95,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.24678,5.0
+hyperfunctional_dysphonia,w,95,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.03862,91.0
+hyperfunctional_dysphonia,w,95,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.04623,78.0
+hyperfunctional_dysphonia,w,95,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03138,109.0
+hyperfunctional_dysphonia,w,95,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.10142,37.0
+hyperfunctional_dysphonia,w,95,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.04174,81.0
+hyperfunctional_dysphonia,w,95,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.13392,27.0
+hyperfunctional_dysphonia,w,95,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.05662,65.0
+hyperfunctional_dysphonia,w,95,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.12155,31.0
+hyperfunctional_dysphonia,w,95,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.03938,88.0
+hyperfunctional_dysphonia,w,95,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.03119,110.0
+hyperfunctional_dysphonia,w,95,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.30182,1.0
+hyperfunctional_dysphonia,w,95,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.09944,38.0
+hyperfunctional_dysphonia,w,95,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.02064,128.0
+hyperfunctional_dysphonia,w,95,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.11797,33.0
+hyperfunctional_dysphonia,w,95,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.0336,103.0
+hyperfunctional_dysphonia,w,95,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05337,71.0
+hyperfunctional_dysphonia,w,95,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.08907,43.0
+hyperfunctional_dysphonia,w,95,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.02752,119.0
+hyperfunctional_dysphonia,w,95,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02879,116.0
+hyperfunctional_dysphonia,w,95,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.21816,8.0
+hyperfunctional_dysphonia,w,95,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.27953,3.0
+hyperfunctional_dysphonia,w,95,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.06342,61.0
+hyperfunctional_dysphonia,w,95,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.15412,21.0
+hyperfunctional_dysphonia,w,95,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03972,84.0
+hyperfunctional_dysphonia,w,95,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.12987,29.0
+hyperfunctional_dysphonia,w,95,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.04476,79.0
+hyperfunctional_dysphonia,w,95,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.04866,74.0
+hyperfunctional_dysphonia,w,95,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.04026,83.0
+hyperfunctional_dysphonia,w,95,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.06588,58.0
+hyperfunctional_dysphonia,w,95,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.05293,72.0
+hyperfunctional_dysphonia,w,95,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.01972,132.0
+hyperfunctional_dysphonia,w,95,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.15222,22.0
+hyperfunctional_dysphonia,w,95,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.01781,133.0
+hyperfunctional_dysphonia,w,95,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.18857,12.0
+hyperfunctional_dysphonia,w,95,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.0216,126.0
+hyperfunctional_dysphonia,w,95,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.17018,17.0
+hyperfunctional_dysphonia,w,95,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.01981,131.0
+hyperfunctional_dysphonia,w,95,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.17044,15.0
+hyperfunctional_dysphonia,w,95,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.0952,41.0
+hyperfunctional_dysphonia,w,95,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.06808,57.0
+hyperfunctional_dysphonia,w,95,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.1064,36.0
+hyperfunctional_dysphonia,w,95,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.27586,4.0
+hyperfunctional_dysphonia,w,95,C__range_a,range a [C],Pitch level & control,C,0.03217,105.0
+hyperfunctional_dysphonia,w,95,C__up_a,up a [C],Pitch level & control,C,0.02799,118.0
+hyperfunctional_dysphonia,w,95,C__down_a,down a [C],Pitch level & control,C,0.03142,107.0
+hyperfunctional_dysphonia,w,95,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.03843,92.0
+hyperfunctional_dysphonia,w,95,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.07958,47.0
+hyperfunctional_dysphonia,w,95,C__glide_range_a,glide range a [C],Pitch level & control,C,0.06291,63.0
+hyperfunctional_dysphonia,w,95,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.07794,51.0
+hyperfunctional_dysphonia,w,95,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.12084,32.0
+hyperfunctional_dysphonia,w,95,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.02639,120.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.07806,50.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.13051,28.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.03608,100.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.02519,121.0
+hyperfunctional_dysphonia,w,95,C__up_i,up i [C],Pitch level & control,C,0.16148,20.0
+hyperfunctional_dysphonia,w,95,C__down_i,down i [C],Pitch level & control,C,0.06454,60.0
+hyperfunctional_dysphonia,w,95,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.02429,122.0
+hyperfunctional_dysphonia,w,95,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.02985,112.0
+hyperfunctional_dysphonia,w,95,C__glide_range_i,glide range i [C],Pitch level & control,C,0.03559,101.0
+hyperfunctional_dysphonia,w,95,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.09198,42.0
+hyperfunctional_dysphonia,w,95,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.03866,90.0
+hyperfunctional_dysphonia,w,95,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.01437,135.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.0372,97.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.14804,23.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.2306,7.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.18206,13.0
+hyperfunctional_dysphonia,w,95,C__range_u,range u [C],Pitch level & control,C,0.06248,64.0
+hyperfunctional_dysphonia,w,95,C__up_u,up u [C],Pitch level & control,C,0.1091,35.0
+hyperfunctional_dysphonia,w,95,C__down_u,down u [C],Pitch level & control,C,0.02885,114.0
+hyperfunctional_dysphonia,w,95,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.04727,76.0
+hyperfunctional_dysphonia,w,95,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.02882,115.0
+hyperfunctional_dysphonia,w,95,C__glide_range_u,glide range u [C],Pitch level & control,C,0.03934,89.0
+hyperfunctional_dysphonia,w,95,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.16267,19.0
+hyperfunctional_dysphonia,w,95,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.06466,59.0
+hyperfunctional_dysphonia,w,95,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.13797,25.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.03767,96.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.03534,102.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.05661,66.0
+hyperfunctional_dysphonia,w,95,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.08657,45.0
+hyperfunctional_dysphonia,w,95,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.02334,123.0
+hyperfunctional_dysphonia,w,95,C__range_CV,range CV [C],Consistency across tasks,C,0.2461,6.0
+hyperfunctional_dysphonia,w,95,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.0308,111.0
+hyperfunctional_dysphonia,w,95,C__up_CV,up CV [C],Consistency across tasks,C,0.21551,9.0
+hyperfunctional_dysphonia,w,95,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.13432,26.0
+hyperfunctional_dysphonia,w,95,C__down_CV,down CV [C],Consistency across tasks,C,0.04364,80.0
+hyperfunctional_dysphonia,w,95,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.03806,94.0
+hyperfunctional_dysphonia,w,95,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.17039,16.0
+hyperfunctional_dysphonia,w,95,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.02253,124.0
+hyperfunctional_dysphonia,w,95,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.02013,129.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.02148,127.0
+hyperfunctional_dysphonia,w,95,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.03938,87.0
+hyperfunctional_dysphonia,w,95,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.29409,2.0
+hyperfunctional_dysphonia,w,95,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.17677,14.0
+hyperfunctional_dysphonia,w,95,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.07895,49.0
+hyperfunctional_dysphonia,w,95,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.03942,86.0
+hyperfunctional_dysphonia,w,95,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.02223,125.0
+hyperfunctional_dysphonia,w,95,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.07016,54.0
+hyperfunctional_dysphonia,w,95,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.03968,85.0
+hyperfunctional_dysphonia,m,31,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.04382,90.0
+hyperfunctional_dysphonia,m,31,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.02618,122.0
+hyperfunctional_dysphonia,m,31,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.07832,49.0
+hyperfunctional_dysphonia,m,31,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.01473,133.0
+hyperfunctional_dysphonia,m,31,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.09789,36.0
+hyperfunctional_dysphonia,m,31,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.05033,78.0
+hyperfunctional_dysphonia,m,31,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.08281,45.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.03889,95.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.04947,80.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.073,54.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.03693,99.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.1472,22.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.07706,50.0
+hyperfunctional_dysphonia,m,31,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.05961,68.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.0345,107.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.01987,131.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.19983,10.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.03208,112.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.09832,35.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.05152,76.0
+hyperfunctional_dysphonia,m,31,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.03543,103.0
+hyperfunctional_dysphonia,m,31,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.09071,39.0
+hyperfunctional_dysphonia,m,31,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.03708,98.0
+hyperfunctional_dysphonia,m,31,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.06502,61.0
+hyperfunctional_dysphonia,m,31,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.0644,64.0
+hyperfunctional_dysphonia,m,31,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.12338,29.0
+hyperfunctional_dysphonia,m,31,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.20399,9.0
+hyperfunctional_dysphonia,m,31,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.08798,42.0
+hyperfunctional_dysphonia,m,31,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.04476,88.0
+hyperfunctional_dysphonia,m,31,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.03521,104.0
+hyperfunctional_dysphonia,m,31,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.04939,82.0
+hyperfunctional_dysphonia,m,31,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.13796,25.0
+hyperfunctional_dysphonia,m,31,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03479,106.0
+hyperfunctional_dysphonia,m,31,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.09778,37.0
+hyperfunctional_dysphonia,m,31,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03295,110.0
+hyperfunctional_dysphonia,m,31,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.18131,14.0
+hyperfunctional_dysphonia,m,31,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.02515,126.0
+hyperfunctional_dysphonia,m,31,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.05308,75.0
+hyperfunctional_dysphonia,m,31,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.02557,123.0
+hyperfunctional_dysphonia,m,31,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.10058,33.0
+hyperfunctional_dysphonia,m,31,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.04638,85.0
+hyperfunctional_dysphonia,m,31,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.12192,30.0
+hyperfunctional_dysphonia,m,31,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.05869,69.0
+hyperfunctional_dysphonia,m,31,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.18353,13.0
+hyperfunctional_dysphonia,m,31,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.03103,113.0
+hyperfunctional_dysphonia,m,31,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.04763,84.0
+hyperfunctional_dysphonia,m,31,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.16865,15.0
+hyperfunctional_dysphonia,m,31,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.09143,38.0
+hyperfunctional_dysphonia,m,31,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.08969,40.0
+hyperfunctional_dysphonia,m,31,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.15569,18.0
+hyperfunctional_dysphonia,m,31,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.03483,105.0
+hyperfunctional_dysphonia,m,31,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.07063,57.0
+hyperfunctional_dysphonia,m,31,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.08058,47.0
+hyperfunctional_dysphonia,m,31,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.05424,72.0
+hyperfunctional_dysphonia,m,31,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02551,124.0
+hyperfunctional_dysphonia,m,31,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.14265,23.0
+hyperfunctional_dysphonia,m,31,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.22449,4.0
+hyperfunctional_dysphonia,m,31,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.06486,63.0
+hyperfunctional_dysphonia,m,31,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.12552,28.0
+hyperfunctional_dysphonia,m,31,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02922,118.0
+hyperfunctional_dysphonia,m,31,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.13964,24.0
+hyperfunctional_dysphonia,m,31,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.03398,109.0
+hyperfunctional_dysphonia,m,31,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.06296,65.0
+hyperfunctional_dysphonia,m,31,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.0441,89.0
+hyperfunctional_dysphonia,m,31,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.06207,66.0
+hyperfunctional_dysphonia,m,31,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.07511,52.0
+hyperfunctional_dysphonia,m,31,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.02856,119.0
+hyperfunctional_dysphonia,m,31,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.15212,20.0
+hyperfunctional_dysphonia,m,31,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.01974,132.0
+hyperfunctional_dysphonia,m,31,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.20681,7.0
+hyperfunctional_dysphonia,m,31,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.02534,125.0
+hyperfunctional_dysphonia,m,31,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.13608,27.0
+hyperfunctional_dysphonia,m,31,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.03074,114.0
+hyperfunctional_dysphonia,m,31,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.19496,12.0
+hyperfunctional_dysphonia,m,31,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.08899,41.0
+hyperfunctional_dysphonia,m,31,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.09988,34.0
+hyperfunctional_dysphonia,m,31,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.12136,31.0
+hyperfunctional_dysphonia,m,31,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.26439,2.0
+hyperfunctional_dysphonia,m,31,C__range_a,range a [C],Pitch level & control,C,0.03665,100.0
+hyperfunctional_dysphonia,m,31,C__up_a,up a [C],Pitch level & control,C,0.03759,97.0
+hyperfunctional_dysphonia,m,31,C__down_a,down a [C],Pitch level & control,C,0.02783,120.0
+hyperfunctional_dysphonia,m,31,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.03865,96.0
+hyperfunctional_dysphonia,m,31,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.058,70.0
+hyperfunctional_dysphonia,m,31,C__glide_range_a,glide range a [C],Pitch level & control,C,0.05109,77.0
+hyperfunctional_dysphonia,m,31,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.07316,53.0
+hyperfunctional_dysphonia,m,31,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.07971,48.0
+hyperfunctional_dysphonia,m,31,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.04968,79.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.08669,43.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.14921,21.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.03019,116.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.0306,115.0
+hyperfunctional_dysphonia,m,31,C__up_i,up i [C],Pitch level & control,C,0.23432,3.0
+hyperfunctional_dysphonia,m,31,C__down_i,down i [C],Pitch level & control,C,0.06953,59.0
+hyperfunctional_dysphonia,m,31,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03428,108.0
+hyperfunctional_dysphonia,m,31,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.04305,92.0
+hyperfunctional_dysphonia,m,31,C__glide_range_i,glide range i [C],Pitch level & control,C,0.0356,102.0
+hyperfunctional_dysphonia,m,31,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.07104,56.0
+hyperfunctional_dysphonia,m,31,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.03259,111.0
+hyperfunctional_dysphonia,m,31,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.01051,134.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.04279,93.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.07552,51.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.22384,5.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.19924,11.0
+hyperfunctional_dysphonia,m,31,C__range_u,range u [C],Pitch level & control,C,0.06704,60.0
+hyperfunctional_dysphonia,m,31,C__up_u,up u [C],Pitch level & control,C,0.11749,32.0
+hyperfunctional_dysphonia,m,31,C__down_u,down u [C],Pitch level & control,C,0.02935,117.0
+hyperfunctional_dysphonia,m,31,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.05338,73.0
+hyperfunctional_dysphonia,m,31,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.04573,86.0
+hyperfunctional_dysphonia,m,31,C__glide_range_u,glide range u [C],Pitch level & control,C,0.00988,135.0
+hyperfunctional_dysphonia,m,31,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.15711,17.0
+hyperfunctional_dysphonia,m,31,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.05982,67.0
+hyperfunctional_dysphonia,m,31,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.15317,19.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.0431,91.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.04514,87.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.06501,62.0
+hyperfunctional_dysphonia,m,31,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.07295,55.0
+hyperfunctional_dysphonia,m,31,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.02199,128.0
+hyperfunctional_dysphonia,m,31,C__range_CV,range CV [C],Consistency across tasks,C,0.29123,1.0
+hyperfunctional_dysphonia,m,31,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.04946,81.0
+hyperfunctional_dysphonia,m,31,C__up_CV,up CV [C],Consistency across tasks,C,0.08471,44.0
+hyperfunctional_dysphonia,m,31,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.16066,16.0
+hyperfunctional_dysphonia,m,31,C__down_CV,down CV [C],Consistency across tasks,C,0.05614,71.0
+hyperfunctional_dysphonia,m,31,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.0479,83.0
+hyperfunctional_dysphonia,m,31,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.20632,8.0
+hyperfunctional_dysphonia,m,31,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.0205,130.0
+hyperfunctional_dysphonia,m,31,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.02717,121.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.02263,127.0
+hyperfunctional_dysphonia,m,31,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.05313,74.0
+hyperfunctional_dysphonia,m,31,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.21641,6.0
+hyperfunctional_dysphonia,m,31,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.1379,26.0
+hyperfunctional_dysphonia,m,31,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.08131,46.0
+hyperfunctional_dysphonia,m,31,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.0364,101.0
+hyperfunctional_dysphonia,m,31,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.02094,129.0
+hyperfunctional_dysphonia,m,31,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.06963,58.0
+hyperfunctional_dysphonia,m,31,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.04015,94.0
+laryngitis,w,37,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.06799,55.0
+laryngitis,w,37,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.17753,16.0
+laryngitis,w,37,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.4096,2.0
+laryngitis,w,37,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.05973,72.0
+laryngitis,w,37,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.26115,11.0
+laryngitis,w,37,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.05924,73.0
+laryngitis,w,37,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.0631,66.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.0481,89.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.0214,129.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.20561,12.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.01858,132.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04925,86.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.09007,42.0
+laryngitis,w,37,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.03062,120.0
+laryngitis,w,37,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.01923,131.0
+laryngitis,w,37,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.0348,116.0
+laryngitis,w,37,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.08,49.0
+laryngitis,w,37,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.06786,57.0
+laryngitis,w,37,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.15556,21.0
+laryngitis,w,37,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.01764,133.0
+laryngitis,w,37,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.04015,107.0
+laryngitis,w,37,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.04512,98.0
+laryngitis,w,37,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.19885,13.0
+laryngitis,w,37,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.17874,15.0
+laryngitis,w,37,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.15141,24.0
+laryngitis,w,37,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.10003,34.0
+laryngitis,w,37,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.03871,111.0
+laryngitis,w,37,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.02746,126.0
+laryngitis,w,37,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.06635,59.0
+laryngitis,w,37,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.03057,121.0
+laryngitis,w,37,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.09591,38.0
+laryngitis,w,37,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.16225,19.0
+laryngitis,w,37,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.15496,22.0
+laryngitis,w,37,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.06123,71.0
+laryngitis,w,37,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.01739,134.0
+laryngitis,w,37,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.0913,41.0
+laryngitis,w,37,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.17527,17.0
+laryngitis,w,37,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.31873,6.0
+laryngitis,w,37,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.04627,93.0
+laryngitis,w,37,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.52948,1.0
+laryngitis,w,37,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.0406,106.0
+laryngitis,w,37,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.06693,58.0
+laryngitis,w,37,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.04699,91.0
+laryngitis,w,37,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.05211,83.0
+laryngitis,w,37,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.06837,54.0
+laryngitis,w,37,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.09898,36.0
+laryngitis,w,37,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.3953,3.0
+laryngitis,w,37,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.03361,117.0
+laryngitis,w,37,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.0592,74.0
+laryngitis,w,37,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.28153,9.0
+laryngitis,w,37,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.13101,28.0
+laryngitis,w,37,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05667,76.0
+laryngitis,w,37,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.06313,65.0
+laryngitis,w,37,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.03672,113.0
+laryngitis,w,37,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.10909,33.0
+laryngitis,w,37,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04337,100.0
+laryngitis,w,37,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.37855,4.0
+laryngitis,w,37,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03238,118.0
+laryngitis,w,37,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.11136,32.0
+laryngitis,w,37,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04783,90.0
+laryngitis,w,37,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.03039,122.0
+laryngitis,w,37,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.2643,10.0
+laryngitis,w,37,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.04596,95.0
+laryngitis,w,37,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.04082,105.0
+laryngitis,w,37,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.13059,29.0
+laryngitis,w,37,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.06582,61.0
+laryngitis,w,37,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.02669,127.0
+laryngitis,w,37,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.0709,53.0
+laryngitis,w,37,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.05758,75.0
+laryngitis,w,37,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.04822,88.0
+laryngitis,w,37,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.08855,43.0
+laryngitis,w,37,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.02841,124.0
+laryngitis,w,37,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.06447,64.0
+laryngitis,w,37,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.30576,7.0
+laryngitis,w,37,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.04327,101.0
+laryngitis,w,37,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.0515,84.0
+laryngitis,w,37,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.08364,46.0
+laryngitis,w,37,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.09952,35.0
+laryngitis,w,37,C__range_a,range a [C],Pitch level & control,C,0.09752,37.0
+laryngitis,w,37,C__up_a,up a [C],Pitch level & control,C,0.06167,68.0
+laryngitis,w,37,C__down_a,down a [C],Pitch level & control,C,0.06156,69.0
+laryngitis,w,37,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.01317,135.0
+laryngitis,w,37,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.09357,40.0
+laryngitis,w,37,C__glide_range_a,glide range a [C],Pitch level & control,C,0.34207,5.0
+laryngitis,w,37,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.15415,23.0
+laryngitis,w,37,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.07648,50.0
+laryngitis,w,37,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.12509,30.0
+laryngitis,w,37,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.08672,45.0
+laryngitis,w,37,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.05263,82.0
+laryngitis,w,37,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.14209,26.0
+laryngitis,w,37,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.18203,14.0
+laryngitis,w,37,C__up_i,up i [C],Pitch level & control,C,0.04192,103.0
+laryngitis,w,37,C__down_i,down i [C],Pitch level & control,C,0.02978,123.0
+laryngitis,w,37,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.02046,130.0
+laryngitis,w,37,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.08127,48.0
+laryngitis,w,37,C__glide_range_i,glide range i [C],Pitch level & control,C,0.07433,52.0
+laryngitis,w,37,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.04338,99.0
+laryngitis,w,37,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.11684,31.0
+laryngitis,w,37,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.04562,97.0
+laryngitis,w,37,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.28759,8.0
+laryngitis,w,37,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.04687,92.0
+laryngitis,w,37,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.03904,110.0
+laryngitis,w,37,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.06477,63.0
+laryngitis,w,37,C__range_u,range u [C],Pitch level & control,C,0.07434,51.0
+laryngitis,w,37,C__up_u,up u [C],Pitch level & control,C,0.04012,108.0
+laryngitis,w,37,C__down_u,down u [C],Pitch level & control,C,0.03638,114.0
+laryngitis,w,37,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.05337,81.0
+laryngitis,w,37,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.03233,119.0
+laryngitis,w,37,C__glide_range_u,glide range u [C],Pitch level & control,C,0.15981,20.0
+laryngitis,w,37,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.0496,85.0
+laryngitis,w,37,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.13632,27.0
+laryngitis,w,37,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.14962,25.0
+laryngitis,w,37,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.03942,109.0
+laryngitis,w,37,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.09522,39.0
+laryngitis,w,37,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.06482,62.0
+laryngitis,w,37,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.03494,115.0
+laryngitis,w,37,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.17456,18.0
+laryngitis,w,37,C__range_CV,range CV [C],Consistency across tasks,C,0.08237,47.0
+laryngitis,w,37,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.05511,79.0
+laryngitis,w,37,C__up_CV,up CV [C],Consistency across tasks,C,0.05613,78.0
+laryngitis,w,37,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.04591,96.0
+laryngitis,w,37,C__down_CV,down CV [C],Consistency across tasks,C,0.04283,102.0
+laryngitis,w,37,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.03822,112.0
+laryngitis,w,37,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.06788,56.0
+laryngitis,w,37,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.05664,77.0
+laryngitis,w,37,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.06148,70.0
+laryngitis,w,37,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.02799,125.0
+laryngitis,w,37,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.05348,80.0
+laryngitis,w,37,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.08834,44.0
+laryngitis,w,37,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.04878,87.0
+laryngitis,w,37,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.02405,128.0
+laryngitis,w,37,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.04124,104.0
+laryngitis,w,37,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.06634,60.0
+laryngitis,w,37,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.04604,94.0
+laryngitis,w,37,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.06235,67.0
+laryngitis,m,52,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.05612,81.0
+laryngitis,m,52,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.25911,10.0
+laryngitis,m,52,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.32483,2.0
+laryngitis,m,52,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.06519,68.0
+laryngitis,m,52,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.27248,9.0
+laryngitis,m,52,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.06353,70.0
+laryngitis,m,52,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.05273,88.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.07626,59.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.02713,126.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.14055,24.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.02421,128.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.05698,80.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.08644,51.0
+laryngitis,m,52,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.03748,111.0
+laryngitis,m,52,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.02053,131.0
+laryngitis,m,52,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.03084,122.0
+laryngitis,m,52,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.06766,66.0
+laryngitis,m,52,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.0555,82.0
+laryngitis,m,52,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.14076,23.0
+laryngitis,m,52,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.02245,129.0
+laryngitis,m,52,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.06,77.0
+laryngitis,m,52,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.04909,93.0
+laryngitis,m,52,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.22047,15.0
+laryngitis,m,52,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.16675,18.0
+laryngitis,m,52,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.15142,21.0
+laryngitis,m,52,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.11606,32.0
+laryngitis,m,52,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.039,110.0
+laryngitis,m,52,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.03243,119.0
+laryngitis,m,52,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.11595,33.0
+laryngitis,m,52,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.01334,135.0
+laryngitis,m,52,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.13388,26.0
+laryngitis,m,52,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.23709,14.0
+laryngitis,m,52,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.11402,34.0
+laryngitis,m,52,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.03269,117.0
+laryngitis,m,52,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02865,125.0
+laryngitis,m,52,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.09368,44.0
+laryngitis,m,52,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.17751,17.0
+laryngitis,m,52,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.31887,4.0
+laryngitis,m,52,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03617,113.0
+laryngitis,m,52,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.25468,12.0
+laryngitis,m,52,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.01793,133.0
+laryngitis,m,52,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.05285,87.0
+laryngitis,m,52,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.04496,101.0
+laryngitis,m,52,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.05488,83.0
+laryngitis,m,52,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.08126,55.0
+laryngitis,m,52,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.08765,49.0
+laryngitis,m,52,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.32026,3.0
+laryngitis,m,52,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.03488,115.0
+laryngitis,m,52,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.08727,50.0
+laryngitis,m,52,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.25891,11.0
+laryngitis,m,52,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.08501,52.0
+laryngitis,m,52,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.0477,95.0
+laryngitis,m,52,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.06697,67.0
+laryngitis,m,52,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.0473,96.0
+laryngitis,m,52,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.10759,35.0
+laryngitis,m,52,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.05287,86.0
+laryngitis,m,52,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.31538,5.0
+laryngitis,m,52,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03684,112.0
+laryngitis,m,52,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.10413,37.0
+laryngitis,m,52,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04523,100.0
+laryngitis,m,52,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.04305,104.0
+laryngitis,m,52,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.2891,8.0
+laryngitis,m,52,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.04306,103.0
+laryngitis,m,52,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.05937,78.0
+laryngitis,m,52,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.18152,16.0
+laryngitis,m,52,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.30863,7.0
+laryngitis,m,52,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.01905,132.0
+laryngitis,m,52,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.06226,73.0
+laryngitis,m,52,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.05895,79.0
+laryngitis,m,52,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.06258,72.0
+laryngitis,m,52,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.05339,85.0
+laryngitis,m,52,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.02209,130.0
+laryngitis,m,52,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.04943,92.0
+laryngitis,m,52,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.23992,13.0
+laryngitis,m,52,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.04209,106.0
+laryngitis,m,52,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.09747,42.0
+laryngitis,m,52,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.05136,90.0
+laryngitis,m,52,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.06771,65.0
+laryngitis,m,52,C__range_a,range a [C],Pitch level & control,C,0.10016,41.0
+laryngitis,m,52,C__up_a,up a [C],Pitch level & control,C,0.06889,61.0
+laryngitis,m,52,C__down_a,down a [C],Pitch level & control,C,0.06806,64.0
+laryngitis,m,52,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.01697,134.0
+laryngitis,m,52,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.11995,31.0
+laryngitis,m,52,C__glide_range_a,glide range a [C],Pitch level & control,C,0.31108,6.0
+laryngitis,m,52,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.08185,54.0
+laryngitis,m,52,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.0777,57.0
+laryngitis,m,52,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.12061,30.0
+laryngitis,m,52,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.1035,39.0
+laryngitis,m,52,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.06064,76.0
+laryngitis,m,52,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.12779,28.0
+laryngitis,m,52,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.09085,47.0
+laryngitis,m,52,C__up_i,up i [C],Pitch level & control,C,0.02985,124.0
+laryngitis,m,52,C__down_i,down i [C],Pitch level & control,C,0.03255,118.0
+laryngitis,m,52,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03348,116.0
+laryngitis,m,52,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.06423,69.0
+laryngitis,m,52,C__glide_range_i,glide range i [C],Pitch level & control,C,0.08228,53.0
+laryngitis,m,52,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.07697,58.0
+laryngitis,m,52,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.10358,38.0
+laryngitis,m,52,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.04963,91.0
+laryngitis,m,52,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.42876,1.0
+laryngitis,m,52,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.04037,109.0
+laryngitis,m,52,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.03104,121.0
+laryngitis,m,52,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.03136,120.0
+laryngitis,m,52,C__range_u,range u [C],Pitch level & control,C,0.09269,45.0
+laryngitis,m,52,C__up_u,up u [C],Pitch level & control,C,0.04575,99.0
+laryngitis,m,52,C__down_u,down u [C],Pitch level & control,C,0.04464,102.0
+laryngitis,m,52,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.06087,75.0
+laryngitis,m,52,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.03001,123.0
+laryngitis,m,52,C__glide_range_u,glide range u [C],Pitch level & control,C,0.15815,20.0
+laryngitis,m,52,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.04179,107.0
+laryngitis,m,52,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.10484,36.0
+laryngitis,m,52,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.13054,27.0
+laryngitis,m,52,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.09455,43.0
+laryngitis,m,52,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.14043,25.0
+laryngitis,m,52,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.07051,60.0
+laryngitis,m,52,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.05212,89.0
+laryngitis,m,52,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.14306,22.0
+laryngitis,m,52,C__range_CV,range CV [C],Consistency across tasks,C,0.0784,56.0
+laryngitis,m,52,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.04671,97.0
+laryngitis,m,52,C__up_CV,up CV [C],Consistency across tasks,C,0.09151,46.0
+laryngitis,m,52,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.04608,98.0
+laryngitis,m,52,C__down_CV,down CV [C],Consistency across tasks,C,0.10302,40.0
+laryngitis,m,52,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.04125,108.0
+laryngitis,m,52,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.06878,62.0
+laryngitis,m,52,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.06279,71.0
+laryngitis,m,52,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.05443,84.0
+laryngitis,m,52,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.03512,114.0
+laryngitis,m,52,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.06817,63.0
+laryngitis,m,52,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.15907,19.0
+laryngitis,m,52,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.04856,94.0
+laryngitis,m,52,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.02662,127.0
+laryngitis,m,52,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.04245,105.0
+laryngitis,m,52,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.12667,29.0
+laryngitis,m,52,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.06201,74.0
+laryngitis,m,52,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.08883,48.0
+psychogenic_dysphonia,w,29,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.04106,111.0
+psychogenic_dysphonia,w,29,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.01662,133.0
+psychogenic_dysphonia,w,29,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.07269,74.0
+psychogenic_dysphonia,w,29,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.02006,132.0
+psychogenic_dysphonia,w,29,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.04249,108.0
+psychogenic_dysphonia,w,29,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.06851,78.0
+psychogenic_dysphonia,w,29,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.13356,31.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.02326,129.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.12467,37.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.02705,126.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.17574,20.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.16299,25.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.5952,1.0
+psychogenic_dysphonia,w,29,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.15358,29.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.15364,28.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.04149,110.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.03835,116.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.28099,9.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.38042,3.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.1695,24.0
+psychogenic_dysphonia,w,29,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.05614,96.0
+psychogenic_dysphonia,w,29,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.0754,71.0
+psychogenic_dysphonia,w,29,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.08208,63.0
+psychogenic_dysphonia,w,29,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.35619,4.0
+psychogenic_dysphonia,w,29,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.11608,43.0
+psychogenic_dysphonia,w,29,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.14599,30.0
+psychogenic_dysphonia,w,29,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.04525,105.0
+psychogenic_dysphonia,w,29,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.02849,123.0
+psychogenic_dysphonia,w,29,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.1733,21.0
+psychogenic_dysphonia,w,29,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.16161,26.0
+psychogenic_dysphonia,w,29,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.02305,130.0
+psychogenic_dysphonia,w,29,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.0787,68.0
+psychogenic_dysphonia,w,29,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02579,128.0
+psychogenic_dysphonia,w,29,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.0677,80.0
+psychogenic_dysphonia,w,29,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04007,113.0
+psychogenic_dysphonia,w,29,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.0642,86.0
+psychogenic_dysphonia,w,29,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.1292,34.0
+psychogenic_dysphonia,w,29,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.30911,8.0
+psychogenic_dysphonia,w,29,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.04877,102.0
+psychogenic_dysphonia,w,29,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.03948,114.0
+psychogenic_dysphonia,w,29,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.04982,101.0
+psychogenic_dysphonia,w,29,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.06328,88.0
+psychogenic_dysphonia,w,29,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.12052,40.0
+psychogenic_dysphonia,w,29,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.06538,84.0
+psychogenic_dysphonia,w,29,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.22152,11.0
+psychogenic_dysphonia,w,29,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05936,91.0
+psychogenic_dysphonia,w,29,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.35379,5.0
+psychogenic_dysphonia,w,29,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.04757,103.0
+psychogenic_dysphonia,w,29,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.03431,121.0
+psychogenic_dysphonia,w,29,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.05046,100.0
+psychogenic_dysphonia,w,29,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.05563,97.0
+psychogenic_dysphonia,w,29,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.03706,119.0
+psychogenic_dysphonia,w,29,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03827,117.0
+psychogenic_dysphonia,w,29,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.2129,14.0
+psychogenic_dysphonia,w,29,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.12837,35.0
+psychogenic_dysphonia,w,29,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07817,69.0
+psychogenic_dysphonia,w,29,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.13226,32.0
+psychogenic_dysphonia,w,29,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0955,53.0
+psychogenic_dysphonia,w,29,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.08843,54.0
+psychogenic_dysphonia,w,29,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.21557,12.0
+psychogenic_dysphonia,w,29,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.08046,66.0
+psychogenic_dysphonia,w,29,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.10328,49.0
+psychogenic_dysphonia,w,29,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.06696,81.0
+psychogenic_dysphonia,w,29,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.04189,109.0
+psychogenic_dysphonia,w,29,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.21359,13.0
+psychogenic_dysphonia,w,29,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.07977,67.0
+psychogenic_dysphonia,w,29,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.0366,120.0
+psychogenic_dysphonia,w,29,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.05508,98.0
+psychogenic_dysphonia,w,29,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.13191,33.0
+psychogenic_dysphonia,w,29,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.08703,56.0
+psychogenic_dysphonia,w,29,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.0461,104.0
+psychogenic_dysphonia,w,29,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.08272,62.0
+psychogenic_dysphonia,w,29,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.32755,7.0
+psychogenic_dysphonia,w,29,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.10405,47.0
+psychogenic_dysphonia,w,29,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.10629,45.0
+psychogenic_dysphonia,w,29,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.20106,16.0
+psychogenic_dysphonia,w,29,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.05807,92.0
+psychogenic_dysphonia,w,29,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.18417,18.0
+psychogenic_dysphonia,w,29,C__range_a,range a [C],Pitch level & control,C,0.03773,118.0
+psychogenic_dysphonia,w,29,C__up_a,up a [C],Pitch level & control,C,0.05709,93.0
+psychogenic_dysphonia,w,29,C__down_a,down a [C],Pitch level & control,C,0.02723,125.0
+psychogenic_dysphonia,w,29,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.08052,65.0
+psychogenic_dysphonia,w,29,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.17184,22.0
+psychogenic_dysphonia,w,29,C__glide_range_a,glide range a [C],Pitch level & control,C,0.0263,127.0
+psychogenic_dysphonia,w,29,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.1161,42.0
+psychogenic_dysphonia,w,29,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.08073,64.0
+psychogenic_dysphonia,w,29,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.07029,76.0
+psychogenic_dysphonia,w,29,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.19456,17.0
+psychogenic_dysphonia,w,29,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.11237,44.0
+psychogenic_dysphonia,w,29,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.10459,46.0
+psychogenic_dysphonia,w,29,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.06306,89.0
+psychogenic_dysphonia,w,29,C__up_i,up i [C],Pitch level & control,C,0.05475,99.0
+psychogenic_dysphonia,w,29,C__down_i,down i [C],Pitch level & control,C,0.05665,95.0
+psychogenic_dysphonia,w,29,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.04037,112.0
+psychogenic_dysphonia,w,29,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.08402,59.0
+psychogenic_dysphonia,w,29,C__glide_range_i,glide range i [C],Pitch level & control,C,0.10203,51.0
+psychogenic_dysphonia,w,29,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.17105,23.0
+psychogenic_dysphonia,w,29,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.04275,107.0
+psychogenic_dysphonia,w,29,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.08841,55.0
+psychogenic_dysphonia,w,29,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.08355,61.0
+psychogenic_dysphonia,w,29,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.07047,75.0
+psychogenic_dysphonia,w,29,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.08629,57.0
+psychogenic_dysphonia,w,29,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.07453,72.0
+psychogenic_dysphonia,w,29,C__range_u,range u [C],Pitch level & control,C,0.08403,58.0
+psychogenic_dysphonia,w,29,C__up_u,up u [C],Pitch level & control,C,0.03213,122.0
+psychogenic_dysphonia,w,29,C__down_u,down u [C],Pitch level & control,C,0.04374,106.0
+psychogenic_dysphonia,w,29,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.06506,85.0
+psychogenic_dysphonia,w,29,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.15403,27.0
+psychogenic_dysphonia,w,29,C__glide_range_u,glide range u [C],Pitch level & control,C,0.33818,6.0
+psychogenic_dysphonia,w,29,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.06847,79.0
+psychogenic_dysphonia,w,29,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.06078,90.0
+psychogenic_dysphonia,w,29,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.06948,77.0
+psychogenic_dysphonia,w,29,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.21086,15.0
+psychogenic_dysphonia,w,29,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.1245,38.0
+psychogenic_dysphonia,w,29,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.07577,70.0
+psychogenic_dysphonia,w,29,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.07392,73.0
+psychogenic_dysphonia,w,29,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.02778,124.0
+psychogenic_dysphonia,w,29,C__range_CV,range CV [C],Consistency across tasks,C,0.1038,48.0
+psychogenic_dysphonia,w,29,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.05672,94.0
+psychogenic_dysphonia,w,29,C__up_CV,up CV [C],Consistency across tasks,C,0.0661,83.0
+psychogenic_dysphonia,w,29,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.06362,87.0
+psychogenic_dysphonia,w,29,C__down_CV,down CV [C],Consistency across tasks,C,0.12574,36.0
+psychogenic_dysphonia,w,29,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.08358,60.0
+psychogenic_dysphonia,w,29,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.10309,50.0
+psychogenic_dysphonia,w,29,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.00673,135.0
+psychogenic_dysphonia,w,29,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.11964,41.0
+psychogenic_dysphonia,w,29,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.17775,19.0
+psychogenic_dysphonia,w,29,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.24438,10.0
+psychogenic_dysphonia,w,29,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.02275,131.0
+psychogenic_dysphonia,w,29,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.06612,82.0
+psychogenic_dysphonia,w,29,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.01118,134.0
+psychogenic_dysphonia,w,29,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.09749,52.0
+psychogenic_dysphonia,w,29,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.03914,115.0
+psychogenic_dysphonia,w,29,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.12328,39.0
+psychogenic_dysphonia,w,29,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.48848,2.0
+psychogenic_dysphonia,m,15,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.04144,109.0
+psychogenic_dysphonia,m,15,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.01687,134.0
+psychogenic_dysphonia,m,15,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.06268,88.0
+psychogenic_dysphonia,m,15,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.0258,128.0
+psychogenic_dysphonia,m,15,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.06121,90.0
+psychogenic_dysphonia,m,15,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.07455,72.0
+psychogenic_dysphonia,m,15,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.14258,29.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.03516,121.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.207,17.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.02836,127.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.14086,31.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.15123,27.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.56313,1.0
+psychogenic_dysphonia,m,15,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.16972,24.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.17097,23.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.04947,100.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.03559,119.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.25998,8.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.3351,4.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.19641,18.0
+psychogenic_dysphonia,m,15,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.07442,74.0
+psychogenic_dysphonia,m,15,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.06922,79.0
+psychogenic_dysphonia,m,15,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.0871,61.0
+psychogenic_dysphonia,m,15,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.24818,9.0
+psychogenic_dysphonia,m,15,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.10837,48.0
+psychogenic_dysphonia,m,15,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.12864,36.0
+psychogenic_dysphonia,m,15,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.03653,115.0
+psychogenic_dysphonia,m,15,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.04242,108.0
+psychogenic_dysphonia,m,15,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.11356,42.0
+psychogenic_dysphonia,m,15,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.12816,37.0
+psychogenic_dysphonia,m,15,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.0169,133.0
+psychogenic_dysphonia,m,15,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.08844,59.0
+psychogenic_dysphonia,m,15,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0313,123.0
+psychogenic_dysphonia,m,15,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.05204,96.0
+psychogenic_dysphonia,m,15,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02339,130.0
+psychogenic_dysphonia,m,15,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.04603,105.0
+psychogenic_dysphonia,m,15,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.10016,55.0
+psychogenic_dysphonia,m,15,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.22107,12.0
+psychogenic_dysphonia,m,15,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03622,117.0
+psychogenic_dysphonia,m,15,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05302,95.0
+psychogenic_dysphonia,m,15,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.06237,89.0
+psychogenic_dysphonia,m,15,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.06983,78.0
+psychogenic_dysphonia,m,15,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.12815,38.0
+psychogenic_dysphonia,m,15,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.08397,66.0
+psychogenic_dysphonia,m,15,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.20836,16.0
+psychogenic_dysphonia,m,15,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.07797,69.0
+psychogenic_dysphonia,m,15,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.2277,11.0
+psychogenic_dysphonia,m,15,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.02936,126.0
+psychogenic_dysphonia,m,15,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.06864,81.0
+psychogenic_dysphonia,m,15,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.05968,91.0
+psychogenic_dysphonia,m,15,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.03606,118.0
+psychogenic_dysphonia,m,15,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.04355,106.0
+psychogenic_dysphonia,m,15,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.04837,101.0
+psychogenic_dysphonia,m,15,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.17142,22.0
+psychogenic_dysphonia,m,15,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.10992,46.0
+psychogenic_dysphonia,m,15,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.09261,58.0
+psychogenic_dysphonia,m,15,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.10055,54.0
+psychogenic_dysphonia,m,15,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.07106,76.0
+psychogenic_dysphonia,m,15,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.06986,77.0
+psychogenic_dysphonia,m,15,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.21126,15.0
+psychogenic_dysphonia,m,15,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.07573,71.0
+psychogenic_dysphonia,m,15,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.1192,40.0
+psychogenic_dysphonia,m,15,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.05128,97.0
+psychogenic_dysphonia,m,15,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.04281,107.0
+psychogenic_dysphonia,m,15,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.21941,13.0
+psychogenic_dysphonia,m,15,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.08654,62.0
+psychogenic_dysphonia,m,15,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.03328,122.0
+psychogenic_dysphonia,m,15,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.03639,116.0
+psychogenic_dysphonia,m,15,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.11256,43.0
+psychogenic_dysphonia,m,15,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.06802,82.0
+psychogenic_dysphonia,m,15,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.05109,98.0
+psychogenic_dysphonia,m,15,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.067,84.0
+psychogenic_dysphonia,m,15,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.31401,5.0
+psychogenic_dysphonia,m,15,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.14229,30.0
+psychogenic_dysphonia,m,15,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.08622,63.0
+psychogenic_dysphonia,m,15,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.26871,6.0
+psychogenic_dysphonia,m,15,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.04662,103.0
+psychogenic_dysphonia,m,15,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.19026,19.0
+psychogenic_dysphonia,m,15,C__range_a,range a [C],Pitch level & control,C,0.03037,124.0
+psychogenic_dysphonia,m,15,C__up_a,up a [C],Pitch level & control,C,0.03518,120.0
+psychogenic_dysphonia,m,15,C__down_a,down a [C],Pitch level & control,C,0.04062,111.0
+psychogenic_dysphonia,m,15,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.04069,110.0
+psychogenic_dysphonia,m,15,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.26148,7.0
+psychogenic_dysphonia,m,15,C__glide_range_a,glide range a [C],Pitch level & control,C,0.02463,129.0
+psychogenic_dysphonia,m,15,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.09882,57.0
+psychogenic_dysphonia,m,15,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.08192,67.0
+psychogenic_dysphonia,m,15,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.09902,56.0
+psychogenic_dysphonia,m,15,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.17979,20.0
+psychogenic_dysphonia,m,15,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.13298,35.0
+psychogenic_dysphonia,m,15,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.10178,53.0
+psychogenic_dysphonia,m,15,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.06297,87.0
+psychogenic_dysphonia,m,15,C__up_i,up i [C],Pitch level & control,C,0.08466,64.0
+psychogenic_dysphonia,m,15,C__down_i,down i [C],Pitch level & control,C,0.10477,50.0
+psychogenic_dysphonia,m,15,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.11115,44.0
+psychogenic_dysphonia,m,15,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.08772,60.0
+psychogenic_dysphonia,m,15,C__glide_range_i,glide range i [C],Pitch level & control,C,0.10464,51.0
+psychogenic_dysphonia,m,15,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.13416,32.0
+psychogenic_dysphonia,m,15,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.05738,94.0
+psychogenic_dysphonia,m,15,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.15428,26.0
+psychogenic_dysphonia,m,15,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.05898,92.0
+psychogenic_dysphonia,m,15,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.06411,86.0
+psychogenic_dysphonia,m,15,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.06625,85.0
+psychogenic_dysphonia,m,15,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.08463,65.0
+psychogenic_dysphonia,m,15,C__range_u,range u [C],Pitch level & control,C,0.06727,83.0
+psychogenic_dysphonia,m,15,C__up_u,up u [C],Pitch level & control,C,0.04016,112.0
+psychogenic_dysphonia,m,15,C__down_u,down u [C],Pitch level & control,C,0.04653,104.0
+psychogenic_dysphonia,m,15,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.03961,113.0
+psychogenic_dysphonia,m,15,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.16551,25.0
+psychogenic_dysphonia,m,15,C__glide_range_u,glide range u [C],Pitch level & control,C,0.36158,3.0
+psychogenic_dysphonia,m,15,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.10419,52.0
+psychogenic_dysphonia,m,15,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.06897,80.0
+psychogenic_dysphonia,m,15,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.11032,45.0
+psychogenic_dysphonia,m,15,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.21827,14.0
+psychogenic_dysphonia,m,15,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.13411,33.0
+psychogenic_dysphonia,m,15,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.07582,70.0
+psychogenic_dysphonia,m,15,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.05032,99.0
+psychogenic_dysphonia,m,15,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.02997,125.0
+psychogenic_dysphonia,m,15,C__range_CV,range CV [C],Consistency across tasks,C,0.10868,47.0
+psychogenic_dysphonia,m,15,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.07889,68.0
+psychogenic_dysphonia,m,15,C__up_CV,up CV [C],Consistency across tasks,C,0.07127,75.0
+psychogenic_dysphonia,m,15,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.05784,93.0
+psychogenic_dysphonia,m,15,C__down_CV,down CV [C],Consistency across tasks,C,0.13401,34.0
+psychogenic_dysphonia,m,15,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.12441,39.0
+psychogenic_dysphonia,m,15,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.11852,41.0
+psychogenic_dysphonia,m,15,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.01222,135.0
+psychogenic_dysphonia,m,15,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.14367,28.0
+psychogenic_dysphonia,m,15,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.17562,21.0
+psychogenic_dysphonia,m,15,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.23321,10.0
+psychogenic_dysphonia,m,15,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.02046,131.0
+psychogenic_dysphonia,m,15,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.04809,102.0
+psychogenic_dysphonia,m,15,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.0181,132.0
+psychogenic_dysphonia,m,15,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.10823,49.0
+psychogenic_dysphonia,m,15,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.03894,114.0
+psychogenic_dysphonia,m,15,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.07447,73.0
+psychogenic_dysphonia,m,15,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.42864,2.0
+recurrent_laryngeal_paralysis,w,88,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.13425,20.0
+recurrent_laryngeal_paralysis,w,88,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.06463,57.0
+recurrent_laryngeal_paralysis,w,88,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.05836,66.0
+recurrent_laryngeal_paralysis,w,88,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.24698,7.0
+recurrent_laryngeal_paralysis,w,88,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.03214,108.0
+recurrent_laryngeal_paralysis,w,88,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.16862,14.0
+recurrent_laryngeal_paralysis,w,88,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.28558,6.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.05291,76.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.04715,89.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.06513,56.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.02892,116.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.06357,60.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.04537,94.0
+recurrent_laryngeal_paralysis,w,88,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.1324,21.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.05894,64.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.099,31.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.13923,19.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.04591,93.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.04086,97.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.03773,102.0
+recurrent_laryngeal_paralysis,w,88,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.04016,99.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.12276,25.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.20594,9.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.02734,121.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.0851,39.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.12662,22.0
+recurrent_laryngeal_paralysis,w,88,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.05066,80.0
+recurrent_laryngeal_paralysis,w,88,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.10183,28.0
+recurrent_laryngeal_paralysis,w,88,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.0692,51.0
+recurrent_laryngeal_paralysis,w,88,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.0309,112.0
+recurrent_laryngeal_paralysis,w,88,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.50159,4.0
+recurrent_laryngeal_paralysis,w,88,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.02843,119.0
+recurrent_laryngeal_paralysis,w,88,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04645,90.0
+recurrent_laryngeal_paralysis,w,88,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.02792,120.0
+recurrent_laryngeal_paralysis,w,88,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02844,118.0
+recurrent_laryngeal_paralysis,w,88,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.02453,126.0
+recurrent_laryngeal_paralysis,w,88,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.02015,131.0
+recurrent_laryngeal_paralysis,w,88,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.0573,70.0
+recurrent_laryngeal_paralysis,w,88,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.02445,127.0
+recurrent_laryngeal_paralysis,w,88,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05003,83.0
+recurrent_laryngeal_paralysis,w,88,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.07976,45.0
+recurrent_laryngeal_paralysis,w,88,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.09639,35.0
+recurrent_laryngeal_paralysis,w,88,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.04944,84.0
+recurrent_laryngeal_paralysis,w,88,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.11501,26.0
+recurrent_laryngeal_paralysis,w,88,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.02982,113.0
+recurrent_laryngeal_paralysis,w,88,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05795,68.0
+recurrent_laryngeal_paralysis,w,88,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03692,104.0
+recurrent_laryngeal_paralysis,w,88,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.04138,96.0
+recurrent_laryngeal_paralysis,w,88,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.02683,122.0
+recurrent_laryngeal_paralysis,w,88,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.01554,134.0
+recurrent_laryngeal_paralysis,w,88,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.08109,41.0
+recurrent_laryngeal_paralysis,w,88,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05551,72.0
+recurrent_laryngeal_paralysis,w,88,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.02934,115.0
+recurrent_laryngeal_paralysis,w,88,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.03949,100.0
+recurrent_laryngeal_paralysis,w,88,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.09812,34.0
+recurrent_laryngeal_paralysis,w,88,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.02947,114.0
+recurrent_laryngeal_paralysis,w,88,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.07959,46.0
+recurrent_laryngeal_paralysis,w,88,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03178,110.0
+recurrent_laryngeal_paralysis,w,88,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.05259,77.0
+recurrent_laryngeal_paralysis,w,88,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04793,86.0
+recurrent_laryngeal_paralysis,w,88,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.02007,132.0
+recurrent_laryngeal_paralysis,w,88,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.534,3.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.06729,52.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.05416,74.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.124,24.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.07783,47.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.09842,33.0
+recurrent_laryngeal_paralysis,w,88,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.08017,44.0
+recurrent_laryngeal_paralysis,w,88,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.01964,133.0
+recurrent_laryngeal_paralysis,w,88,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.10215,27.0
+recurrent_laryngeal_paralysis,w,88,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.03129,111.0
+recurrent_laryngeal_paralysis,w,88,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.18152,13.0
+recurrent_laryngeal_paralysis,w,88,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.02527,123.0
+recurrent_laryngeal_paralysis,w,88,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.02852,117.0
+recurrent_laryngeal_paralysis,w,88,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.09964,29.0
+recurrent_laryngeal_paralysis,w,88,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.05518,73.0
+recurrent_laryngeal_paralysis,w,88,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.03193,109.0
+recurrent_laryngeal_paralysis,w,88,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.01143,135.0
+recurrent_laryngeal_paralysis,w,88,C__range_a,range a [C],Pitch level & control,C,0.05055,81.0
+recurrent_laryngeal_paralysis,w,88,C__up_a,up a [C],Pitch level & control,C,0.02358,128.0
+recurrent_laryngeal_paralysis,w,88,C__down_a,down a [C],Pitch level & control,C,0.02469,125.0
+recurrent_laryngeal_paralysis,w,88,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.02041,129.0
+recurrent_laryngeal_paralysis,w,88,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.02478,124.0
+recurrent_laryngeal_paralysis,w,88,C__glide_range_a,glide range a [C],Pitch level & control,C,0.16193,15.0
+recurrent_laryngeal_paralysis,w,88,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.03479,107.0
+recurrent_laryngeal_paralysis,w,88,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.06604,54.0
+recurrent_laryngeal_paralysis,w,88,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.15176,17.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.08895,36.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.07072,50.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.14173,18.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.06059,63.0
+recurrent_laryngeal_paralysis,w,88,C__up_i,up i [C],Pitch level & control,C,0.19169,11.0
+recurrent_laryngeal_paralysis,w,88,C__down_i,down i [C],Pitch level & control,C,0.05742,69.0
+recurrent_laryngeal_paralysis,w,88,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03567,105.0
+recurrent_laryngeal_paralysis,w,88,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.18391,12.0
+recurrent_laryngeal_paralysis,w,88,C__glide_range_i,glide range i [C],Pitch level & control,C,0.06445,58.0
+recurrent_laryngeal_paralysis,w,88,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.07283,49.0
+recurrent_laryngeal_paralysis,w,88,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.04774,87.0
+recurrent_laryngeal_paralysis,w,88,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.08439,40.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.0585,65.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.0463,91.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.09868,32.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.07635,48.0
+recurrent_laryngeal_paralysis,w,88,C__range_u,range u [C],Pitch level & control,C,0.04838,85.0
+recurrent_laryngeal_paralysis,w,88,C__up_u,up u [C],Pitch level & control,C,0.0668,53.0
+recurrent_laryngeal_paralysis,w,88,C__down_u,down u [C],Pitch level & control,C,0.04191,95.0
+recurrent_laryngeal_paralysis,w,88,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.05253,78.0
+recurrent_laryngeal_paralysis,w,88,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.04084,98.0
+recurrent_laryngeal_paralysis,w,88,C__glide_range_u,glide range u [C],Pitch level & control,C,0.05025,82.0
+recurrent_laryngeal_paralysis,w,88,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.08093,42.0
+recurrent_laryngeal_paralysis,w,88,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.06438,59.0
+recurrent_laryngeal_paralysis,w,88,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.0202,130.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.053,75.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.05835,67.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.08028,43.0
+recurrent_laryngeal_paralysis,w,88,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.06348,61.0
+recurrent_laryngeal_paralysis,w,88,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.06223,62.0
+recurrent_laryngeal_paralysis,w,88,C__range_CV,range CV [C],Consistency across tasks,C,0.3261,5.0
+recurrent_laryngeal_paralysis,w,88,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.035,106.0
+recurrent_laryngeal_paralysis,w,88,C__up_CV,up CV [C],Consistency across tasks,C,0.08792,37.0
+recurrent_laryngeal_paralysis,w,88,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.09925,30.0
+recurrent_laryngeal_paralysis,w,88,C__down_CV,down CV [C],Consistency across tasks,C,0.12565,23.0
+recurrent_laryngeal_paralysis,w,88,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.03725,103.0
+recurrent_laryngeal_paralysis,w,88,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.15486,16.0
+recurrent_laryngeal_paralysis,w,88,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.03899,101.0
+recurrent_laryngeal_paralysis,w,88,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.04628,92.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.05715,71.0
+recurrent_laryngeal_paralysis,w,88,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.06562,55.0
+recurrent_laryngeal_paralysis,w,88,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.20563,10.0
+recurrent_laryngeal_paralysis,w,88,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.79784,2.0
+recurrent_laryngeal_paralysis,w,88,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.23309,8.0
+recurrent_laryngeal_paralysis,w,88,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,0.94729,1.0
+recurrent_laryngeal_paralysis,w,88,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.0525,79.0
+recurrent_laryngeal_paralysis,w,88,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.08711,38.0
+recurrent_laryngeal_paralysis,w,88,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.0475,88.0
+recurrent_laryngeal_paralysis,m,40,T__jitter_local,jitter local [T],Perturbation (jitter/shimmer),T,0.15661,18.0
+recurrent_laryngeal_paralysis,m,40,T__shimmer_local,shimmer local [T],Perturbation (jitter/shimmer),T,0.10261,34.0
+recurrent_laryngeal_paralysis,m,40,T__hnr_mean,hnr mean [T],"Noise / cepstral (HNR, CPP)",T,0.0628,60.0
+recurrent_laryngeal_paralysis,m,40,T__cpps,cpps [T],"Noise / cepstral (HNR, CPP)",T,0.30536,5.0
+recurrent_laryngeal_paralysis,m,40,T__egg_cq_mean,egg cq mean [T],Vocal-fold contact (EGG),T,0.03155,111.0
+recurrent_laryngeal_paralysis,m,40,T__egg_cq_stddev,egg cq stddev [T],Vocal-fold contact (EGG),T,0.21418,8.0
+recurrent_laryngeal_paralysis,m,40,T__egg_period_cv,egg period cv [T],Vocal-fold contact (EGG),T,0.2159,7.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0semitoneFrom27.5Hz stddevNorm [T],Pitch level & control,T,0.0379,93.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0semitoneFrom27.5Hz percentile20.0 [T],Pitch level & control,T,0.04216,86.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0semitoneFrom27.5Hz pctlrange0-2 [T],Pitch level & control,T,0.04909,79.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0semitoneFrom27.5Hz meanRisingSlope [T],Spectral tilt (breathy/pressed),T,0.03078,113.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0semitoneFrom27.5Hz stddevRisingSlope [T],Spectral tilt (breathy/pressed),T,0.04744,81.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0semitoneFrom27.5Hz meanFallingSlope [T],Spectral tilt (breathy/pressed),T,0.05761,66.0
+recurrent_laryngeal_paralysis,m,40,T__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0semitoneFrom27.5Hz stddevFallingSlope [T],Spectral tilt (breathy/pressed),T,0.13524,22.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_amean,loudness amean [T],Loudness / effort,T,0.05101,77.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_stddevNorm,loudness stddevNorm [T],Loudness / effort,T,0.0908,39.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_pctlrange0-2,loudness pctlrange0-2 [T],Loudness / effort,T,0.12348,26.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_meanRisingSlope,loudness meanRisingSlope [T],Loudness / effort,T,0.0375,96.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_stddevRisingSlope,loudness stddevRisingSlope [T],Loudness / effort,T,0.06099,62.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_meanFallingSlope,loudness meanFallingSlope [T],Loudness / effort,T,0.03374,105.0
+recurrent_laryngeal_paralysis,m,40,T__loudness_sma3_stddevFallingSlope,loudness stddevFallingSlope [T],Loudness / effort,T,0.02869,115.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc1_sma3_stddevNorm,mfcc1 stddevNorm [T],Not physiologically interpretable,T,0.10815,29.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc2_sma3_stddevNorm,mfcc2 stddevNorm [T],Not physiologically interpretable,T,0.1519,19.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc3_sma3_stddevNorm,mfcc3 stddevNorm [T],Not physiologically interpretable,T,0.01583,133.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc4_sma3_amean,mfcc4 amean [T],Not physiologically interpretable,T,0.1982,9.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc4_sma3_stddevNorm,mfcc4 stddevNorm [T],Not physiologically interpretable,T,0.12383,25.0
+recurrent_laryngeal_paralysis,m,40,T__jitterLocal_sma3nz_amean,jitterLocal amean [T],Perturbation (jitter/shimmer),T,0.05745,67.0
+recurrent_laryngeal_paralysis,m,40,T__jitterLocal_sma3nz_stddevNorm,jitterLocal stddevNorm [T],Perturbation (jitter/shimmer),T,0.098,36.0
+recurrent_laryngeal_paralysis,m,40,T__shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB stddevNorm [T],Perturbation (jitter/shimmer),T,0.05439,72.0
+recurrent_laryngeal_paralysis,m,40,T__HNRdBACF_sma3nz_amean,HNRdBACF amean [T],"Noise / cepstral (HNR, CPP)",T,0.02266,124.0
+recurrent_laryngeal_paralysis,m,40,T__HNRdBACF_sma3nz_stddevNorm,HNRdBACF stddevNorm [T],"Noise / cepstral (HNR, CPP)",T,0.48899,3.0
+recurrent_laryngeal_paralysis,m,40,T__logRelF0-H1-H2_sma3nz_amean,logRelF0-H1-H2 amean [T],Spectral tilt (breathy/pressed),T,0.02641,118.0
+recurrent_laryngeal_paralysis,m,40,T__logRelF0-H1-H2_sma3nz_stddevNorm,logRelF0-H1-H2 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.03947,90.0
+recurrent_laryngeal_paralysis,m,40,T__logRelF0-H1-A3_sma3nz_amean,logRelF0-H1-A3 amean [T],Spectral tilt (breathy/pressed),T,0.02918,114.0
+recurrent_laryngeal_paralysis,m,40,T__logRelF0-H1-A3_sma3nz_stddevNorm,logRelF0-H1-A3 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0318,109.0
+recurrent_laryngeal_paralysis,m,40,T__F1frequency_sma3nz_amean,F1frequency amean [T],Formants / articulation,T,0.04319,84.0
+recurrent_laryngeal_paralysis,m,40,T__F1frequency_sma3nz_stddevNorm,F1frequency stddevNorm [T],Formants / articulation,T,0.01905,130.0
+recurrent_laryngeal_paralysis,m,40,T__F1bandwidth_sma3nz_amean,F1bandwidth amean [T],Formants / articulation,T,0.03294,106.0
+recurrent_laryngeal_paralysis,m,40,T__F1bandwidth_sma3nz_stddevNorm,F1bandwidth stddevNorm [T],Formants / articulation,T,0.03438,103.0
+recurrent_laryngeal_paralysis,m,40,T__F1amplitudeLogRelF0_sma3nz_amean,F1amplitudeLogRelF0 amean [T],Formants / articulation,T,0.03616,101.0
+recurrent_laryngeal_paralysis,m,40,T__F1amplitudeLogRelF0_sma3nz_stddevNorm,F1amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.05116,76.0
+recurrent_laryngeal_paralysis,m,40,T__F2frequency_sma3nz_amean,F2frequency amean [T],Formants / articulation,T,0.10275,33.0
+recurrent_laryngeal_paralysis,m,40,T__F2frequency_sma3nz_stddevNorm,F2frequency stddevNorm [T],Formants / articulation,T,0.04991,78.0
+recurrent_laryngeal_paralysis,m,40,T__F2bandwidth_sma3nz_amean,F2bandwidth amean [T],Formants / articulation,T,0.13696,21.0
+recurrent_laryngeal_paralysis,m,40,T__F2bandwidth_sma3nz_stddevNorm,F2bandwidth stddevNorm [T],Formants / articulation,T,0.02078,127.0
+recurrent_laryngeal_paralysis,m,40,T__F2amplitudeLogRelF0_sma3nz_amean,F2amplitudeLogRelF0 amean [T],Formants / articulation,T,0.05117,75.0
+recurrent_laryngeal_paralysis,m,40,T__F2amplitudeLogRelF0_sma3nz_stddevNorm,F2amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03473,102.0
+recurrent_laryngeal_paralysis,m,40,T__F3frequency_sma3nz_amean,F3frequency amean [T],Formants / articulation,T,0.03844,92.0
+recurrent_laryngeal_paralysis,m,40,T__F3frequency_sma3nz_stddevNorm,F3frequency stddevNorm [T],Formants / articulation,T,0.02752,117.0
+recurrent_laryngeal_paralysis,m,40,T__F3bandwidth_sma3nz_amean,F3bandwidth amean [T],Formants / articulation,T,0.0172,132.0
+recurrent_laryngeal_paralysis,m,40,T__F3bandwidth_sma3nz_stddevNorm,F3bandwidth stddevNorm [T],Formants / articulation,T,0.08733,41.0
+recurrent_laryngeal_paralysis,m,40,T__F3amplitudeLogRelF0_sma3nz_amean,F3amplitudeLogRelF0 amean [T],Formants / articulation,T,0.07674,45.0
+recurrent_laryngeal_paralysis,m,40,T__F3amplitudeLogRelF0_sma3nz_stddevNorm,F3amplitudeLogRelF0 stddevNorm [T],Formants / articulation,T,0.03204,108.0
+recurrent_laryngeal_paralysis,m,40,T__alphaRatioV_sma3nz_amean,alphaRatioV amean [T],Spectral tilt (breathy/pressed),T,0.0362,100.0
+recurrent_laryngeal_paralysis,m,40,T__alphaRatioV_sma3nz_stddevNorm,alphaRatioV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.0895,40.0
+recurrent_laryngeal_paralysis,m,40,T__hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV stddevNorm [T],Spectral tilt (breathy/pressed),T,0.01553,134.0
+recurrent_laryngeal_paralysis,m,40,T__slopeV0-500_sma3nz_amean,slopeV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.10086,35.0
+recurrent_laryngeal_paralysis,m,40,T__slopeV0-500_sma3nz_stddevNorm,slopeV0-500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.04107,89.0
+recurrent_laryngeal_paralysis,m,40,T__slopeV500-1500_sma3nz_amean,slopeV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.13196,24.0
+recurrent_laryngeal_paralysis,m,40,T__slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 stddevNorm [T],Spectral tilt (breathy/pressed),T,0.05872,64.0
+recurrent_laryngeal_paralysis,m,40,T__spectralFluxV_sma3nz_amean,spectralFluxV amean [T],Not physiologically interpretable,T,0.0413,88.0
+recurrent_laryngeal_paralysis,m,40,T__spectralFluxV_sma3nz_stddevNorm,spectralFluxV stddevNorm [T],Not physiologically interpretable,T,0.45069,4.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc1V_sma3nz_amean,mfcc1V amean [T],Not physiologically interpretable,T,0.11373,27.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc2V_sma3nz_amean,mfcc2V amean [T],Not physiologically interpretable,T,0.0726,48.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc2V_sma3nz_stddevNorm,mfcc2V stddevNorm [T],Not physiologically interpretable,T,0.07562,46.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc3V_sma3nz_amean,mfcc3V amean [T],Not physiologically interpretable,T,0.07406,47.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc3V_sma3nz_stddevNorm,mfcc3V stddevNorm [T],Not physiologically interpretable,T,0.07769,44.0
+recurrent_laryngeal_paralysis,m,40,T__mfcc4V_sma3nz_stddevNorm,mfcc4V stddevNorm [T],Not physiologically interpretable,T,0.04866,80.0
+recurrent_laryngeal_paralysis,m,40,T__hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV amean [T],Spectral tilt (breathy/pressed),T,0.0179,131.0
+recurrent_laryngeal_paralysis,m,40,T__slopeUV0-500_sma3nz_amean,slopeUV0-500 amean [T],Spectral tilt (breathy/pressed),T,0.1137,28.0
+recurrent_laryngeal_paralysis,m,40,T__slopeUV500-1500_sma3nz_amean,slopeUV500-1500 amean [T],Spectral tilt (breathy/pressed),T,0.03784,94.0
+recurrent_laryngeal_paralysis,m,40,T__spectralFluxUV_sma3nz_amean,spectralFluxUV amean [T],Not physiologically interpretable,T,0.18247,12.0
+recurrent_laryngeal_paralysis,m,40,T__loudnessPeaksPerSec,loudnessPeaksPerSec [T],Loudness / effort,T,0.03406,104.0
+recurrent_laryngeal_paralysis,m,40,T__VoicedSegmentsPerSec,VoicedSegmentsPerSec [T],Voicing / breaks,T,0.0228,122.0
+recurrent_laryngeal_paralysis,m,40,T__StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec [T],Voicing / breaks,T,0.09367,37.0
+recurrent_laryngeal_paralysis,m,40,T__MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength [T],Voicing / breaks,T,0.05358,73.0
+recurrent_laryngeal_paralysis,m,40,T__StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength [T],Voicing / breaks,T,0.03269,107.0
+recurrent_laryngeal_paralysis,m,40,T__equivalentSoundLevel_dBp,equivalentSoundLevel dBp [T],Loudness / effort,T,0.01547,135.0
+recurrent_laryngeal_paralysis,m,40,C__range_a,range a [C],Pitch level & control,C,0.04464,83.0
+recurrent_laryngeal_paralysis,m,40,C__up_a,up a [C],Pitch level & control,C,0.01991,128.0
+recurrent_laryngeal_paralysis,m,40,C__down_a,down a [C],Pitch level & control,C,0.02149,126.0
+recurrent_laryngeal_paralysis,m,40,C__updown_asym_a,updown asym a [C],Pitch level & control,C,0.02268,123.0
+recurrent_laryngeal_paralysis,m,40,C__glide_sd_a,glide sd a [C],Pitch level & control,C,0.01983,129.0
+recurrent_laryngeal_paralysis,m,40,C__glide_range_a,glide range a [C],Pitch level & control,C,0.16412,16.0
+recurrent_laryngeal_paralysis,m,40,C__cpps_cost_up_a,cpps cost up a [C],Cost of pitch change,C,0.04545,82.0
+recurrent_laryngeal_paralysis,m,40,C__jit_cost_up_a,jit cost up a [C],Cost of pitch change,C,0.07057,50.0
+recurrent_laryngeal_paralysis,m,40,C__hnr_cost_up_a,hnr cost up a [C],Cost of pitch change,C,0.16631,14.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_up_a,cq shift up a [C],Vocal-fold contact (EGG),C,0.1076,30.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_dn_a,cq shift dn a [C],Vocal-fold contact (EGG),C,0.06417,58.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_up_a,sd cost up a [C],Cost of pitch change,C,0.08644,42.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_dn_a,sd cost dn a [C],Cost of pitch change,C,0.02529,119.0
+recurrent_laryngeal_paralysis,m,40,C__up_i,up i [C],Pitch level & control,C,0.16422,15.0
+recurrent_laryngeal_paralysis,m,40,C__down_i,down i [C],Pitch level & control,C,0.04154,87.0
+recurrent_laryngeal_paralysis,m,40,C__updown_asym_i,updown asym i [C],Pitch level & control,C,0.03179,110.0
+recurrent_laryngeal_paralysis,m,40,C__glide_sd_i,glide sd i [C],Pitch level & control,C,0.15768,17.0
+recurrent_laryngeal_paralysis,m,40,C__glide_range_i,glide range i [C],Pitch level & control,C,0.03772,95.0
+recurrent_laryngeal_paralysis,m,40,C__cpps_cost_up_i,cpps cost up i [C],Cost of pitch change,C,0.07042,51.0
+recurrent_laryngeal_paralysis,m,40,C__jit_cost_up_i,jit cost up i [C],Cost of pitch change,C,0.0369,97.0
+recurrent_laryngeal_paralysis,m,40,C__hnr_cost_up_i,hnr cost up i [C],Cost of pitch change,C,0.05532,71.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_up_i,cq shift up i [C],Vocal-fold contact (EGG),C,0.06284,59.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_dn_i,cq shift dn i [C],Vocal-fold contact (EGG),C,0.03138,112.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_up_i,sd cost up i [C],Cost of pitch change,C,0.10298,32.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_dn_i,sd cost dn i [C],Cost of pitch change,C,0.0932,38.0
+recurrent_laryngeal_paralysis,m,40,C__range_u,range u [C],Pitch level & control,C,0.05181,74.0
+recurrent_laryngeal_paralysis,m,40,C__up_u,up u [C],Pitch level & control,C,0.07171,49.0
+recurrent_laryngeal_paralysis,m,40,C__down_u,down u [C],Pitch level & control,C,0.03925,91.0
+recurrent_laryngeal_paralysis,m,40,C__updown_asym_u,updown asym u [C],Pitch level & control,C,0.06572,56.0
+recurrent_laryngeal_paralysis,m,40,C__glide_sd_u,glide sd u [C],Pitch level & control,C,0.02754,116.0
+recurrent_laryngeal_paralysis,m,40,C__glide_range_u,glide range u [C],Pitch level & control,C,0.02246,125.0
+recurrent_laryngeal_paralysis,m,40,C__cpps_cost_up_u,cpps cost up u [C],Cost of pitch change,C,0.08593,43.0
+recurrent_laryngeal_paralysis,m,40,C__jit_cost_up_u,jit cost up u [C],Cost of pitch change,C,0.06948,52.0
+recurrent_laryngeal_paralysis,m,40,C__hnr_cost_up_u,hnr cost up u [C],Cost of pitch change,C,0.02436,121.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_up_u,cq shift up u [C],Vocal-fold contact (EGG),C,0.06278,61.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_dn_u,cq shift dn u [C],Vocal-fold contact (EGG),C,0.05541,70.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_up_u,sd cost up u [C],Cost of pitch change,C,0.06909,54.0
+recurrent_laryngeal_paralysis,m,40,C__sd_cost_dn_u,sd cost dn u [C],Cost of pitch change,C,0.06727,55.0
+recurrent_laryngeal_paralysis,m,40,C__range_MEAN,range MEAN [C],Pitch level & control,C,0.06937,53.0
+recurrent_laryngeal_paralysis,m,40,C__range_CV,range CV [C],Consistency across tasks,C,0.29076,6.0
+recurrent_laryngeal_paralysis,m,40,C__up_MEAN,up MEAN [C],Pitch level & control,C,0.04275,85.0
+recurrent_laryngeal_paralysis,m,40,C__up_CV,up CV [C],Consistency across tasks,C,0.06052,63.0
+recurrent_laryngeal_paralysis,m,40,C__down_MEAN,down MEAN [C],Pitch level & control,C,0.13341,23.0
+recurrent_laryngeal_paralysis,m,40,C__down_CV,down CV [C],Consistency across tasks,C,0.14986,20.0
+recurrent_laryngeal_paralysis,m,40,C__glide_sd_MEAN,glide sd MEAN [C],Pitch level & control,C,0.02462,120.0
+recurrent_laryngeal_paralysis,m,40,C__glide_sd_CV,glide sd CV [C],Consistency across tasks,C,0.16951,13.0
+recurrent_laryngeal_paralysis,m,40,C__cpps_cost_up_MEAN,cpps cost up MEAN [C],Cost of pitch change,C,0.03629,99.0
+recurrent_laryngeal_paralysis,m,40,C__cpps_cost_up_CV,cpps cost up CV [C],Consistency across tasks,C,0.0364,98.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_up_MEAN,cq shift up MEAN [C],Vocal-fold contact (EGG),C,0.0586,65.0
+recurrent_laryngeal_paralysis,m,40,C__cq_shift_up_CV,cq shift up CV [C],Consistency across tasks,C,0.05639,69.0
+recurrent_laryngeal_paralysis,m,40,P__egg_rise_frac,egg rise frac [P],Vocal-fold contact (EGG),P,0.18704,10.0
+recurrent_laryngeal_paralysis,m,40,P__egg_periodicity_med,egg periodicity med [P],Vocal-fold contact (EGG),P,0.76226,2.0
+recurrent_laryngeal_paralysis,m,40,P__mic_egg_agreement,mic egg agreement [P],Vocal-fold contact (EGG),P,0.18453,11.0
+recurrent_laryngeal_paralysis,m,40,P__egg_shape_irreg,egg shape irreg [P],Vocal-fold contact (EGG),P,1.20222,1.0
+recurrent_laryngeal_paralysis,m,40,P__inconsistency,inconsistency [P],Consistency across tasks,P,0.06564,57.0
+recurrent_laryngeal_paralysis,m,40,P__sentence_vowel_gap,sentence vowel gap [P],Consistency across tasks,P,0.10692,31.0
+recurrent_laryngeal_paralysis,m,40,P__inconsistency_adj,inconsistency adj [P],Consistency across tasks,P,0.05745,68.0

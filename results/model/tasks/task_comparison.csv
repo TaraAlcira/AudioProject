@@ -1,0 +1,11 @@
+recordings,n_features,LightGBM_uar_mean,LightGBM_uar_sd,LogReg_uar_mean,LogReg_uar_sd
+Age + sex baseline,2,0.1998,0.036,0.313,0.0346
+/a/ normal pitch,30,0.2735,0.0334,0.273,0.0384
+/a/ high pitch,30,0.2543,0.032,0.2576,0.033
+/a/ low pitch,30,0.262,0.0345,0.2522,0.0367
+/a/ pitch glide,25,0.2642,0.0327,0.2424,0.0378
+/i/ normal pitch,29,0.266,0.0357,0.2982,0.0407
+/u/ normal pitch,29,0.2837,0.0318,0.2529,0.0387
+Sentence,25,0.281,0.03,0.2839,0.034
+Sustained vowels,148,0.3176,0.0314,0.2999,0.0408
+All tasks,198,0.3199,0.0305,0.3116,0.0383

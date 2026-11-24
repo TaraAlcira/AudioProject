@@ -1,0 +1,18 @@
+{
+  "feature_set": "T+C+P",
+  "n_features_in": 155,
+  "n_features_used": 135,
+  "holdout_uar": 0.3178,
+  "holdout_ci": [
+    0.2613,
+    0.3781
+  ],
+  "holdout_recall": {
+    "Healthy": 0.636,
+    "Rec. paralysis": 0.64,
+    "Laryngitis": 0.185,
+    "Hyperfunct.": 0.4,
+    "Functional": 0.045,
+    "Psychogenic": 0.0
+  }
+}

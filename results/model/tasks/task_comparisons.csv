@@ -1,0 +1,4 @@
+question,set,vs,delta_uar,ci_lo,ci_hi,p_corrected,splits_better,p_holm
+Do the sustained vowels carry more than the sentence?,Sustained vowels,Sentence,0.0366,-0.0004,0.0736,0.0524,20/25,0.1573
+One /a/ vs the sentence?,/a/ normal pitch,Sentence,-0.0075,-0.054,0.039,0.7425,11/25,1.0
+Does adding the sentence and glide help?,All tasks,Sustained vowels,0.0023,-0.0233,0.0279,0.8538,14/25,1.0

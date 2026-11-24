@@ -1,0 +1,551 @@
+feature_set,model,repeat,fold,uar
+Age + sex baseline,LightGBM,0,0,0.2695
+Age + sex baseline,LightGBM,0,1,0.2162
+Age + sex baseline,LightGBM,0,2,0.2011
+Age + sex baseline,LightGBM,0,3,0.1656
+Age + sex baseline,LightGBM,0,4,0.1797
+Age + sex baseline,LightGBM,1,0,0.1958
+Age + sex baseline,LightGBM,1,1,0.204
+Age + sex baseline,LightGBM,1,2,0.1984
+Age + sex baseline,LightGBM,1,3,0.1736
+Age + sex baseline,LightGBM,1,4,0.2209
+Age + sex baseline,LightGBM,2,0,0.1744
+Age + sex baseline,LightGBM,2,1,0.1818
+Age + sex baseline,LightGBM,2,2,0.249
+Age + sex baseline,LightGBM,2,3,0.1703
+Age + sex baseline,LightGBM,2,4,0.1999
+Age + sex baseline,LightGBM,3,0,0.1451
+Age + sex baseline,LightGBM,3,1,0.1356
+Age + sex baseline,LightGBM,3,2,0.1754
+Age + sex baseline,LightGBM,3,3,0.2284
+Age + sex baseline,LightGBM,3,4,0.2446
+Age + sex baseline,LightGBM,4,0,0.2155
+Age + sex baseline,LightGBM,4,1,0.2201
+Age + sex baseline,LightGBM,4,2,0.2195
+Age + sex baseline,LightGBM,4,3,0.2661
+Age + sex baseline,LightGBM,4,4,0.1457
+Age + sex baseline,LogReg,0,0,0.3367
+Age + sex baseline,LogReg,0,1,0.2756
+Age + sex baseline,LogReg,0,2,0.2976
+Age + sex baseline,LogReg,0,3,0.2916
+Age + sex baseline,LogReg,0,4,0.3832
+Age + sex baseline,LogReg,1,0,0.338
+Age + sex baseline,LogReg,1,1,0.2541
+Age + sex baseline,LogReg,1,2,0.3009
+Age + sex baseline,LogReg,1,3,0.3757
+Age + sex baseline,LogReg,1,4,0.2577
+Age + sex baseline,LogReg,2,0,0.2992
+Age + sex baseline,LogReg,2,1,0.3402
+Age + sex baseline,LogReg,2,2,0.3137
+Age + sex baseline,LogReg,2,3,0.3114
+Age + sex baseline,LogReg,2,4,0.3056
+Age + sex baseline,LogReg,3,0,0.2663
+Age + sex baseline,LogReg,3,1,0.3758
+Age + sex baseline,LogReg,3,2,0.2851
+Age + sex baseline,LogReg,3,3,0.3333
+Age + sex baseline,LogReg,3,4,0.3173
+Age + sex baseline,LogReg,4,0,0.3287
+Age + sex baseline,LogReg,4,1,0.2917
+Age + sex baseline,LogReg,4,2,0.2904
+Age + sex baseline,LogReg,4,3,0.3321
+Age + sex baseline,LogReg,4,4,0.3234
+eGeMAPS only,LightGBM,0,0,0.3099
+eGeMAPS only,LightGBM,0,1,0.3087
+eGeMAPS only,LightGBM,0,2,0.3109
+eGeMAPS only,LightGBM,0,3,0.3439
+eGeMAPS only,LightGBM,0,4,0.2518
+eGeMAPS only,LightGBM,1,0,0.2912
+eGeMAPS only,LightGBM,1,1,0.3485
+eGeMAPS only,LightGBM,1,2,0.3464
+eGeMAPS only,LightGBM,1,3,0.3777
+eGeMAPS only,LightGBM,1,4,0.2931
+eGeMAPS only,LightGBM,2,0,0.3002
+eGeMAPS only,LightGBM,2,1,0.3107
+eGeMAPS only,LightGBM,2,2,0.339
+eGeMAPS only,LightGBM,2,3,0.3449
+eGeMAPS only,LightGBM,2,4,0.3679
+eGeMAPS only,LightGBM,3,0,0.292
+eGeMAPS only,LightGBM,3,1,0.3415
+eGeMAPS only,LightGBM,3,2,0.3341
+eGeMAPS only,LightGBM,3,3,0.3103
+eGeMAPS only,LightGBM,3,4,0.3122
+eGeMAPS only,LightGBM,4,0,0.2647
+eGeMAPS only,LightGBM,4,1,0.2773
+eGeMAPS only,LightGBM,4,2,0.2886
+eGeMAPS only,LightGBM,4,3,0.3768
+eGeMAPS only,LightGBM,4,4,0.3029
+eGeMAPS only,LogReg,0,0,0.2482
+eGeMAPS only,LogReg,0,1,0.3017
+eGeMAPS only,LogReg,0,2,0.2708
+eGeMAPS only,LogReg,0,3,0.3238
+eGeMAPS only,LogReg,0,4,0.2193
+eGeMAPS only,LogReg,1,0,0.3283
+eGeMAPS only,LogReg,1,1,0.3551
+eGeMAPS only,LogReg,1,2,0.2894
+eGeMAPS only,LogReg,1,3,0.2764
+eGeMAPS only,LogReg,1,4,0.23
+eGeMAPS only,LogReg,2,0,0.2591
+eGeMAPS only,LogReg,2,1,0.2982
+eGeMAPS only,LogReg,2,2,0.2541
+eGeMAPS only,LogReg,2,3,0.2708
+eGeMAPS only,LogReg,2,4,0.2669
+eGeMAPS only,LogReg,3,0,0.3262
+eGeMAPS only,LogReg,3,1,0.2827
+eGeMAPS only,LogReg,3,2,0.2952
+eGeMAPS only,LogReg,3,3,0.2467
+eGeMAPS only,LogReg,3,4,0.2923
+eGeMAPS only,LogReg,4,0,0.297
+eGeMAPS only,LogReg,4,1,0.2645
+eGeMAPS only,LogReg,4,2,0.2794
+eGeMAPS only,LogReg,4,3,0.2958
+eGeMAPS only,LogReg,4,4,0.2909
+T,LightGBM,0,0,0.2788
+T,LightGBM,0,1,0.3554
+T,LightGBM,0,2,0.3285
+T,LightGBM,0,3,0.3347
+T,LightGBM,0,4,0.3086
+T,LightGBM,1,0,0.2884
+T,LightGBM,1,1,0.3667
+T,LightGBM,1,2,0.373
+T,LightGBM,1,3,0.3451
+T,LightGBM,1,4,0.288
+T,LightGBM,2,0,0.2943
+T,LightGBM,2,1,0.3345
+T,LightGBM,2,2,0.3194
+T,LightGBM,2,3,0.3315
+T,LightGBM,2,4,0.3466
+T,LightGBM,3,0,0.3276
+T,LightGBM,3,1,0.3204
+T,LightGBM,3,2,0.3118
+T,LightGBM,3,3,0.3143
+T,LightGBM,3,4,0.3238
+T,LightGBM,4,0,0.3443
+T,LightGBM,4,1,0.2755
+T,LightGBM,4,2,0.2979
+T,LightGBM,4,3,0.3593
+T,LightGBM,4,4,0.3276
+T,LogReg,0,0,0.2718
+T,LogReg,0,1,0.3317
+T,LogReg,0,2,0.2617
+T,LogReg,0,3,0.3286
+T,LogReg,0,4,0.2396
+T,LogReg,1,0,0.296
+T,LogReg,1,1,0.3716
+T,LogReg,1,2,0.338
+T,LogReg,1,3,0.2794
+T,LogReg,1,4,0.301
+T,LogReg,2,0,0.2782
+T,LogReg,2,1,0.3169
+T,LogReg,2,2,0.2805
+T,LogReg,2,3,0.298
+T,LogReg,2,4,0.2998
+T,LogReg,3,0,0.3136
+T,LogReg,3,1,0.314
+T,LogReg,3,2,0.3295
+T,LogReg,3,3,0.2901
+T,LogReg,3,4,0.3184
+T,LogReg,4,0,0.3132
+T,LogReg,4,1,0.2665
+T,LogReg,4,2,0.2796
+T,LogReg,4,3,0.2993
+T,LogReg,4,4,0.3518
+T+C,LightGBM,0,0,0.3346
+T+C,LightGBM,0,1,0.3423
+T+C,LightGBM,0,2,0.3459
+T+C,LightGBM,0,3,0.2713
+T+C,LightGBM,0,4,0.2907
+T+C,LightGBM,1,0,0.2949
+T+C,LightGBM,1,1,0.3319
+T+C,LightGBM,1,2,0.3313
+T+C,LightGBM,1,3,0.3186
+T+C,LightGBM,1,4,0.2951
+T+C,LightGBM,2,0,0.3289
+T+C,LightGBM,2,1,0.3121
+T+C,LightGBM,2,2,0.349
+T+C,LightGBM,2,3,0.3883
+T+C,LightGBM,2,4,0.3026
+T+C,LightGBM,3,0,0.3378
+T+C,LightGBM,3,1,0.4057
+T+C,LightGBM,3,2,0.3341
+T+C,LightGBM,3,3,0.2743
+T+C,LightGBM,3,4,0.3778
+T+C,LightGBM,4,0,0.3458
+T+C,LightGBM,4,1,0.3088
+T+C,LightGBM,4,2,0.3319
+T+C,LightGBM,4,3,0.3691
+T+C,LightGBM,4,4,0.2866
+T+C,LogReg,0,0,0.2742
+T+C,LogReg,0,1,0.2973
+T+C,LogReg,0,2,0.3102
+T+C,LogReg,0,3,0.3557
+T+C,LogReg,0,4,0.2623
+T+C,LogReg,1,0,0.2889
+T+C,LogReg,1,1,0.3041
+T+C,LogReg,1,2,0.2961
+T+C,LogReg,1,3,0.32
+T+C,LogReg,1,4,0.2764
+T+C,LogReg,2,0,0.2444
+T+C,LogReg,2,1,0.2856
+T+C,LogReg,2,2,0.2845
+T+C,LogReg,2,3,0.2629
+T+C,LogReg,2,4,0.3122
+T+C,LogReg,3,0,0.2802
+T+C,LogReg,3,1,0.3458
+T+C,LogReg,3,2,0.3058
+T+C,LogReg,3,3,0.2655
+T+C,LogReg,3,4,0.3049
+T+C,LogReg,4,0,0.3048
+T+C,LogReg,4,1,0.2409
+T+C,LogReg,4,2,0.2863
+T+C,LogReg,4,3,0.3451
+T+C,LogReg,4,4,0.2804
+T+P,LightGBM,0,0,0.339
+T+P,LightGBM,0,1,0.3984
+T+P,LightGBM,0,2,0.3443
+T+P,LightGBM,0,3,0.3517
+T+P,LightGBM,0,4,0.3022
+T+P,LightGBM,1,0,0.3013
+T+P,LightGBM,1,1,0.3697
+T+P,LightGBM,1,2,0.3915
+T+P,LightGBM,1,3,0.3684
+T+P,LightGBM,1,4,0.2942
+T+P,LightGBM,2,0,0.2947
+T+P,LightGBM,2,1,0.2998
+T+P,LightGBM,2,2,0.3255
+T+P,LightGBM,2,3,0.3333
+T+P,LightGBM,2,4,0.2994
+T+P,LightGBM,3,0,0.3342
+T+P,LightGBM,3,1,0.3674
+T+P,LightGBM,3,2,0.3556
+T+P,LightGBM,3,3,0.3304
+T+P,LightGBM,3,4,0.3487
+T+P,LightGBM,4,0,0.3044
+T+P,LightGBM,4,1,0.3022
+T+P,LightGBM,4,2,0.324
+T+P,LightGBM,4,3,0.3902
+T+P,LightGBM,4,4,0.2982
+T+P,LogReg,0,0,0.2858
+T+P,LogReg,0,1,0.3505
+T+P,LogReg,0,2,0.2753
+T+P,LogReg,0,3,0.3367
+T+P,LogReg,0,4,0.2465
+T+P,LogReg,1,0,0.2769
+T+P,LogReg,1,1,0.3879
+T+P,LogReg,1,2,0.3244
+T+P,LogReg,1,3,0.2855
+T+P,LogReg,1,4,0.2625
+T+P,LogReg,2,0,0.2877
+T+P,LogReg,2,1,0.2875
+T+P,LogReg,2,2,0.2602
+T+P,LogReg,2,3,0.3038
+T+P,LogReg,2,4,0.3019
+T+P,LogReg,3,0,0.3191
+T+P,LogReg,3,1,0.3275
+T+P,LogReg,3,2,0.3361
+T+P,LogReg,3,3,0.2953
+T+P,LogReg,3,4,0.3138
+T+P,LogReg,4,0,0.2828
+T+P,LogReg,4,1,0.2804
+T+P,LogReg,4,2,0.2841
+T+P,LogReg,4,3,0.2902
+T+P,LogReg,4,4,0.3394
+T+C+P,LightGBM,0,0,0.2879
+T+C+P,LightGBM,0,1,0.3634
+T+C+P,LightGBM,0,2,0.3718
+T+C+P,LightGBM,0,3,0.3299
+T+C+P,LightGBM,0,4,0.2776
+T+C+P,LightGBM,1,0,0.3357
+T+C+P,LightGBM,1,1,0.3501
+T+C+P,LightGBM,1,2,0.3333
+T+C+P,LightGBM,1,3,0.3418
+T+C+P,LightGBM,1,4,0.3073
+T+C+P,LightGBM,2,0,0.3357
+T+C+P,LightGBM,2,1,0.3601
+T+C+P,LightGBM,2,2,0.3463
+T+C+P,LightGBM,2,3,0.3716
+T+C+P,LightGBM,2,4,0.286
+T+C+P,LightGBM,3,0,0.2886
+T+C+P,LightGBM,3,1,0.418
+T+C+P,LightGBM,3,2,0.3353
+T+C+P,LightGBM,3,3,0.2853
+T+C+P,LightGBM,3,4,0.3616
+T+C+P,LightGBM,4,0,0.334
+T+C+P,LightGBM,4,1,0.355
+T+C+P,LightGBM,4,2,0.3168
+T+C+P,LightGBM,4,3,0.391
+T+C+P,LightGBM,4,4,0.2884
+T+C+P,LogReg,0,0,0.2596
+T+C+P,LogReg,0,1,0.3233
+T+C+P,LogReg,0,2,0.2974
+T+C+P,LogReg,0,3,0.342
+T+C+P,LogReg,0,4,0.2583
+T+C+P,LogReg,1,0,0.2692
+T+C+P,LogReg,1,1,0.3112
+T+C+P,LogReg,1,2,0.3089
+T+C+P,LogReg,1,3,0.3427
+T+C+P,LogReg,1,4,0.2872
+T+C+P,LogReg,2,0,0.2762
+T+C+P,LogReg,2,1,0.2777
+T+C+P,LogReg,2,2,0.2775
+T+C+P,LogReg,2,3,0.2947
+T+C+P,LogReg,2,4,0.3163
+T+C+P,LogReg,3,0,0.2851
+T+C+P,LogReg,3,1,0.3476
+T+C+P,LogReg,3,2,0.337
+T+C+P,LogReg,3,3,0.2732
+T+C+P,LogReg,3,4,0.2957
+T+C+P,LogReg,4,0,0.2792
+T+C+P,LogReg,4,1,0.2822
+T+C+P,LogReg,4,2,0.2891
+T+C+P,LogReg,4,3,0.3514
+T+C+P,LogReg,4,4,0.3228
+P only,LightGBM,0,0,0.24
+P only,LightGBM,0,1,0.2897
+P only,LightGBM,0,2,0.2372
+P only,LightGBM,0,3,0.2178
+P only,LightGBM,0,4,0.2638
+P only,LightGBM,1,0,0.2327
+P only,LightGBM,1,1,0.2757
+P only,LightGBM,1,2,0.2619
+P only,LightGBM,1,3,0.2873
+P only,LightGBM,1,4,0.2785
+P only,LightGBM,2,0,0.2853
+P only,LightGBM,2,1,0.2794
+P only,LightGBM,2,2,0.2942
+P only,LightGBM,2,3,0.188
+P only,LightGBM,2,4,0.2699
+P only,LightGBM,3,0,0.3187
+P only,LightGBM,3,1,0.2323
+P only,LightGBM,3,2,0.28
+P only,LightGBM,3,3,0.3028
+P only,LightGBM,3,4,0.2589
+P only,LightGBM,4,0,0.1956
+P only,LightGBM,4,1,0.3095
+P only,LightGBM,4,2,0.265
+P only,LightGBM,4,3,0.2746
+P only,LightGBM,4,4,0.2008
+P only,LogReg,0,0,0.2693
+P only,LogReg,0,1,0.2471
+P only,LogReg,0,2,0.2455
+P only,LogReg,0,3,0.2383
+P only,LogReg,0,4,0.243
+P only,LogReg,1,0,0.2633
+P only,LogReg,1,1,0.327
+P only,LogReg,1,2,0.2723
+P only,LogReg,1,3,0.2301
+P only,LogReg,1,4,0.2554
+P only,LogReg,2,0,0.2472
+P only,LogReg,2,1,0.2647
+P only,LogReg,2,2,0.2979
+P only,LogReg,2,3,0.2711
+P only,LogReg,2,4,0.2796
+P only,LogReg,3,0,0.2777
+P only,LogReg,3,1,0.2719
+P only,LogReg,3,2,0.2465
+P only,LogReg,3,3,0.2669
+P only,LogReg,3,4,0.2605
+P only,LogReg,4,0,0.2416
+P only,LogReg,4,1,0.1966
+P only,LogReg,4,2,0.2877
+P only,LogReg,4,3,0.3469
+P only,LogReg,4,4,0.2518
+S,LightGBM,0,0,0.3003
+S,LightGBM,0,1,0.3896
+S,LightGBM,0,2,0.3039
+S,LightGBM,0,3,0.2976
+S,LightGBM,0,4,0.2691
+S,LightGBM,1,0,0.3074
+S,LightGBM,1,1,0.3797
+S,LightGBM,1,2,0.3464
+S,LightGBM,1,3,0.2698
+S,LightGBM,1,4,0.3205
+S,LightGBM,2,0,0.2743
+S,LightGBM,2,1,0.3372
+S,LightGBM,2,2,0.3486
+S,LightGBM,2,3,0.3467
+S,LightGBM,2,4,0.3096
+S,LightGBM,3,0,0.31
+S,LightGBM,3,1,0.3339
+S,LightGBM,3,2,0.2908
+S,LightGBM,3,3,0.3203
+S,LightGBM,3,4,0.3421
+S,LightGBM,4,0,0.3004
+S,LightGBM,4,1,0.3162
+S,LightGBM,4,2,0.3461
+S,LightGBM,4,3,0.3204
+S,LightGBM,4,4,0.3166
+S,LogReg,0,0,0.2407
+S,LogReg,0,1,0.2575
+S,LogReg,0,2,0.3353
+S,LogReg,0,3,0.333
+S,LogReg,0,4,0.3437
+S,LogReg,1,0,0.2996
+S,LogReg,1,1,0.3775
+S,LogReg,1,2,0.31
+S,LogReg,1,3,0.3249
+S,LogReg,1,4,0.2488
+S,LogReg,2,0,0.2787
+S,LogReg,2,1,0.2609
+S,LogReg,2,2,0.3614
+S,LogReg,2,3,0.304
+S,LogReg,2,4,0.2895
+S,LogReg,3,0,0.3754
+S,LogReg,3,1,0.3426
+S,LogReg,3,2,0.2809
+S,LogReg,3,3,0.32
+S,LogReg,3,4,0.3506
+S,LogReg,4,0,0.326
+S,LogReg,4,1,0.2842
+S,LogReg,4,2,0.3439
+S,LogReg,4,3,0.307
+S,LogReg,4,4,0.2944
+T+S,LightGBM,0,0,0.3388
+T+S,LightGBM,0,1,0.3897
+T+S,LightGBM,0,2,0.3911
+T+S,LightGBM,0,3,0.3085
+T+S,LightGBM,0,4,0.2688
+T+S,LightGBM,1,0,0.316
+T+S,LightGBM,1,1,0.329
+T+S,LightGBM,1,2,0.3927
+T+S,LightGBM,1,3,0.3103
+T+S,LightGBM,1,4,0.3396
+T+S,LightGBM,2,0,0.301
+T+S,LightGBM,2,1,0.3147
+T+S,LightGBM,2,2,0.3778
+T+S,LightGBM,2,3,0.3818
+T+S,LightGBM,2,4,0.3904
+T+S,LightGBM,3,0,0.3299
+T+S,LightGBM,3,1,0.3706
+T+S,LightGBM,3,2,0.3247
+T+S,LightGBM,3,3,0.3192
+T+S,LightGBM,3,4,0.3866
+T+S,LightGBM,4,0,0.302
+T+S,LightGBM,4,1,0.2869
+T+S,LightGBM,4,2,0.3338
+T+S,LightGBM,4,3,0.3671
+T+S,LightGBM,4,4,0.3168
+T+S,LogReg,0,0,0.2483
+T+S,LogReg,0,1,0.3275
+T+S,LogReg,0,2,0.3432
+T+S,LogReg,0,3,0.4153
+T+S,LogReg,0,4,0.308
+T+S,LogReg,1,0,0.303
+T+S,LogReg,1,1,0.3695
+T+S,LogReg,1,2,0.3343
+T+S,LogReg,1,3,0.3335
+T+S,LogReg,1,4,0.2777
+T+S,LogReg,2,0,0.2965
+T+S,LogReg,2,1,0.3111
+T+S,LogReg,2,2,0.3836
+T+S,LogReg,2,3,0.3298
+T+S,LogReg,2,4,0.2857
+T+S,LogReg,3,0,0.3379
+T+S,LogReg,3,1,0.4293
+T+S,LogReg,3,2,0.3627
+T+S,LogReg,3,3,0.2738
+T+S,LogReg,3,4,0.3296
+T+S,LogReg,4,0,0.3512
+T+S,LogReg,4,1,0.3603
+T+S,LogReg,4,2,0.3243
+T+S,LogReg,4,3,0.3041
+T+S,LogReg,4,4,0.3264
+T+P+S,LightGBM,0,0,0.331
+T+P+S,LightGBM,0,1,0.355
+T+P+S,LightGBM,0,2,0.3517
+T+P+S,LightGBM,0,3,0.312
+T+P+S,LightGBM,0,4,0.3067
+T+P+S,LightGBM,1,0,0.3464
+T+P+S,LightGBM,1,1,0.3412
+T+P+S,LightGBM,1,2,0.3881
+T+P+S,LightGBM,1,3,0.3451
+T+P+S,LightGBM,1,4,0.344
+T+P+S,LightGBM,2,0,0.2811
+T+P+S,LightGBM,2,1,0.3192
+T+P+S,LightGBM,2,2,0.3721
+T+P+S,LightGBM,2,3,0.3547
+T+P+S,LightGBM,2,4,0.3165
+T+P+S,LightGBM,3,0,0.2956
+T+P+S,LightGBM,3,1,0.3831
+T+P+S,LightGBM,3,2,0.3148
+T+P+S,LightGBM,3,3,0.3248
+T+P+S,LightGBM,3,4,0.3884
+T+P+S,LightGBM,4,0,0.2779
+T+P+S,LightGBM,4,1,0.3322
+T+P+S,LightGBM,4,2,0.3125
+T+P+S,LightGBM,4,3,0.393
+T+P+S,LightGBM,4,4,0.2935
+T+P+S,LogReg,0,0,0.272
+T+P+S,LogReg,0,1,0.3177
+T+P+S,LogReg,0,2,0.3232
+T+P+S,LogReg,0,3,0.4335
+T+P+S,LogReg,0,4,0.3023
+T+P+S,LogReg,1,0,0.2754
+T+P+S,LogReg,1,1,0.381
+T+P+S,LogReg,1,2,0.3447
+T+P+S,LogReg,1,3,0.3433
+T+P+S,LogReg,1,4,0.275
+T+P+S,LogReg,2,0,0.2938
+T+P+S,LogReg,2,1,0.3073
+T+P+S,LogReg,2,2,0.3766
+T+P+S,LogReg,2,3,0.3362
+T+P+S,LogReg,2,4,0.2692
+T+P+S,LogReg,3,0,0.3379
+T+P+S,LogReg,3,1,0.4141
+T+P+S,LogReg,3,2,0.3197
+T+P+S,LogReg,3,3,0.2873
+T+P+S,LogReg,3,4,0.318
+T+P+S,LogReg,4,0,0.3534
+T+P+S,LogReg,4,1,0.3485
+T+P+S,LogReg,4,2,0.3019
+T+P+S,LogReg,4,3,0.3137
+T+P+S,LogReg,4,4,0.3396
+T + shuffled P,LightGBM,0,0,0.2701
+T + shuffled P,LightGBM,0,1,0.3625
+T + shuffled P,LightGBM,0,2,0.3622
+T + shuffled P,LightGBM,0,3,0.3234
+T + shuffled P,LightGBM,0,4,0.2868
+T + shuffled P,LightGBM,1,0,0.2926
+T + shuffled P,LightGBM,1,1,0.3579
+T + shuffled P,LightGBM,1,2,0.3383
+T + shuffled P,LightGBM,1,3,0.2957
+T + shuffled P,LightGBM,1,4,0.2943
+T + shuffled P,LightGBM,2,0,0.2454
+T + shuffled P,LightGBM,2,1,0.3216
+T + shuffled P,LightGBM,2,2,0.3355
+T + shuffled P,LightGBM,2,3,0.3343
+T + shuffled P,LightGBM,2,4,0.3867
+T + shuffled P,LightGBM,3,0,0.3248
+T + shuffled P,LightGBM,3,1,0.3479
+T + shuffled P,LightGBM,3,2,0.32
+T + shuffled P,LightGBM,3,3,0.33
+T + shuffled P,LightGBM,3,4,0.3384
+T + shuffled P,LightGBM,4,0,0.3059
+T + shuffled P,LightGBM,4,1,0.2466
+T + shuffled P,LightGBM,4,2,0.281
+T + shuffled P,LightGBM,4,3,0.3817
+T + shuffled P,LightGBM,4,4,0.2915
+T + shuffled P,LogReg,0,0,0.2756
+T + shuffled P,LogReg,0,1,0.3105
+T + shuffled P,LogReg,0,2,0.2799
+T + shuffled P,LogReg,0,3,0.3681
+T + shuffled P,LogReg,0,4,0.2619
+T + shuffled P,LogReg,1,0,0.302
+T + shuffled P,LogReg,1,1,0.3565
+T + shuffled P,LogReg,1,2,0.3198
+T + shuffled P,LogReg,1,3,0.2308
+T + shuffled P,LogReg,1,4,0.2959
+T + shuffled P,LogReg,2,0,0.2925
+T + shuffled P,LogReg,2,1,0.3096
+T + shuffled P,LogReg,2,2,0.3124
+T + shuffled P,LogReg,2,3,0.344
+T + shuffled P,LogReg,2,4,0.2924
+T + shuffled P,LogReg,3,0,0.2877
+T + shuffled P,LogReg,3,1,0.2958
+T + shuffled P,LogReg,3,2,0.3514
+T + shuffled P,LogReg,3,3,0.2766
+T + shuffled P,LogReg,3,4,0.3046
+T + shuffled P,LogReg,4,0,0.3038
+T + shuffled P,LogReg,4,1,0.3009
+T + shuffled P,LogReg,4,2,0.2766
+T + shuffled P,LogReg,4,3,0.2605
+T + shuffled P,LogReg,4,4,0.3268

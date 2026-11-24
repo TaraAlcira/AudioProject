@@ -1,0 +1,77 @@
+hypothesis,group,reference,feature,predicted,reason,sex,n_group,n_ref,d,ci_low,ci_high,data,shap_rank,verdict
+L1 irregular vibration,laryngitis,healthy,S__a_n__jitter_local,↑,swollen folds vibrate irregularly,w,46,42,0.609,0.181,1.037,found,,"found, not used"
+L1 irregular vibration,laryngitis,healthy,S__a_n__jitter_local,↑,swollen folds vibrate irregularly,m,70,58,0.433,0.081,0.785,found,,"found, not used"
+L1 irregular vibration,laryngitis,healthy,T__jitter_local,↑,"same, mean over all recordings",w,46,42,0.767,0.334,1.201,found,55.0,"found, not used"
+L1 irregular vibration,laryngitis,healthy,T__jitter_local,↑,"same, mean over all recordings",m,70,58,0.758,0.397,1.118,found,81.0,"found, not used"
+L2 amplitude instability,laryngitis,healthy,S__a_n__shimmer_local,↑,swollen folds vibrate irregularly,w,46,42,0.754,0.321,1.187,found,,"found, not used"
+L2 amplitude instability,laryngitis,healthy,S__a_n__shimmer_local,↑,swollen folds vibrate irregularly,m,70,58,0.626,0.27,0.983,found,,"found, not used"
+L2 amplitude instability,laryngitis,healthy,T__shimmer_local,↑,"same, mean over all recordings",w,46,42,0.866,0.428,1.303,found,16.0,"found, not used"
+L2 amplitude instability,laryngitis,healthy,T__shimmer_local,↑,"same, mean over all recordings",m,70,58,0.746,0.386,1.105,found,10.0,found + used
+L3 noise,laryngitis,healthy,T__hnr_mean,↓,irregular vibration adds noise,w,46,42,-1.19,-1.644,-0.737,found,2.0,found + used
+L3 noise,laryngitis,healthy,T__hnr_mean,↓,irregular vibration adds noise,m,70,58,-0.743,-1.102,-0.383,found,2.0,found + used
+L3 noise,laryngitis,healthy,S__phrase__cpp_voiced_mean,↓,less clear harmonics in speech,w,46,42,-0.837,-1.273,-0.401,found,,"found, not used"
+L3 noise,laryngitis,healthy,S__phrase__cpp_voiced_mean,↓,less clear harmonics in speech,m,70,58,-0.844,-1.208,-0.481,found,,"found, not used"
+L4 lower pitch,laryngitis,healthy,S__a_n__f0_mean,↓,heavier folds vibrate slower,w,46,42,-0.513,-0.938,-0.088,found,,"found, not used"
+L4 lower pitch,laryngitis,healthy,S__a_n__f0_mean,↓,heavier folds vibrate slower,m,70,58,-0.169,-0.518,0.18,not found,,not found
+L5 contact varies,laryngitis,healthy,P__egg_shape_irreg,↑,contact pattern changes cycle to cycle,w,46,42,0.333,-0.088,0.755,not found,104.0,not found
+L5 contact varies,laryngitis,healthy,P__egg_shape_irreg,↑,contact pattern changes cycle to cycle,m,70,58,0.808,0.446,1.17,found,105.0,"found, not used"
+L6 smaller range,laryngitis,healthy,C__range_MEAN,↓,stiff swollen folds limit pitch range,w,46,42,-0.621,-1.049,-0.192,found,18.0,"found, not used"
+L6 smaller range,laryngitis,healthy,C__range_MEAN,↓,stiff swollen folds limit pitch range,m,70,58,-0.176,-0.525,0.173,not found,22.0,not found
+R1 incomplete closure,recurrent_laryngeal_paralysis,healthy,S__a_n__egg_cq_mean,↓,paralysed fold: shorter contact,w,102,42,0.508,0.144,0.873,opposite,,opposite
+R1 incomplete closure,recurrent_laryngeal_paralysis,healthy,S__a_n__egg_cq_mean,↓,paralysed fold: shorter contact,m,51,58,0.61,0.225,0.995,opposite,,opposite
+R1 incomplete closure,recurrent_laryngeal_paralysis,healthy,T__egg_cq_mean,↓,"same, mean over all recordings",w,102,42,0.546,0.181,0.91,opposite,108.0,opposite
+R1 incomplete closure,recurrent_laryngeal_paralysis,healthy,T__egg_cq_mean,↓,"same, mean over all recordings",m,51,58,0.368,-0.012,0.747,not found,111.0,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,S__a_n__h1_h2_db,↑,air leak strengthens the fundamental,w,102,42,0.158,-0.202,0.518,not found,,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,S__a_n__h1_h2_db,↑,air leak strengthens the fundamental,m,51,58,-0.022,-0.398,0.354,not found,,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,T__logRelF0-H1-H2_sma3nz_amean,↑,"same, eGeMAPS",w,102,42,-0.028,-0.387,0.332,not found,119.0,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,T__logRelF0-H1-H2_sma3nz_amean,↑,"same, eGeMAPS",m,51,58,-0.011,-0.387,0.366,not found,118.0,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,T__hammarbergIndexV_sma3nz_amean,↑,steeper spectral tilt,w,102,42,0.139,-0.22,0.499,not found,,not found
+R2 breathy,recurrent_laryngeal_paralysis,healthy,T__hammarbergIndexV_sma3nz_amean,↑,steeper spectral tilt,m,51,58,0.257,-0.121,0.635,not found,,not found
+R3 noise,recurrent_laryngeal_paralysis,healthy,T__hnr_mean,↓,air leak adds noise,w,102,42,-0.992,-1.369,-0.615,found,66.0,"found, not used"
+R3 noise,recurrent_laryngeal_paralysis,healthy,T__hnr_mean,↓,air leak adds noise,m,51,58,-1.22,-1.629,-0.81,found,60.0,"found, not used"
+R3 noise,recurrent_laryngeal_paralysis,healthy,T__cpps,↓,air leak adds noise,w,102,42,-1.056,-1.435,-0.676,found,7.0,found + used
+R3 noise,recurrent_laryngeal_paralysis,healthy,T__cpps,↓,air leak adds noise,m,51,58,-1.473,-1.897,-1.049,found,5.0,found + used
+R4 less pitch control,recurrent_laryngeal_paralysis,healthy,C__range_MEAN,↓,cannot tense the paralysed fold,w,101,42,-0.381,-0.743,-0.018,found,62.0,"found, not used"
+R4 less pitch control,recurrent_laryngeal_paralysis,healthy,C__range_MEAN,↓,cannot tense the paralysed fold,m,51,58,-0.473,-0.855,-0.092,found,53.0,"found, not used"
+R4 less pitch control,recurrent_laryngeal_paralysis,healthy,C__up_MEAN,↓,cannot reach high pitch,w,102,42,-0.286,-0.647,0.075,not found,106.0,not found
+R4 less pitch control,recurrent_laryngeal_paralysis,healthy,C__up_MEAN,↓,cannot reach high pitch,m,51,58,-0.228,-0.606,0.149,not found,85.0,not found
+R5 quality cost going high,recurrent_laryngeal_paralysis,healthy,C__cpps_cost_up_MEAN,↑,voice degrades more when pushed,w,102,42,0.323,-0.038,0.684,not found,101.0,not found
+R5 quality cost going high,recurrent_laryngeal_paralysis,healthy,C__cpps_cost_up_MEAN,↑,voice degrades more when pushed,m,51,58,0.275,-0.103,0.653,not found,99.0,not found
+R6 voice breaks,recurrent_laryngeal_paralysis,healthy,S__phrase__voice_breaks_pct,↑,"weak closure, voicing drops out",w,102,42,0.098,-0.261,0.458,not found,,not found
+R6 voice breaks,recurrent_laryngeal_paralysis,healthy,S__phrase__voice_breaks_pct,↑,"weak closure, voicing drops out",m,51,58,0.581,0.197,0.966,found,,"found, not used"
+H1 pressed: long contact,hyperfunctional_dysphonia,healthy,S__a_n__egg_cq_mean,↑,folds squeezed together longer,w,123,42,0.225,-0.126,0.576,not found,,not found
+H1 pressed: long contact,hyperfunctional_dysphonia,healthy,S__a_n__egg_cq_mean,↑,folds squeezed together longer,m,43,58,-0.552,-0.954,-0.151,opposite,,opposite
+H1 pressed: long contact,hyperfunctional_dysphonia,healthy,T__egg_cq_mean,↑,"same, mean over all recordings",w,123,42,0.17,-0.181,0.521,not found,40.0,not found
+H1 pressed: long contact,hyperfunctional_dysphonia,healthy,T__egg_cq_mean,↑,"same, mean over all recordings",m,43,58,-0.474,-0.873,-0.074,opposite,36.0,opposite
+H2 pressed: weak fundamental,hyperfunctional_dysphonia,healthy,S__a_n__h1_h2_db,↓,pressed voice,w,123,42,-0.021,-0.371,0.329,not found,,not found
+H2 pressed: weak fundamental,hyperfunctional_dysphonia,healthy,S__a_n__h1_h2_db,↓,pressed voice,m,43,58,0.254,-0.142,0.65,not found,,not found
+H2 pressed: weak fundamental,hyperfunctional_dysphonia,healthy,T__logRelF0-H1-H2_sma3nz_amean,↓,"same, eGeMAPS",w,123,42,0.296,-0.055,0.648,not found,48.0,not found
+H2 pressed: weak fundamental,hyperfunctional_dysphonia,healthy,T__logRelF0-H1-H2_sma3nz_amean,↓,"same, eGeMAPS",m,43,58,-0.257,-0.653,0.14,not found,25.0,not found
+H3 pressed: flat tilt,hyperfunctional_dysphonia,healthy,S__a_n__alpha_ratio_db,↑,more high-frequency energy,w,123,42,-0.073,-0.423,0.278,not found,,not found
+H3 pressed: flat tilt,hyperfunctional_dysphonia,healthy,S__a_n__alpha_ratio_db,↑,more high-frequency energy,m,43,58,-0.279,-0.675,0.117,not found,,not found
+H3 pressed: flat tilt,hyperfunctional_dysphonia,healthy,T__hammarbergIndexV_sma3nz_amean,↓,"same, eGeMAPS",w,123,42,0.387,0.035,0.74,opposite,,opposite
+H3 pressed: flat tilt,hyperfunctional_dysphonia,healthy,T__hammarbergIndexV_sma3nz_amean,↓,"same, eGeMAPS",m,43,58,0.422,0.023,0.821,opposite,,opposite
+H4 no lesion,hyperfunctional_dysphonia,healthy,T__jitter_local,≈,no structural lesion,w,123,42,0.334,-0.019,0.686,not found,70.0,not found
+H4 no lesion,hyperfunctional_dysphonia,healthy,T__jitter_local,≈,no structural lesion,m,43,58,0.606,0.203,1.009,not found,90.0,not found
+F1 no lesion,functional_dysphonia,healthy,T__jitter_local,≈,no structural lesion,w,59,42,0.444,0.043,0.844,not found,23.0,not found
+F1 no lesion,functional_dysphonia,healthy,T__jitter_local,≈,no structural lesion,m,33,58,0.493,0.059,0.926,not found,38.0,not found
+F2 varies between tasks,functional_dysphonia,healthy,P__inconsistency_adj,↑,functional problem comes and goes,w,59,42,0.035,-0.36,0.431,not found,75.0,not found
+F2 varies between tasks,functional_dysphonia,healthy,P__inconsistency_adj,↑,functional problem comes and goes,m,33,58,0.261,-0.168,0.69,not found,76.0,not found
+P1 no lesion,psychogenic_dysphonia,healthy,T__jitter_local,≈,no structural lesion,w,38,42,0.447,0.003,0.892,not found,111.0,not found
+P1 no lesion,psychogenic_dysphonia,healthy,T__jitter_local,≈,no structural lesion,m,15,58,0.933,0.346,1.521,not found,109.0,not found
+P2 varies between tasks,psychogenic_dysphonia,healthy,P__inconsistency_adj,↑,voice varies with the task,w,38,42,0.009,-0.43,0.448,not found,2.0,"used, not found"
+P2 varies between tasks,psychogenic_dysphonia,healthy,P__inconsistency_adj,↑,voice varies with the task,m,15,58,0.263,-0.307,0.832,not found,2.0,"used, not found"
+P2 varies between tasks,psychogenic_dysphonia,healthy,C__range_CV,↑,pitch range differs between vowels,w,38,42,0.371,-0.071,0.814,not found,48.0,not found
+P2 varies between tasks,psychogenic_dysphonia,healthy,C__range_CV,↑,pitch range differs between vowels,m,15,58,0.839,0.255,1.423,found,47.0,"found, not used"
+P3 worse in speech,psychogenic_dysphonia,healthy,P__sentence_vowel_gap,↑,worse in speech than in a vowel,w,38,42,-0.107,-0.546,0.332,not found,39.0,not found
+P3 worse in speech,psychogenic_dysphonia,healthy,P__sentence_vowel_gap,↑,worse in speech than in a vowel,m,15,58,-0.208,-0.777,0.361,not found,73.0,not found
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,S__a_n__egg_cq_mean,↓,open (paralysis) vs closed (pressed),w,102,123,0.332,0.068,0.596,opposite,,opposite
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,S__a_n__egg_cq_mean,↓,open (paralysis) vs closed (pressed),m,51,43,0.995,0.565,1.425,opposite,,opposite
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,T__egg_cq_mean,↓,"same, mean over all recordings",w,102,123,0.44,0.174,0.706,opposite,108.0,opposite
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,T__egg_cq_mean,↓,"same, mean over all recordings",m,51,43,0.673,0.256,1.09,opposite,111.0,opposite
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,T__logRelF0-H1-H2_sma3nz_amean,↑,breathy vs pressed,w,102,123,-0.29,-0.554,-0.026,opposite,119.0,opposite
+T1 breathy vs pressed,recurrent_laryngeal_paralysis,hyperfunctional_dysphonia,T__logRelF0-H1-H2_sma3nz_amean,↑,breathy vs pressed,m,51,43,0.22,-0.187,0.627,not found,118.0,not found
+T2 rough vs breathy,laryngitis,recurrent_laryngeal_paralysis,T__logRelF0-H1-H2_sma3nz_amean,↓,"laryngitis rough, paralysis breathy",w,46,102,0.04,-0.308,0.388,not found,19.0,not found
+T2 rough vs breathy,laryngitis,recurrent_laryngeal_paralysis,T__logRelF0-H1-H2_sma3nz_amean,↓,"laryngitis rough, paralysis breathy",m,70,51,-0.117,-0.479,0.244,not found,14.0,"used, not found"
+T2 rough vs breathy,laryngitis,recurrent_laryngeal_paralysis,T__egg_cq_mean,↑,swollen folds still close,w,46,102,-0.113,-0.462,0.235,not found,11.0,"used, not found"
+T2 rough vs breathy,laryngitis,recurrent_laryngeal_paralysis,T__egg_cq_mean,↑,swollen folds still close,m,70,51,0.021,-0.34,0.382,not found,9.0,"used, not found"
