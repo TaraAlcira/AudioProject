@@ -74,6 +74,23 @@ PHYS_GROUPS = [
 ]
 
 
+# Readable names of the feature blocks, for the demo and the report figures
+BLOCK_NAMES = {"T": "voice quality", "C": "pitch control", "P": "physiology", "S": "per-task detail"}
+SET_NAMES = {"P only": "Physiology only (P)",
+             "T + shuffled P": "Voice quality + shuffled physiology (control)"}
+
+
+def set_label(name):
+    """'T+C+P' -> 'Voice quality + pitch control + physiology (T+C+P)'; other names are kept."""
+    if name in SET_NAMES:
+        return SET_NAMES[name]
+    parts = name.split("+")
+    if not all(p in BLOCK_NAMES for p in parts):
+        return name
+    words = " + ".join(BLOCK_NAMES[p] for p in parts)
+    return f"{words[0].upper()}{words[1:]} ({name})"
+
+
 def phys_group(col):
     name = col.split("__", 1)[1] if "__" in col else col
     for g, pat in PHYS_GROUPS:
