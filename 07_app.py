@@ -232,7 +232,13 @@ def physiology_bottom(label):
                     for m, a in p["found"])
     found = (f'<div class="small" style="margin-top:2px">Predicted from physiology, confirmed in our data</div>'
              f'<div>{chips}</div>' if chips else "")
-    return f'{found}<div class="pill" style="background:{c}">{p["stat"]}</div>'
+    if ": AUC " in p["stat"]:                             # "Healthy vs paralysis: AUC 0.92" -> number + label
+        what, auc = p["stat"].split(": AUC ")
+        res = (f'<div class="rn" style="color:{c}">{auc}<span class="u">AUC</span></div>'
+               f'<div class="rl">{what}</div>')
+    else:
+        res = f'<div class="rl">{p["stat"]}</div>'
+    return f'{found}<div class="result" style="border-color:{c}">{res}</div>'
 
 
 def verdict_html(r, proba, classes):
@@ -243,11 +249,11 @@ def verdict_html(r, proba, classes):
     return (f'<div class="small" style="margin-top:0">Model prediction</div>'
             f'<div class="verdict"><div class="big" style="color:{COLOR[pred]}">{LONG[pred]}</div>'
             f'<div class="pct" style="color:{COLOR[pred]}">{p:.0%}</div></div>{badge}'
-            f'<div class="small">Speaker {r.speaker_id} · {SEX[r.sex]}, {r.age:.0f} y · never seen in training</div>')
+            f'<div class="small">Speaker {r.speaker_id}, {SEX[r.sex]}, {r.age:.0f} years<br>Never seen in training</div>')
 
 
 def compare_html(r, match):
-    who = (f"Speaker {match[0].speaker_id} · {SEX[match[0].sex]}, {match[0].age:.0f} y"
+    who = (f"Speaker {match[0].speaker_id}, {SEX[match[0].sex]}, {match[0].age:.0f} years"
            if match else "no matched recording found")
     return (f'<div class="cmp"><span class="dot" style="background:{COLOR["healthy"]}"></span><b>Healthy</b>'
             f'<span class="muted">&nbsp;{who}</span></div>'
@@ -430,7 +436,7 @@ def analyse(store, key):
 # ----------------------------------------------------------------------------------------------
 HERO = Path(__file__).absolute().parent / "assets" / "hero.png"
 TEAM = "Shéylle Green & Tara Splint"
-COURSE = "Audio Processing and Indexing · Leiden University"
+COURSE = "Audio Processing and Indexing<br>Leiden University"
 LAV = "#F1EEFB"            # soft lavender band
 SHORT_NAME = {"recurrent_laryngeal_paralysis": "Paralysis", "laryngitis": "Laryngitis",
               "hyperfunctional_dysphonia": "Hyperfunctional", "healthy": "Healthy"}
@@ -485,7 +491,7 @@ def hero_html():
     img = (f'<div class="heroimg">{_img(HERO, "FOLDS")}</div>' if HERO.exists() else
            '<div class="heroimg fallback"><h1>FOLDS</h1><p>Feature-based Observation of Laryngeal '
            'Disorder Signatures</p></div>')
-    stats = "".join(f'<div class="stat"><div class="n">{n}</div><div class="l">{u} · {lab}</div></div>'
+    stats = "".join(f'<div class="stat"><div class="n">{n}<span class="u">{u}</span></div><div class="l">{lab}</div></div>'
                     for n, u, lab, _ in HEADLINE)
     quad = "".join(f'<figure>{_img(ASSETS / f"closeup_{lab}.png", LONG[lab])}<figcaption style="color:{COLOR[lab]}">'
                    f'{SHORT_NAME[lab]}</figcaption><p>{PHYS[lab]["folds"]}</p></figure>'
@@ -544,8 +550,8 @@ ICONS = {
 
 
 def method_html():
-    steps = [("mic", "Voice data", "775 speakers · 6 diagnoses<br>microphone + EGG · 13 recordings"),
-             ("wave", "Features", "155 interpretable features<br>voice quality · pitch control · physiology"),
+    steps = [("mic", "Voice data", "775 speakers, 6 diagnoses<br>microphone + EGG, 13 recordings"),
+             ("wave", "Features", "155 interpretable features<br>voice quality, pitch control, physiology"),
              ("tree", "LightGBM", "speaker-independent evaluation<br>156 speakers held out"),
              ("check", "Signatures", "SHAP per diagnosis<br>38 physiological predictions")]
     svg = lambda k: (f'<svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="white" '  # noqa: E731
@@ -558,8 +564,8 @@ def method_html():
             f'<footer><div><div class="brand">FOLDS</div><p>Feature-based Observation of<br>Laryngeal Disorder '
             f'Signatures</p></div><div><h5>Team</h5><p>{TEAM}</p><p>{COURSE}</p></div>'
             f'<div><h5>Data</h5><p>Saarbrücken Voice Database</p><p>microphone + EGG recordings</p></div>'
-            f'<div><h5>Explore</h5><p><a href="#question">Question</a> · <a href="#explore">Explore</a></p>'
-            f'<p><a href="#findings">Findings</a> · <a href="#method">Method</a></p></div></footer>')
+            f'<div class="flinks"><h5>Explore</h5><a href="#question">Question</a><a href="#explore">Explore</a>'
+            f'<a href="#findings">Findings</a><a href="#method">Method</a></div></footer>')
 
 
 # ----------------------------------------------------------------------------------------------
@@ -609,18 +615,21 @@ footer.svelte-1rjryqp, .built-with, .show-api {{display: none !important;}}
 .band {{padding: 96px {PAD}; scroll-margin-top: 58px;}}
 .band.center {{text-align: center;}}
 .band.dark {{background: {INK};}}
+#explore {{padding-top: 60px !important; padding-bottom: 40px !important;}}
 .band.quote {{background: {LAV}; padding-top: 80px; padding-bottom: 80px;}}
 .band.split {{display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;}}
 .band.split .media img {{width: 100%; display: block;}}
 .kicker {{font-size: 12.5px; letter-spacing: 2.2px; text-transform: uppercase; color: {VIOLET};
           font-weight: 600; margin-bottom: 14px;}}
-.kicker.light {{color: #C7B5F5;}}
+.kicker.light {{color: #C7B5F5; font-size: 15px !important; letter-spacing: 2.6px;}}
 .display, .band h2 {{font-family: {SERIF}; font-weight: 300; color: {INK}; letter-spacing: -.3px; margin: 0;}}
 .band .display {{font-size: 44px; line-height: 1.2; max-width: 980px; margin: 0 auto;}}
 .band.split h2 {{font-size: 40px; line-height: 1.15; margin-bottom: 20px;}}
 .light, .display.light {{color: white !important;}}
 .lead {{font-size: 17.5px; line-height: 1.7; color: {MUTED}; max-width: 720px; margin: 22px auto 0 auto;}}
 .lead.light {{color: #C9D3EA !important;}}
+#question .lead {{margin-top: 45px !important;}}
+#question {{padding-bottom: 0px !important;}}
 .band p {{font-size: 16.5px; line-height: 1.75; color: #4A5368;}}
 .btn {{display: inline-block; margin-top: 34px; background: {INK}; color: white !important; text-decoration: none;
        font-size: 12.5px; letter-spacing: 1.8px; text-transform: uppercase; padding: 15px 30px; border-radius: 2px;}}
@@ -628,9 +637,13 @@ footer.svelte-1rjryqp, .built-with, .show-api {{display: none !important;}}
 .stats {{display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 80px; border-top: 1px solid #E6E8F0;}}
 .stat {{padding: 30px 12px 0 12px;}}
 .stat .n {{font-family: {SERIF}; font-weight: 300; font-size: 56px; color: {INK}; line-height: 1;}}
+.stat .n .u {{font-family: {SANS}; font-size: 13px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase;
+              color: {MUTED}; margin-left: 8px;}}
 .stat .l {{font-size: 13.5px; color: {MUTED}; margin-top: 10px; letter-spacing: .2px;}}
 blockquote {{font-family: {SERIF}; font-weight: 300; font-size: 34px; line-height: 1.4; color: {INK};
-             max-width: 900px; margin: 0 auto; quotes: none;}}
+             max-width: 900px; margin: 0 auto !important; quotes: none; text-align: center !important;
+             padding: 0 !important; border: none !important;}}
+.band.quote .cite {{text-align: center !important;}}
 .cite {{margin-top: 22px; font-size: 12.5px; letter-spacing: 2px; text-transform: uppercase; color: {MUTED};}}
 .finding {{padding: 18px 0; border-top: 1px solid #E6E8F0;}}
 .finding h3 {{font-family: {SERIF}; font-weight: 400; font-size: 21px; margin: 0 0 6px 0;}}
@@ -646,6 +659,8 @@ blockquote {{font-family: {SERIF}; font-weight: 300; font-size: 34px; line-heigh
 .gallery figcaption {{font-family: {SERIF}; font-size: 19px; margin-top: 14px;}}
 .gallery p {{font-size: 14px; margin: 4px 0 0 0; color: {MUTED};}}
 .msteps {{display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-top: 64px;}}
+.mstep {{text-align: center;}}
+.mstep svg {{display: block; margin: 0 auto !important;}}
 .mstep h4 {{font-family: {SERIF}; font-weight: 400; font-size: 22px; color: white; margin: 18px 0 8px 0;}}
 .mstep p {{color: #AFBBD6 !important; font-size: 14.5px; line-height: 1.6; margin: 0;}}
 footer {{display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding: 56px {PAD} 64px {PAD};
@@ -653,10 +668,17 @@ footer {{display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; pad
 footer h5 {{font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: {INK}; margin: 4px 0 10px 0;}}
 footer p {{font-size: 13.5px; color: {MUTED}; margin: 4px 0; line-height: 1.6;}}
 footer a {{color: {VIOLET}; text-decoration: none;}}
+footer .flinks, footer .flinks a {{text-align: left !important; justify-content: flex-start !important;}}
+footer .flinks a {{display: block; font-size: 13.5px; line-height: 1.6; margin: 4px 0 !important; padding: 0 !important;}}
+footer .flinks a:hover {{text-decoration: underline;}}
 
 /* explorer: open layout, no boxes */
 .xsec {{padding: 56px {PAD} 8px {PAD} !important; gap: 72px !important; background: white;}}
 .xsec.tight {{padding-top: 24px !important;}}
+.xsec.stack {{gap: 14px !important;}}
+.pick {{align-items: flex-end !important; gap: 20px !important;}}
+.pick .go, .pick button.go {{height: 42px !important; min-height: 42px !important; margin-bottom: 2px;
+        font-weight: 600 !important; letter-spacing: .4px; border-radius: 6px !important;}}
 .xsec.rule {{border-top: 1px solid #EEF0F5;}}
 .xbtns {{background: {INK}; padding: 0 {PAD} 72px {PAD} !important; gap: 14px !important; margin-top: -1px;}}
 button.ex, .ex button {{background: transparent !important; color: white !important; font-family: {SANS};
@@ -664,7 +686,8 @@ button.ex, .ex button {{background: transparent !important; color: white !import
        border: 1px solid rgba(255,255,255,.45) !important; border-radius: 2px !important; min-height: 50px !important;
        box-shadow: none !important; transition: background .15s;}}
 button.ex:hover, .ex button:hover {{background: rgba(255,255,255,.1) !important;}}
-.xacc {{margin: 28px {PAD} 0 {PAD} !important; border: none !important; border-bottom: 1px solid #EEF0F5 !important;
+.xacc {{width: auto !important; max-width: none !important; box-sizing: border-box;
+        margin: 28px {PAD} 0 {PAD} !important; border: none !important; border-bottom: 1px solid #EEF0F5 !important;
         border-radius: 0 !important;}}
 .eyebrow {{font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;}}
 .diag {{font-family: {SERIF}; font-weight: 400; font-size: 36px; line-height: 1.15; margin: 0 0 14px 0;}}
@@ -679,6 +702,10 @@ button.ex:hover, .ex button:hover {{background: rgba(255,255,255,.1) !important;
         font-weight: 600; font-size: 15px;}}
 .pill {{display: inline-block; width: fit-content; margin-top: 18px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase;
         color: white; padding: 9px 16px; border-radius: 2px; font-weight: 600;}}
+.result {{border-left: 3px solid; padding: 4px 0 4px 16px; margin-top: 22px;}}
+.result .rn {{font-family: {SERIF}; font-weight: 300; font-size: 36px; line-height: 1.1;}}
+.result .rn .u {{font-family: {SANS}; font-size: 12px; font-weight: 600; letter-spacing: 1.6px; color: {MUTED}; margin-left: 8px;}}
+.result .rl {{font-size: 14.5px; color: #4A5368; margin-top: 4px;}}
 .verdict {{display: block;}}
 .big {{font-family: {SERIF}; font-weight: 400; font-size: 34px; line-height: 1.15;}}
 .pct {{font-family: {SERIF}; font-weight: 300; font-size: 88px; line-height: 1; margin: 6px 0 4px 0;}}
@@ -705,7 +732,7 @@ def build_ui(store):
     style_kw = dict(theme=gr.themes.Base(primary_hue="violet", font=[gr.themes.GoogleFont("Inter"), "sans-serif"]),
                     css=CSS)
     v6 = int(gr.__version__.split(".")[0]) >= 6          # Gradio 6 takes theme/css in launch()
-    blocks_kw = dict(title="FOLDS · Feature-based Observation of Laryngeal Disorder Signatures",
+    blocks_kw = dict(title="FOLDS – Feature-based Observation of Laryngeal Disorder Signatures",
                      **({} if v6 else style_kw))
 
     with gr.Blocks(**blocks_kw) as demo:
@@ -718,10 +745,10 @@ def build_ui(store):
                             if label in store.examples:
                                 ex_btns.append((gr.Button(name, elem_classes=["ex", f"ex-{label}"]), label))
         with gr.Accordion("Or choose any unseen speaker yourself", open=False, elem_classes="xacc"):
-            with gr.Row():
-                diag = gr.Dropdown(diag_choices, value="All", label="True diagnosis")
-                spk = gr.Dropdown(first, value=first[0][1], label="Speaker")
-                btn = gr.Button("Analyse", variant="primary")
+            with gr.Row(elem_classes="pick"):
+                diag = gr.Dropdown(diag_choices, value="All", label="True diagnosis", scale=2)
+                spk = gr.Dropdown(first, value=first[0][1], label="Speaker", scale=3)
+                btn = gr.Button("Analyse", variant="primary", scale=0, min_width=160, elem_classes="go")
 
         with gr.Row(elem_classes=["xsec", "wide"]):             # disorder | prediction
             with gr.Column(scale=6):
@@ -734,7 +761,7 @@ def build_ui(store):
                 verdict = gr.HTML()
                 proba = gr.Plot(show_label=False, container=False)
 
-        with gr.Column(elem_classes=["xsec", "wide", "bg-lav"]):   # listen and look: vowel + sentence
+        with gr.Column(elem_classes=["xsec", "wide", "bg-lav", "stack"]):   # listen and look: vowel + sentence
             h2 = gr.HTML()
             gr.HTML('<div class="caption" style="max-width:760px"><h3>Listen and look</h3>A typical healthy '
                     'voice of the same sex and age next to this speaker. Clean harmonics show as horizontal '
