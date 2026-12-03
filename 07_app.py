@@ -680,7 +680,9 @@ footer .flinks a:hover {{text-decoration: underline;}}
 .pick .go, .pick button.go {{height: 42px !important; min-height: 42px !important; margin-bottom: 2px;
         font-weight: 600 !important; letter-spacing: .4px; border-radius: 6px !important;}}
 .xsec.rule {{border-top: 1px solid #EEF0F5;}}
-.xbtns {{background: {INK}; padding: 0 {PAD} 72px {PAD} !important; gap: 14px !important; margin-top: -1px;}}
+.xbtns {{background: {INK}; padding: 0 {PAD} 72px {PAD} !important; gap: 14px !important; margin-top: -1px;
+          display: grid !important; grid-template-columns: repeat(3, 1fr);}}
+.xbtns > * {{min-width: 0 !important; width: 100% !important;}}
 button.ex, .ex button {{background: transparent !important; color: white !important; font-family: {SANS};
        font-size: 13px !important; font-weight: 600 !important; letter-spacing: 1.4px; text-transform: uppercase;
        border: 1px solid rgba(255,255,255,.45) !important; border-radius: 2px !important; min-height: 50px !important;
