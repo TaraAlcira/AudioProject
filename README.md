@@ -8,6 +8,116 @@ sustained /a/, /i/, /u/ at normal, high, low and gliding pitch, plus one sentenc
 recurrent laryngeal paralysis (Rekurrensparese), laryngitis, hyperfunctional, functional and
 psychogenic dysphonia.
 
+**Just want to see the demo?** Go to [Run the demo](#run-the-demo-about-10-minutes-the-first-time).
+
+## Run the demo (about 10 minutes the first time)
+
+The repository contains everything the demo needs: the trained model (`results/`), the pictures (`assets/`)
+and the voice recordings it plays (`demo_wav/`, 1,316 short WAV files of the 156 unseen speakers and all
+healthy speakers). You do **not** need the Saarbrücken Voice Database or the `data/` folder.
+
+### What you need first
+
+- **Python 3.10 or newer.** Check in a terminal: `python --version`.
+  No Python? Install it from [python.org](https://www.python.org/downloads/); on Windows tick
+  **"Add python.exe to PATH"** in the installer.
+- **Git** ([git-scm.com](https://git-scm.com/downloads)), or download the code as a ZIP (step 1).
+- **Chrome, Edge or Firefox**, and a microphone for *Try your own voice*.
+
+### Step 1: get the code with the recordings
+
+Either with Git (recommended, the recordings come with it):
+
+```
+git clone <repository URL>
+cd AudioProject
+```
+
+or on GitHub: green **Code** button → **Download ZIP**, unzip it and open a terminal in the unzipped folder
+(Windows: open the folder in File Explorer, type `powershell` in the address bar and press Enter).
+
+Check that the recordings are there: the folder `demo_wav` should contain 329 numbered folders.
+
+### Step 2: start the demo
+
+**Easiest: double-click the start script** in the project folder:
+
+| Windows | Mac / Linux |
+|---|---|
+| `run_demo.bat` | `run_demo.sh` (in a terminal: `bash run_demo.sh`) |
+
+The first time it creates a private Python environment (`.venv`) and installs the packages (a few minutes);
+after that it starts straight away.
+
+**Or by hand**, in a terminal in the project folder:
+
+Windows (PowerShell):
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python 07_app.py
+```
+
+Mac / Linux:
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python 07_app.py
+```
+
+Next time only the last line is needed.
+
+### Step 3: open it
+
+Wait until the terminal prints
+
+```
+Running on local URL:  http://127.0.0.1:7860
+```
+
+(about a minute: the quick vowel models train at start-up), then open **http://127.0.0.1:7860** in your browser.
+Keep the terminal open while you use the demo; close it or press `Ctrl+C` to stop.
+
+### Step 4: use it
+
+1. **Explore an unseen speaker:** in the dark *Try it* band, click a diagnosis (Paralysis, Laryngitis, …).
+   The page fills with that speaker: the disorder, the model's prediction, their vowel and sentence next to a
+   matched healthy voice (press ▶ to listen), the EGG vocal-fold cycle, how far they are from healthy, and
+   why the model decided. *Or choose any unseen speaker yourself* opens all 156.
+2. **Try your own voice:** scroll to *Try your own voice*.
+   1. Choose a vowel (/a/ works best), your sex and your age.
+   2. Press ▶ on the example to hear what to do.
+   3. Under *Your recording* press the microphone button, **allow microphone access** when the browser asks,
+      hold the vowel steadily for about 3 seconds, and press stop.
+   4. Press **Analyse my voice**. You get *within the healthy range*, *borderline* or *signs of a voice
+      disorder*, a table of your measures next to healthy speakers of your sex and age, and your spectrogram
+      next to a healthy one. You can also upload a WAV/MP3 file instead of recording.
+
+   Record in a quiet room, about 20 cm from the microphone, at a normal pitch and loudness.
+
+### Showing it to others
+
+| Start it with | Who can open it |
+|---|---|
+| `python 07_app.py` | only this computer |
+| `python 07_app.py --share` | anyone, via the printed `https://….gradio.live` link, for up to 72 hours while this computer keeps running the app (microphone works too) |
+| `python 07_app.py --host 0.0.0.0` | other devices on the same Wi-Fi, at `http://<this computer's IP>:7860` (no microphone: browsers only allow it on `localhost` or `https`) |
+
+(With the start script: `run_demo.bat --share` or `bash run_demo.sh --share`.)
+
+### If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| `python` is not recognised | install Python with "Add to PATH" ticked, then open a new terminal (on Windows `py` also works) |
+| `No final model at results/model/final/...` | the model is missing: `git pull` (or download the ZIP again) |
+| "recording not found" under a spectrogram, no ▶ audio | `demo_wav/` is missing or empty: `git pull`, or download the ZIP again |
+| `Gradio is not installed` | run the install line of step 2 again |
+| *Could not analyse the recording* | `.\.venv\Scripts\python -m pip install opensmile praat-parselmouth` (Mac: `.venv/bin/python -m pip ...`) |
+| The microphone button does nothing | allow the microphone for 127.0.0.1 in the browser's site settings (lock icon next to the address) |
+| `address already in use` / port 7860 busy | the demo is already running in another terminal; or start with `--port 7861` |
+| A healthy voice comes out *borderline* | look at the measures table: low HNR or CPPS means background noise; record closer, in a quieter room |
+
 ## Project structure
 
 ```
@@ -17,6 +127,7 @@ psychogenic dysphonia.
 04_dataset.py           one row per speaker episode -> results/dataset/dataset.csv
 05_model.py             ablation of feature blocks, vowels vs sentence, final model, hold-out test, SHAP
 06_physiology.py        severity vs type, pairwise separability, physiology scorecard, EGG cycles
+run_demo.bat / .sh      start the demo (creates .venv and installs packages the first time)
 07_app.py               FOLDS demo (Gradio): landing page, explore unseen speakers, record your own /a/, /i/ or /u/
 export_demo_audio.py    copies the audio the demo needs into demo_wav/ (hold-out + healthy, /a/ /i/ /u/, sentence)
 lib/                    shared code:
@@ -38,63 +149,7 @@ Feature blocks (column prefixes in `dataset.csv`):
 | **P** physiology | EGG cycle shape (closing speed, cycle irregularity, EGG periodicity, mic–EGG agreement) + consistency across tasks (7) |
 | **S** per-task detail | Praat, spectral and EGG measures kept per task instead of averaged (198) |
 
-## Run the demo
-
-Everything the demo needs is in this repository: the trained model and features (`results/`), the pictures
-(`assets/`) and a small audio copy (`demo_wav/`). You do not need the Saarbrücken Voice Database.
-
-**1. Get the code** (once)
-
-```bash
-git clone <repository URL>
-cd <repository folder>
-```
-
-**2. Install Python packages** (once; Python 3.10 or newer)
-
-```bash
-python -m venv .venv
-source .venv/bin/activate            # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-**3. Start the demo**
-
-```bash
-python 07_app.py
-```
-
-Wait until it prints `Running on local URL: http://127.0.0.1:7860` (the first start takes about a
-minute while the quick vowel models train), then open that address in Chrome, Edge or Firefox.
-Stop it with `Ctrl+C`.
-
-**Using the demo:** click a diagnosis in *Try it* to open an unseen speaker, scroll through the sections,
-or open *Or choose any unseen speaker yourself*. In *Try your own voice*, choose a vowel, your sex and age,
-listen to the example, press the microphone, hold the vowel for 3 seconds, stop, and press
-*Analyse my voice*. Allow microphone access when the browser asks.
-
-**Showing it to others**
-
-| Command | Who can open it |
-|---|---|
-| `python 07_app.py` | only this computer |
-| `python 07_app.py --host 0.0.0.0` | other devices on the same network, at `http://<this computer's IP>:7860` |
-| `python 07_app.py --share` | anyone, via the printed `https://….gradio.live` link, for about 72 hours while this computer runs the app |
-
-The microphone only works over `localhost` or `https`, so on other devices use the `--share` link.
-
-**Troubleshooting**
-
-| Problem | Fix |
-|---|---|
-| `No final model at results/model/final/...` | `git pull`; `results/model/final/` must be in the repository |
-| "recording not found" under a spectrogram | `demo_wav/` is missing: `git pull` |
-| `Gradio is not installed` | activate the environment (step 2) and `pip install -r requirements.txt` |
-| *Could not analyse the recording* | `pip install opensmile praat-parselmouth` |
-| Port 7860 in use | `python 07_app.py --port 7861` |
-| A healthy voice comes out borderline | look at the measures table: low HNR or CPPS usually means background noise; record closer to the microphone in a quiet room |
-
-## Run the full pipeline (needs the database)
+## Run the full pipeline (only with the database)
 
 ```bash
 pip install -r requirements.txt          # ffmpeg must be on PATH for step 2
@@ -105,7 +160,7 @@ python 03_features.py --workers 8        # skips parts that are already done
 python 04_dataset.py
 python 05_model.py --set "T+C+P"
 python 06_physiology.py
-python export_demo_audio.py              # refresh demo_wav/ (then commit it)
+python export_demo_audio.py              # refresh demo_wav/ for the demo, then commit it
 python 07_app.py
 ```
 
