@@ -1,26 +1,3 @@
-"""
-FOLDS demo: Feature-based Observation of Laryngeal Disorder Signatures.
-
-Demo app. Pick a hold-out speaker the model has never seen and compare them with a
-matched healthy speaker (same sex, similar age, a typical healthy voice):
-  Row 1  physiology of the disorder | healthy vs this speaker: listen + spectrograms | model prediction
-  Row 2  vocal-fold contact (EGG cycle) | key voice measures vs healthy | why (TreeSHAP per physiological group)
-Quick links (buttons) open one example per diagnosis. Fixed speakers are set in GUIDED; for the
-others the app picks the most confident hold-out speaker that is classified correctly and has an
-EGG cycle and a recording.
-
-Vocal-fold pictures: assets/folds/<diagnosis>.png, drawn by  python lib/larynx_art.py  (the app runs without them).
-
-Landing page (assets/hero.png) -> explore an unseen speaker -> try your own voice -> key findings -> method.
-
-"Try your own voice": the visitor records a sustained /a/, /i/ or /u/ and a small one-vowel model
-(lib/quick_vowel.py, microphone features only) estimates healthy vs voice disorder.
-
-Usage:  python 07_app.py                 local:   http://127.0.0.1:7860
-        python 07_app.py --share         public:  a https://....gradio.live link (about 72 hours)
-        python 07_app.py --host 0.0.0.0  other devices on the same network
-On Hugging Face Spaces the host and port come from GRADIO_SERVER_NAME / GRADIO_SERVER_PORT.
-"""
 import json
 import os
 import warnings
@@ -44,9 +21,7 @@ warnings.filterwarnings("ignore")
 ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
-# ----------------------------------------------------------------------------------------------
-# Content (short on purpose: one screen, no paragraphs)
-# ----------------------------------------------------------------------------------------------
+# Content 
 COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
          "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4",
          "psychogenic_dysphonia": "#13897F"}
@@ -122,10 +97,7 @@ plt.rcParams.update({
     "axes.edgecolor": "#9CA3AF", "axes.labelcolor": INK, "xtick.color": "#4B5563", "ytick.color": INK,
     "figure.facecolor": "none", "axes.facecolor": "none", "savefig.facecolor": "none", "figure.dpi": 110})
 
-
-# ----------------------------------------------------------------------------------------------
 # Data and model (loaded once)
-# ----------------------------------------------------------------------------------------------
 class _Ref:
     """Stand-in speaker, used to pick a typical healthy example voice of one sex."""
     def __init__(self, sex, age=45):
@@ -448,10 +420,7 @@ def analyse(store, key):
             p(hv), p(wav_v), figs[0], p(hs), p(wav_s), figs[1],
             verdict_html(r, proba, store.classes), figs[2], figs[3], figs[4], figs[5])
 
-
-# ----------------------------------------------------------------------------------------------
 # Landing page and static sections (editorial layout: full-width bands, split sections, no boxes)
-# ----------------------------------------------------------------------------------------------
 HERO = Path(__file__).absolute().parent / "assets" / "hero.png"
 TEAM = "Shéylle Green & Tara Splint"
 COURSE = "Audio Processing and Indexing<br>Leiden University"
@@ -498,9 +467,7 @@ def fig_pairwise():
     ax.spines["left"].set_visible(False)
     return fig
 
-# ----------------------------------------------------------------------------------------------
 # Your voice: record a sustained vowel and get a quick screening estimate
-# ----------------------------------------------------------------------------------------------
 YOU = VIOLET
 # measure, label, unit, scale, which direction means a less healthy voice
 YOU_MEASURES = [("cpps", "CPPS (clarity)", "dB", 1, "low"), ("hnr_mean", "HNR (harmonics vs noise)", "dB", 1, "low"),

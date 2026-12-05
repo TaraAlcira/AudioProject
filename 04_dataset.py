@@ -1,19 +1,8 @@
-"""
-Column prefixes (feature blocks):
-  T__  Voice quality: eGeMAPS + Praat + EGG, averaged over all of the episode's recordings
-  C__  Pitch control: within-speaker contrasts between normal, high and low pitch
-  P__  Physiology:
-         egg_rise_frac, egg_periodicity_med, mic_egg_agreement, egg_shape_irreg  (mean over sustained vowels)
-         inconsistency, inconsistency_adj, sentence_vowel_gap                    (consistency across tasks)
-  S__  Per-task detail, S__<task>__<feature>, once step 3 --part detail has been run
-"""
 import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
-
-from lib.config import (CONSISTENCY_FEATURES, CONSISTENCY_TASKS, OUT, PHYSIO_RECORDING, SUSTAINED,
-                        phys_group)
+from lib.config import (CONSISTENCY_FEATURES, CONSISTENCY_TASKS, OUT, PHYSIO_RECORDING, SUSTAINED, phys_group)
 
 KEY = ["speaker_id", "label"]
 META = {"speaker_id", "session_id", "sex", "age", "label", "fold", "utterance", "recording_type"}
