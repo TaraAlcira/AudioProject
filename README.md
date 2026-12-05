@@ -1,6 +1,7 @@
-# Which acoustic features separate one voice disorder from another, and do they match voice physiology?
+# FOLDS: which acoustic features separate one voice disorder from another, and do they match voice physiology?
 
 Audio Processing and Indexing (Leiden University), Shéylle Green and Tara Splint.
+FOLDS = Feature-based Observation of Laryngeal Disorder Signatures.
 
 We use the Saarbrücken Voice Database (SVD): microphone + electroglottograph (EGG) recordings of
 sustained /a/, /i/, /u/ at normal, high, low and gliding pitch, plus one sentence. Five diagnoses plus healthy:
@@ -10,29 +11,90 @@ psychogenic dysphonia.
 ## Project structure
 
 ```
-01_cohort.py       who is in the study, which sessions, folds (fold 0 = hold-out, never trained on)
-02_convert.py      SVD zips (.nsp / .egg) -> 50 kHz WAV
-03_features.py     features per recording (eGeMAPS, Praat, EGG, physiology, per-task detail)
-04_dataset.py      one row per speaker episode -> results/dataset/dataset.csv
-05_model.py        ablation of feature blocks, vowels vs sentence, final model, hold-out test, SHAP
-06_physiology.py   severity vs type, pairwise separability, physiology scorecard, EGG cycles
-07_app.py          demo: pick an unseen speaker, listen, see the prediction and why
-lib/               shared code: config.py (all settings), features.py, features_detail.py, models.py,
-                   cohort_base.csv (base batch of speakers)
-results/           everything the scripts produce (pushed to GitHub)
-data/              SVD zips, Metadata.xlsx, WAVs (NOT in git)
+01_cohort.py            who is in the study, which sessions, folds (fold 0 = hold-out, never trained on)
+02_convert.py           SVD zips (.nsp / .egg) -> 50 kHz 16-bit WAV
+03_features.py          features per recording (eGeMAPS, Praat, EGG, physiology, per-task detail)
+04_dataset.py           one row per speaker episode -> results/dataset/dataset.csv
+05_model.py             ablation of feature blocks, vowels vs sentence, final model, hold-out test, SHAP
+06_physiology.py        severity vs type, pairwise separability, physiology scorecard, EGG cycles
+07_app.py               FOLDS demo (Gradio): landing page, explore unseen speakers, record your own /a/, /i/ or /u/
+export_demo_audio.py    copies the audio the demo needs into demo_wav/ (hold-out + healthy, /a/ /i/ /u/, sentence)
+lib/                    shared code:
+                          config.py (all settings), features.py, features_detail.py, models.py,
+                          quick_vowel.py (the demo's one-vowel models), larynx_art.py (vocal-fold drawings),
+                          cohort_base.csv (base batch of speakers)
+assets/                 demo images: hero.png, folds/*.png (drawn by python lib/larynx_art.py)
+results/                everything the scripts produce (pushed to GitHub)
+demo_wav/               small 16 kHz audio copy so the demo runs from a fresh clone (pushed to GitHub)
+data/                   SVD zips, Metadata.xlsx, WAVs (NOT in git)
 ```
 
 Feature blocks (column prefixes in `dataset.csv`):
 
 | Block | What it measures |
 |---|---|
-| **T** voice quality | 88 eGeMAPS + 5 Praat (F0, jitter, shimmer, HNR, CPPS) + 5 EGG, averaged over the speaker's recordings |
-| **C** pitch control | how those measures change from normal to high and low pitch on the same vowel |
-| **P** physiology | EGG cycle shape (closing speed, periodicity, mic-EGG agreement, cycle irregularity) + consistency across tasks |
-| **S** per-task detail | Praat, spectral and EGG measures kept per task instead of averaged |
+| **T** voice quality | 88 eGeMAPS + 5 Praat (F0, jitter, shimmer, HNR, CPPS) + 4 EGG (mean and SD of contact quotient, EGG F0, period variation), averaged over the speaker's recordings (97 features) |
+| **C** pitch control | how those measures change from normal to high and low pitch on the same vowel (51) |
+| **P** physiology | EGG cycle shape (closing speed, cycle irregularity, EGG periodicity, mic–EGG agreement) + consistency across tasks (7) |
+| **S** per-task detail | Praat, spectral and EGG measures kept per task instead of averaged (198) |
 
-## How to run
+## Run the demo
+
+Everything the demo needs is in this repository: the trained model and features (`results/`), the pictures
+(`assets/`) and a small audio copy (`demo_wav/`). You do not need the Saarbrücken Voice Database.
+
+**1. Get the code** (once)
+
+```bash
+git clone <repository URL>
+cd <repository folder>
+```
+
+**2. Install Python packages** (once; Python 3.10 or newer)
+
+```bash
+python -m venv .venv
+source .venv/bin/activate            # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**3. Start the demo**
+
+```bash
+python 07_app.py
+```
+
+Wait until it prints `Running on local URL: http://127.0.0.1:7860` (the first start takes about a
+minute while the quick vowel models train), then open that address in Chrome, Edge or Firefox.
+Stop it with `Ctrl+C`.
+
+**Using the demo:** click a diagnosis in *Try it* to open an unseen speaker, scroll through the sections,
+or open *Or choose any unseen speaker yourself*. In *Try your own voice*, choose a vowel, your sex and age,
+listen to the example, press the microphone, hold the vowel for 3 seconds, stop, and press
+*Analyse my voice*. Allow microphone access when the browser asks.
+
+**Showing it to others**
+
+| Command | Who can open it |
+|---|---|
+| `python 07_app.py` | only this computer |
+| `python 07_app.py --host 0.0.0.0` | other devices on the same network, at `http://<this computer's IP>:7860` |
+| `python 07_app.py --share` | anyone, via the printed `https://….gradio.live` link, for about 72 hours while this computer runs the app |
+
+The microphone only works over `localhost` or `https`, so on other devices use the `--share` link.
+
+**Troubleshooting**
+
+| Problem | Fix |
+|---|---|
+| `No final model at results/model/final/...` | `git pull`; `results/model/final/` must be in the repository |
+| "recording not found" under a spectrogram | `demo_wav/` is missing: `git pull` |
+| `Gradio is not installed` | activate the environment (step 2) and `pip install -r requirements.txt` |
+| *Could not analyse the recording* | `pip install opensmile praat-parselmouth` |
+| Port 7860 in use | `python 07_app.py --port 7861` |
+| A healthy voice comes out borderline | look at the measures table: low HNR or CPPS usually means background noise; record closer to the microphone in a quiet room |
+
+## Run the full pipeline (needs the database)
 
 ```bash
 pip install -r requirements.txt          # ffmpeg must be on PATH for step 2
@@ -43,10 +105,12 @@ python 03_features.py --workers 8        # skips parts that are already done
 python 04_dataset.py
 python 05_model.py --set "T+C+P"
 python 06_physiology.py
-python 07_app.py                         # opens the demo at http://127.0.0.1:7860
+python export_demo_audio.py              # refresh demo_wav/ (then commit it)
+python 07_app.py
 ```
 
-Every step reads the previous step's output from `results/`, so you can start at any step.
+Every step reads the previous step's output from `results/`, so you can start at any step. The demo uses
+`data/wav/` when it exists and `demo_wav/` otherwise.
 
 ## Research questions and where they are answered
 
@@ -61,9 +125,9 @@ Every step reads the previous step's output from `results/`, so you can start at
 
 ## Methods in short
 
-- **Cohort:** 775 episodes (speaker × diagnosis), 156 of them in the hold-out. The base batch includes healthy speakers batched by age, plus all patients that pass the inclusion rules.
+- **Cohort:** 775 episodes (speaker × diagnosis) from 758 speakers, 156 episodes in the hold-out. Healthy speakers are batched by age (30 under 30, 65 aged 30–39, 100 aged 40+), plus all patients that pass the inclusion rules.
 - **Evaluation:**
-  - Speaker-grouped, stratified 5-fold CV, repeated 5 times, on folds 1–4. The hold-out is tested once.
+  - Speaker-grouped, stratified 5-fold CV, repeated 5 times, on folds 1–4 (25 splits). The hold-out is tested once.
   - UAR (balanced accuracy) is the main metric; chance is 0.167.
   - Every set is compared with an age + sex baseline, because the healthy speakers are younger on average.
 - **No leakage:** within-sex normalisation against healthy speakers, the consistency measures and the correlation-based feature reduction (|Spearman| > 0.9) are all fitted inside each training fold.
@@ -71,13 +135,14 @@ Every step reads the previous step's output from `results/`, so you can start at
 
 ## Results
 
-Final model: T+C+P (voice quality + pitch control + physiology), LightGBM. No feature set was
-significantly better than another, so the set was chosen to answer the physiology question.
+Final model: T+C+P (voice quality + pitch control + physiology), LightGBM. No feature set was significantly
+better than another (best: T+S, CV UAR 0.340), so T+C+P was chosen for interpretability: it is the smallest set
+that contains block P, needed to test whether the model uses the physiology features.
 
 - **Classification on unseen speakers is modest.**
-  - Hold-out UAR is 0.318 (95% CI 0.26–0.38); chance is 0.167. CV UAR of all real feature sets is 0.32–0.34.
-  - Age + sex alone reach 0.313. Per-task detail (S) adds nothing on top of the averaged features.
-  - Recall: healthy 0.64, recurrent laryngeal paralysis 0.64, hyperfunctional 0.40, laryngitis 0.19, functional 0.05, psychogenic 0.
+  - Hold-out UAR is 0.318 (95% CI 0.26–0.38); chance is 0.167. CV UAR of all acoustic feature sets is 0.32–0.34.
+  - Age + sex alone reach 0.313, and no feature set beats this significantly. The two succeed on different classes.
+  - Hold-out recall: healthy 0.64, recurrent laryngeal paralysis 0.64, hyperfunctional 0.40, laryngitis 0.19, functional 0.05, psychogenic 0.
 - **Organic disorders separate well, functional ones do not** (pairwise AUC, voice features vs age + sex only):
 
   | Pair | Voice features | Age + sex |
@@ -85,21 +150,53 @@ significantly better than another, so the set was chosen to answer the physiolog
   | Healthy vs paralysis | 0.92 | 0.76 |
   | Healthy vs laryngitis | 0.83 | 0.61 |
   | Paralysis vs hyperfunctional | 0.82 | 0.67 |
-  | Functional vs psychogenic vs hyperfunctional | 0.58–0.63 | 0.62–0.65 |
+  | Pairs among functional, psychogenic, hyperfunctional | 0.58–0.63 | 0.62–0.65 |
 
-  The organic separations remain after removing the severity axis.
-- **Laryngitis matches physiology:** jitter and shimmer are up, and HNR and sentence CPP are down, in both sexes and with both extraction methods. HNR and shimmer are among the model's top features.
+  The organic separations remain after removing the severity axis (largest change 0.07).
+- **Laryngitis matches physiology:** jitter and shimmer are up, and HNR and sentence CPP are down, in both sexes. HNR and shimmer are among the model's top features.
 - **Recurrent laryngeal paralysis shows the air-leak signature:** CPPS and HNR are much lower (d ≈ −1 to −1.5) and the pitch range is smaller. EGG cycle irregularity and EGG periodicity are its top model features.
-- **Recurrent laryngeal paralysis does not look breathy:** H1–H2 and spectral tilt are unchanged.
-- **The EGG contact quotient is higher in paralysis, not lower.** The average EGG cycle never fully opens, which is either compensation by the healthy fold or an artefact of a relative EGG measure.
+- **Recurrent laryngeal paralysis does not look breathy:** H1–H2 and the Hammarberg index are unchanged.
+- **The EGG contact quotient is higher in paralysis, not lower.** The average EGG cycle does not return to the healthy baseline during the open phase, which points to compensation or to an artefact of a threshold-based CQ.
 - **Hyperfunctional dysphonia shows no "pressed voice" signature.** In men, the contact quotient and spectral tilt even go the opposite way.
 - **Functional and psychogenic dysphonia** differ little from healthy. The model uses inconsistency across tasks for psychogenic dysphonia, but the group difference is not significant.
 - **Vowels vs sentence:** any single recording gives CV UAR 0.25–0.28; one /a/ at normal pitch equals the sentence
   (0.274 vs 0.281). The five sustained vowels together reach 0.318, a trend over the sentence (+0.037, p = 0.05,
   not significant after Holm correction), and adding the sentence and glide adds nothing (+0.002).
+- **Physiology scorecard:** 23 of 76 tests (38 predictions × sex) found, 12 opposite; laryngitis 15 of 18 found.
 
-Limitations: small hold-out classes (9 psychogenic speakers); severity is removed as one linear axis only;
-the EGG contact quotient is relative to each cycle's amplitude.
+Limitations: one database of German speakers; small hold-out classes (9 psychogenic, 22 functional); severity is
+removed as one linear axis only; the EGG contact quotient uses a fixed 25% threshold relative to each cycle.
+
+## Demo: "Try your own voice"
+
+The visitor chooses a vowel (/a/, /i/ or /u/), sex and age, listens to a typical healthy example, records
+3 seconds (or uploads a file) and gets: *within the healthy range*, *borderline* or *signs of a voice disorder*;
+a table of their CPPS, HNR, jitter, shimmer, pitch variation and F0 next to the 90% range of healthy speakers
+of the same sex and age (±10 years); the same as a plot; and a spectrogram next to the healthy example.
+
+The main model needs 13 microphone + EGG recordings, so `lib/quick_vowel.py` trains one small model per vowel
+at start-up (folds 1–4). It is built to survive a laptop or phone microphone:
+
+- **Microphone-robust features only (15):** Praat CPPS, HNR, jitter, shimmer and F0, plus the eGeMAPS
+  jitter, shimmer and HNR, pitch and loudness *variation* and H1–H2 / H1–A3. Absolute loudness, sound level,
+  MFCCs, spectral slopes and formant amplitudes are left out: another microphone shifts them, which made
+  healthy visitors look disordered.
+- **Age and sex as inputs**, features normalised within sex against healthy speakers; logistic regression.
+- **Threshold set on healthy speakers:** borderline above the 85th percentile of healthy speakers'
+  out-of-fold scores, flagged above the 95th. The result is shown as that percentile, not as an
+  overconfident probability.
+- **Browser audio processing off:** noise suppression, automatic gain and echo cancellation would change
+  the noise and perturbation measures, so the page asks the browser for unprocessed microphone audio.
+
+On the 156 hold-out speakers (age + sex alone: AUC 0.75):
+
+| Vowel | AUC | Healthy called healthy | Disorders flagged (borderline or above) |
+|---|---|---|---|
+| /a/ | 0.84 | 94% | 54% |
+| /u/ | 0.78 | 91% | 47% |
+| /i/ | 0.77 | 85% | 46% |
+
+It is a demonstration, not a medical test: background noise, a cold or a tired voice also raise the score.
 
 ## Who did what
 
