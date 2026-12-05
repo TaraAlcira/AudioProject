@@ -1,18 +1,3 @@
-"""
-Can the diagnosis be predicted on unseen speakers, and which features does the model use?
-
-  A. Ablation: every feature block on the same speakers, CV splits and model, all fitting inside the
-     training fold. Differences use the corrected resampled t-test (Nadeau & Bengio 2003).
-       T  voice quality (eGeMAPS + Praat + EGG)    C  pitch control (contrasts)
-       P  physiology (EGG shape + consistency)     S  per-task detail (once step 3 --part detail ran)
-     "T + shuffled P" is a control (same columns, rows permuted).
-     Run twice: without and with age + sex added to every set, to see what the voice adds beyond age.
-  C. Tasks: which recordings carry the information? Block S per task (each vowel task, the glide,
-     the sentence) and grouped (sustained vowels vs sentence), same splits and model as in A.
-  B. Final model: the chosen set, fitted on all CV speakers (folds 1-4), tested ONCE on the hold-out
-     (fold 0), then TreeSHAP per diagnosis and sex, summed into physiological groups.
-     Choice rule: of the sets not significantly worse than the best, the one with the fewest features.
-"""
 import argparse
 import json
 import time
