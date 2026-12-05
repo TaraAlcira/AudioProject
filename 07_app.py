@@ -1,11 +1,4 @@
 """
-Demo app: pick a hold-out speaker the model has never seen, listen, and see
-  * the recording: waveform and spectrogram
-  * the predicted diagnosis (probabilities) next to the true one
-  * why: the features that pushed the model towards its prediction (TreeSHAP of this speaker)
-  * this speaker vs healthy speakers of the same sex (aged 40+): key voice measures
-  * this speaker's average EGG cycle (vocal-fold contact) vs the healthy average
-.
 Usage:  python 07_app.py            then open the link it prints (http://127.0.0.1:7860)
 """
 import json
