@@ -2,7 +2,7 @@
 All settings and decisions of the project, in one place.
 
 Feature blocks (column prefixes in results/dataset/dataset.csv):
-  T  Voice quality   eGeMAPS (88) + 5 Praat + 5 EGG measures, averaged over a speaker's recordings
+  T  Voice quality   eGeMAPS (88) + 5 Praat + 4 EGG measures, averaged over a speaker's recordings
   C  Pitch control   how those measures change from normal to high/low pitch on the same vowel
   P  Physiology      EGG cycle shape (4 measures) + consistency of the voice across tasks (3)
   S  Per-task detail Praat, spectral and EGG measures kept per task instead of averaged
@@ -14,6 +14,7 @@ LIB = Path(__file__).absolute().parent            # .../AudioProject/lib
 ROOT = LIB.parent                                  # .../AudioProject
 OUT = ROOT / "results"                             # results, pushed to GitHub
 DATA = ROOT / "data"                               # raw zips + WAVs, NOT pushed (.gitignore)
+DEMO_WAV = ROOT / "demo_wav"                       # small audio copy for the demo, pushed (export_demo_audio.py)
 
 # ---------------------------------------------------------------------------
 # Cohort
@@ -65,12 +66,12 @@ PHYS_GROUPS = [
     ("Cost of pitch change", r"_cost_"),
     ("Vocal-fold contact (EGG)", r"egg|cq_shift"),
     ("Loudness / effort", r"loudness|equivalentsoundlevel"),
-    ("Formants / articulation", r"(^|_)f[123](frequency|bandwidth|amplitude)|(^|_)f[12]_(mean|sd)$"),
+    ("Formants / articulation", r"(^|_)f[123](frequency|bandwidth|amplitude)"),
     ("Perturbation (jitter/shimmer)", r"jitter|shimmer"),
     ("Noise / cepstral (HNR, CPP)", r"hnr|cpp|periodicity"),
-    ("Spectral tilt (breathy/pressed)", r"alpha|hammarberg|slope|h1-h2|h1_h2|h1-a3|lh_ratio"),
-    ("Voicing / breaks", r"voicedsegment|unvoicedsegment|unvoiced_frac|voice_breaks|failed_f0"),
+    ("Spectral tilt (breathy/pressed)", r"alpha|hammarberg|slope|h1-h2|h1-a3"),
     ("Pitch level & control", r"f0|semitone|range|(^|_)up_|down_|glide|updown"),
+    ("Voicing / breaks", r"voicedsegment|unvoicedsegment"),
 ]
 
 

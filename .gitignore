@@ -14,3 +14,7 @@ results/features_test/
 __pycache__/
 *.pyc
 .venv/
+
+!demo_wav/**/*.wav
+
+.venv/
