@@ -16,14 +16,6 @@ The repository contains everything the demo needs: the trained model (`results/`
 and the voice recordings it plays (`demo_wav/`, 1,316 short WAV files of the 156 unseen speakers and all
 healthy speakers). You do **not** need the Saarbrücken Voice Database or the `data/` folder.
 
-### What you need first
-
-- **Python 3.10 or newer.** Check in a terminal: `python --version`.
-  No Python? Install it from [python.org](https://www.python.org/downloads/); on Windows tick
-  **"Add python.exe to PATH"** in the installer.
-- **Git** ([git-scm.com](https://git-scm.com/downloads)), or download the code as a ZIP (step 1).
-- **Chrome, Edge or Firefox**, and a microphone for *Try your own voice*.
-
 ### Step 1: get the code with the recordings
 
 Either with Git (recommended, the recordings come with it):
