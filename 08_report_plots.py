@@ -1,6 +1,5 @@
 """
-Figures for the report, made from what steps 5 and 6 already saved (no refitting).
-
+Figures for the report
   1. Pairwise separability: voice features (with and without the severity axis) vs age + sex
      only, per pair of diagnoses.
   2. Recall per diagnosis: age + sex baseline vs the final model (CV).
@@ -13,8 +12,8 @@ import matplotlib
 import pandas as pd
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-from lib.models import CLASSES, OUT, SHORT  # noqa: E402
+import matplotlib.pyplot as plt 
+from lib.models import CLASSES, OUT, SHORT  
 
 FIG_DIR = OUT / "report"
 VOICE, AGE_SEX, HOLDOUT = "#4b3f8f", "#e07b39", "#a99fd6"
