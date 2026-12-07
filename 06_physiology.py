@@ -16,7 +16,7 @@ from sklearn.metrics import roc_auc_score  # noqa: E402
 from sklearn.model_selection import StratifiedGroupKFold  # noqa: E402
 
 from lib.models import (CLASSES, CONSISTENCY_OUT, OUT, SEED, SHORT, FoldConsistency,  # noqa: E402
-SexNormaliser, cluster_representatives, feature_sets, load_data, make_lgbm)
+SexNormaliser, cluster_representatives, feature_sets, load_data, make_lgbm, make_logreg)
 
 warnings.filterwarnings("ignore")
 PDIR = OUT / "physiology"
@@ -180,7 +180,7 @@ def pairwise(cv, cols, repeats):
                 res["full"].append(roc_auc_score(y, PairModel(cols).fit(tr, ref).proba(te, b)))
                 res["removed"].append(roc_auc_score(y, PairModel(cols, True).fit(tr, ref).proba(te, b)))
                 A = lambda x: pd.DataFrame({"age": x.age.values, "m": (x.sex == "m").astype(int).values})  # noqa: E731
-                m = make_lgbm().fit(A(tr), tr.label)
+                m = make_logreg().fit(A(tr), tr.label) 
                 res["agesex"].append(roc_auc_score(y, m.predict_proba(A(te))[:, list(m.classes_).index(b)]))
         rows.append({"class_a": a, "class_b": b, "n_a": int((d.label == a).sum()), "n_b": int((d.label == b).sum()),
                      "auc_full": np.mean(res["full"]), "auc_full_sd": np.std(res["full"]),
