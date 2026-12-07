@@ -13,7 +13,7 @@ Vocal-fold pictures: assets/folds/<diagnosis>.png, drawn by  python lib/larynx_a
 
 Landing page (assets/hero.jpg) -> explore an unseen speaker -> key findings -> method.
 
-Usage:  python 07_app.py            then open the link it prints (http://127.0.0.1:7860)
+Usage:  python 07_app.py,  then open the link it prints (http://127.0.0.1:7860)
 """
 import json
 import warnings
@@ -37,9 +37,7 @@ WAV_DIR = Path("/Volumes/PRO-G40/demo_wav")
 ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
-# ----------------------------------------------------------------------------------------------
-# Content (short on purpose: one screen, no paragraphs)
-# ----------------------------------------------------------------------------------------------
+# Content
 COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
          "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4",
          "psychogenic_dysphonia": "#13897F"}
@@ -116,9 +114,7 @@ plt.rcParams.update({
     "figure.facecolor": "none", "axes.facecolor": "none", "savefig.facecolor": "none", "figure.dpi": 110})
 
 
-# ----------------------------------------------------------------------------------------------
-# Data and model (loaded once)
-# ----------------------------------------------------------------------------------------------
+# Data and model
 class Store:
     def __init__(self):
         path = OUT / "model" / "final" / "final_model.joblib"
@@ -208,9 +204,7 @@ class Store:
         return None
 
 
-# ----------------------------------------------------------------------------------------------
-# Panels (HTML strings and matplotlib figures; no Gradio needed)
-# ----------------------------------------------------------------------------------------------
+# Panels
 def head(num, text, colour=INK):
     return f'<div class="eyebrow" style="color:{colour}">{text}</div>'
 
@@ -432,9 +426,7 @@ def analyse(store, key):
             verdict_html(r, proba, store.classes), figs[2], figs[3], figs[4], figs[5])
 
 
-# ----------------------------------------------------------------------------------------------
-# Landing page and static sections (editorial layout: full-width bands, split sections, no boxes)
-# ----------------------------------------------------------------------------------------------
+# Landing page and static sections
 HERO = Path(__file__).absolute().parent / "assets" / "hero.png"
 TEAM = "Shéylle Green & Tara Splint"
 COURSE = "Audio Processing and Indexing<br>Leiden University"
@@ -569,9 +561,7 @@ def method_html():
             f'<a href="#findings">Findings</a><a href="#method">Method</a></div></footer>')
 
 
-# ----------------------------------------------------------------------------------------------
 # Gradio interface
-# ----------------------------------------------------------------------------------------------
 SERIF = "'Fraunces', 'Georgia', serif"
 SANS = "'Inter', 'Helvetica Neue', Arial, sans-serif"
 PAD = "max(32px, calc((100vw - 1200px) / 2))"
