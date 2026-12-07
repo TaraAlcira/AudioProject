@@ -97,7 +97,7 @@ plt.rcParams.update({
     "axes.edgecolor": "#9CA3AF", "axes.labelcolor": INK, "xtick.color": "#4B5563", "ytick.color": INK,
     "figure.facecolor": "none", "axes.facecolor": "none", "savefig.facecolor": "none", "figure.dpi": 110})
 
-# Data and model (loaded once)
+# Data and model
 class _Ref:
     """Stand-in speaker, used to pick a typical healthy example voice of one sex."""
     def __init__(self, sex, age=45):
@@ -197,9 +197,7 @@ class Store:
         return None
 
 
-# ----------------------------------------------------------------------------------------------
-# Panels (HTML strings and matplotlib figures; no Gradio needed)
-# ----------------------------------------------------------------------------------------------
+# Panels
 def head(num, text, colour=INK):
     return f'<div class="eyebrow" style="color:{colour}">{text}</div>'
 
@@ -685,9 +683,7 @@ def method_html():
             f'<a href="#yourvoice">Your voice</a><a href="#findings">Findings</a><a href="#method">Method</a></div></footer>')
 
 
-# ----------------------------------------------------------------------------------------------
 # Gradio interface
-# ----------------------------------------------------------------------------------------------
 SERIF = "'Fraunces', 'Georgia', serif"
 SANS = "'Inter', 'Helvetica Neue', Arial, sans-serif"
 PAD = "max(32px, calc((100vw - 1200px) / 2))"
@@ -734,6 +730,7 @@ footer.svelte-1rjryqp, .built-with, .show-api {{display: none !important;}}
 .band.dark {{background: {INK};}}
 #explore {{padding-top: 60px !important; padding-bottom: 40px !important;}}
 .band.quote {{background: {LAV}; padding-top: 80px; padding-bottom: 80px;}}
+#yourvoice.band {{padding-top: 70px !important; padding-bottom: 70px !important;}}
 .band.split {{display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;}}
 .band.split .media img {{width: 100%; display: block;}}
 .kicker {{font-size: 12.5px; letter-spacing: 2.2px; text-transform: uppercase; color: {VIOLET};

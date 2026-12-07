@@ -13,9 +13,10 @@ Vocal-fold pictures: assets/folds/<diagnosis>.png, drawn by  python lib/larynx_a
 
 Landing page (assets/hero.jpg) -> explore an unseen speaker -> key findings -> method.
 
-Usage:  python 07_app.py            then open the link it prints (http://127.0.0.1:7860)
+Usage:  python 07_app.py,  then open the link it prints (http://127.0.0.1:7860)
 """
 import json
+import os
 import warnings
 from pathlib import Path
 
@@ -31,15 +32,14 @@ from scipy.io import wavfile  # noqa: E402
 
 from lib.config import DATA, OUT, phys_group  # noqa: E402
 from lib.models import CLASSES, SHORT, load_data  # noqa: E402
+from lib.quick_vowel import BORDER, DISORDER, VOWELS, clean_recording, train_all  # noqa: E402
 
 warnings.filterwarnings("ignore")
 WAV_DIR = Path("/Volumes/PRO-G40/demo_wav")
 ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
-# ----------------------------------------------------------------------------------------------
-# Content (short on purpose: one screen, no paragraphs)
-# ----------------------------------------------------------------------------------------------
+# Content
 COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
          "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4",
          "psychogenic_dysphonia": "#13897F"}
@@ -115,10 +115,13 @@ plt.rcParams.update({
     "axes.edgecolor": "#9CA3AF", "axes.labelcolor": INK, "xtick.color": "#4B5563", "ytick.color": INK,
     "figure.facecolor": "none", "axes.facecolor": "none", "savefig.facecolor": "none", "figure.dpi": 110})
 
+# Data and model
+class _Ref:
+    """Stand-in speaker, used to pick a typical healthy example voice of one sex."""
+    def __init__(self, sex, age=45):
+        self.speaker_id, self.label, self.sex, self.age = -1, f"example_{sex}", sex, age
 
-# ----------------------------------------------------------------------------------------------
-# Data and model (loaded once)
-# ----------------------------------------------------------------------------------------------
+
 class Store:
     def __init__(self):
         path = OUT / "model" / "final" / "final_model.joblib"
@@ -142,6 +145,10 @@ class Store:
         self.proba = self.fm.predict_proba(self.hold)
         self._match = {}
         self.examples = self.pick_examples()
+        rec = OUT / "features" / "features_recordings.csv"          # quick one-vowel models (your voice)
+        self.vowels = train_all(rec) if rec.exists() else {}
+        self.example_vowel = {(v, s): self.matched_healthy(_Ref(s), t)
+                              for v, t in VOWELS.items() if v in self.vowels for s in ("w", "m")}
 
     def has_cycle(self, r):
         return self.cycles is not None and (r.speaker_id, r.label) in self.cycles.index
@@ -208,9 +215,7 @@ class Store:
         return None
 
 
-# ----------------------------------------------------------------------------------------------
-# Panels (HTML strings and matplotlib figures; no Gradio needed)
-# ----------------------------------------------------------------------------------------------
+# Panels
 def head(num, text, colour=INK):
     return f'<div class="eyebrow" style="color:{colour}">{text}</div>'
 
@@ -274,11 +279,11 @@ def _spec(path, max_s=1.5):
     return t, f[keep] / 1000, D - D.max()
 
 
-def fig_compare(healthy_path, path, label, max_s=1.5):
+def fig_compare(healthy_path, path, label, max_s=1.5, name_right="This speaker", colour_right=None):
     """Healthy vs this speaker: two spectrograms on the same colour scale."""
     fig, axes = plt.subplots(1, 2, figsize=(11, 2.6), sharey=True, layout="constrained")
     for ax, p, name, col in [(axes[0], healthy_path, "Healthy", COLOR["healthy"]),
-                             (axes[1], path, "This speaker", COLOR[label])]:
+                             (axes[1], path, name_right, colour_right or COLOR[label])]:
         if p is None:
             ax.text(.5, .5, "recording not found", ha="center", va="center", transform=ax.transAxes, color=MUTED)
             ax.set_yticks([])
@@ -431,10 +436,7 @@ def analyse(store, key):
             p(hv), p(wav_v), figs[0], p(hs), p(wav_s), figs[1],
             verdict_html(r, proba, store.classes), figs[2], figs[3], figs[4], figs[5])
 
-
-# ----------------------------------------------------------------------------------------------
-# Landing page and static sections (editorial layout: full-width bands, split sections, no boxes)
-# ----------------------------------------------------------------------------------------------
+# Landing page and static sections
 HERO = Path(__file__).absolute().parent / "assets" / "hero.png"
 TEAM = "Shéylle Green & Tara Splint"
 COURSE = "Audio Processing and Indexing<br>Leiden University"
@@ -481,11 +483,141 @@ def fig_pairwise():
     ax.spines["left"].set_visible(False)
     return fig
 
+# Your voice: record a sustained vowel and get a quick screening estimate
+YOU = VIOLET
+# measure, label, unit, scale, which direction means a less healthy voice
+YOU_MEASURES = [("cpps", "CPPS (clarity)", "dB", 1, "low"), ("hnr_mean", "HNR (harmonics vs noise)", "dB", 1, "low"),
+                ("jitter_local", "Jitter (pitch wobble)", "%", 100, "high"),
+                ("shimmer_local", "Shimmer (loudness wobble)", "%", 100, "high"),
+                ("F0semitoneFrom27.5Hz_sma3nz_stddevNorm", "Pitch variation", "%", 100, "high"),
+                ("f0_mean", "Pitch (F0)", "Hz", 1, None)]
+VOWEL_HINT = {"a": '"aaaa" as in <i>father</i>', "i": '"eeee" as in <i>see</i>', "u": '"oooo" as in <i>food</i>'}
+ZONE = {"healthy": ("Within the healthy range", COLOR["healthy"]),
+        "borderline": ("Borderline", "#C98A0B"),
+        "disorder": ("Signs of a voice disorder", "#C8323C")}
+
+# Browsers clean up microphone audio by default (noise suppression, automatic gain, echo cancellation).
+# That changes exactly the noise and perturbation measures we analyse, so switch it off.
+MIC_JS = """<script>
+(() => { const md = navigator.mediaDevices; if (!md || !md.getUserMedia || md.__folds) return;
+  const orig = md.getUserMedia.bind(md);
+  md.getUserMedia = (c) => { if (c && c.audio) { const a = typeof c.audio === 'object' ? c.audio : {};
+      c = {...c, audio: {...a, echoCancellation: false, noiseSuppression: false, autoGainControl: false}}; }
+    return orig(c); };
+  md.__folds = true; })();
+</script>"""
+
+
+def you_band_html():
+    return ('<div id="yourvoice" class="band dark center">'
+            '<div class="kicker light">Your turn</div><h2 class="display light">Try your own voice</h2>'
+            '<p class="lead light">Hold one vowel for a few seconds and see how it compares with healthy '
+            'voices of your sex and age.</p></div>')
+
+
+def you_steps_html(vowel, scores):
+    sc = (f" On {scores['n_hold']} speakers it never saw, it recognises {scores['healthy_ok']:.0%} of healthy "
+          f"voices as healthy and flags {scores['disorder_found']:.0%} of disordered voices "
+          f"(AUC {scores['auc']:.2f})." if scores else "")
+    return (f'<div class="caption" style="max-width:none"><h3>Record a sustained /{vowel}/</h3>'
+            f'Listen to the example first. Then, in a quiet room about 20 cm from the microphone, hold '
+            f'{VOWEL_HINT[vowel]} at a comfortable pitch and loudness for 3 seconds. Use headphones or '
+            f'built-in speakers off, and avoid background noise.'
+            f'<p class="small">A small model that uses only this vowel, your sex and your age, and only measures '
+            f'that a different microphone hardly changes.{sc} A demonstration, not a medical test.</p></div>')
+
+
+def you_verdict_html(res, vowel):
+    head, col = ZONE[res["zone"]]
+    pct = round(100 * res["pct_healthy"])
+    line = (f'Disorder score at percentile <b>{pct}</b> of healthy speakers '
+            f'(borderline from {round(100 * BORDER)}, flagged from {round(100 * DISORDER)}).')
+    extra = (f'<div class="small">Closest pattern in the database: <b>{LONG[res["closest"]]}</b></div>'
+             if res["zone"] != "healthy" else "")
+    advice = ('<div class="small">Background noise, a cold or a tired voice also raise the score. If your voice '
+              'has been hoarse for more than three weeks, see a doctor.</div>' if res["zone"] != "healthy" else "")
+    return (f'<div class="small" style="margin-top:0">Quick /{vowel}/ model</div>'
+            f'<div class="verdict"><div class="big" style="color:{col}">{head}</div></div>'
+            f'<div class="small" style="font-size:15px;color:{INK}">{line}</div>{extra}{advice}')
+
+
+def you_table_html(model, feats, sex, age):
+    h = model.healthy_ref(sex, age)
+    rows = ""
+    for c, name, unit, k, bad in YOU_MEASURES:
+        if c not in h.columns:
+            continue
+        lo, hi = h[c].quantile([.05, .95]).values * k
+        fmt = lambda x, d={"Hz": 0, "dB": 1}.get(unit, 2): f"{x:.{d}f}"  # noqa: E731
+        v = feats.get(c, np.nan)
+        if pd.isna(v):
+            val, status, col = "–", "not measured", MUTED
+        else:
+            v *= k
+            val = fmt(v)
+            side = "low" if v < lo else "high" if v > hi else None
+            status = "typical" if side is None else ("lower" if side == "low" else "higher") + " than healthy"
+            col = COLOR["healthy"] if side is None else ("#C8323C" if side == bad else "#C98A0B")
+        rows += (f'<tr><td>{name}</td><td><b>{val}</b> {unit}</td><td>{fmt(lo)}–{fmt(hi)} {unit}</td>'
+                 f'<td style="color:{col};font-weight:600">{status}</td></tr>')
+    return (f'<table class="ytab"><tr><th>Measure</th><th>You</th><th>Healthy {SEXES[sex]} '
+            f'{h.age.min():.0f}–{h.age.max():.0f} y (90% range)</th><th></th></tr>{rows}</table>')
+
+
+def fig_you(model, feats, sex, age):
+    h = model.healthy_ref(sex, age)
+    meas = [(c, n) for c, n, *_ in YOU_MEASURES if c in h.columns and c != "f0_mean"][::-1]
+    fig, ax = plt.subplots(figsize=(6.8, 3.4), layout="constrained")
+    for i, (c, _) in enumerate(meas):
+        q = h[c].quantile([.05, .25, .5, .75, .95]).values
+        iqr = (q[3] - q[1]) or 1.0
+        z = lambda v: np.clip((v - q[2]) / iqr, -6, 6)  # noqa: E731
+        ax.plot([z(q[0]), z(q[4])], [i, i], color=COLOR["healthy"], alpha=.22, lw=13, solid_capstyle="round")
+        ax.plot([z(q[1]), z(q[3])], [i, i], color=COLOR["healthy"], alpha=.5, lw=13, solid_capstyle="round")
+        v = feats.get(c, np.nan)
+        if pd.notna(v):
+            ax.plot([0, z(v)], [i, i], color=YOU, lw=2)
+            ax.plot(z(v), i, "o", color=YOU, ms=12, mec="white", mew=2, zorder=3)
+    ax.axvline(0, color="#4B5563", lw=1)
+    ax.set_yticks(range(len(meas)), [n for _, n in meas])
+    ax.tick_params(axis="y", length=0)
+    ax.set_xlim(-6.6, 6.6)
+    ax.set_ylim(-.6, len(meas) - .4)
+    ax.set_xticks([-6, 0, 6], ["lower", "healthy median", "higher"])
+    ax.set_xlabel(f"green = healthy {SEXES[sex]} your age (50% / 90%),  purple = you", color=MUTED, fontsize=9.5)
+    ax.spines["left"].set_visible(False)
+    return fig
+
+
+def analyse_voice(store, path, sex, vowel, age):
+    """Returns (verdict html, measures table html, spectrogram fig, measures fig)."""
+    msg = lambda t: (f'<div class="small" style="margin-top:0">{t}</div>', "", None, None)  # noqa: E731
+    model = store.vowels.get(vowel)
+    if model is None:
+        return msg("The quick vowel model needs results/features/features_recordings.csv.")
+    if not path:
+        return msg(f"Record or upload a sustained /{vowel}/ first.")
+    if age is None or not 18 <= age <= 100:
+        return msg("Enter your age (18 to 100): the database only has adults.")
+    clean, secs = clean_recording(path)
+    if clean is None:
+        return msg(f"The recording is too short or silent ({secs:.1f} s of voice). Hold the /{vowel}/ for 3 seconds.")
+    try:
+        res = model.predict(clean, sex, age)
+    except Exception as e:                                   # missing openSMILE/Praat, unreadable audio, ...
+        return msg(f"Could not analyse the recording: {e}")
+    example = store.example_vowel.get((vowel, sex))
+    figs = [fig_compare(example[1] if example else None, clean, "healthy", 1.5, "You", YOU),
+            fig_you(model, res["features"], sex, age)]
+    for f in figs:
+        plt.close(f)
+    return (you_verdict_html(res, vowel), you_table_html(model, res["features"], sex, age), *figs)
+
 
 def nav_html():
     return ('<nav id="topnav"><a class="brand" href="#top">FOLDS</a>'
             '<div class="links"><a href="#question">Question</a><a href="#explore">Explore</a>'
-            '<a href="#findings">Findings</a><a href="#method">Method</a></div></nav>')
+            '<a href="#yourvoice">Your voice</a><a href="#findings">Findings</a><a href="#method">Method</a></div></nav>')
 
 
 def hero_html():
@@ -566,12 +698,10 @@ def method_html():
             f'Signatures</p></div><div><h5>Team</h5><p>{TEAM}</p><p>{COURSE}</p></div>'
             f'<div><h5>Data</h5><p>Saarbrücken Voice Database</p><p>microphone + EGG recordings</p></div>'
             f'<div class="flinks"><h5>Explore</h5><a href="#question">Question</a><a href="#explore">Explore</a>'
-            f'<a href="#findings">Findings</a><a href="#method">Method</a></div></footer>')
+            f'<a href="#yourvoice">Your voice</a><a href="#findings">Findings</a><a href="#method">Method</a></div></footer>')
 
 
-# ----------------------------------------------------------------------------------------------
 # Gradio interface
-# ----------------------------------------------------------------------------------------------
 SERIF = "'Fraunces', 'Georgia', serif"
 SANS = "'Inter', 'Helvetica Neue', Arial, sans-serif"
 PAD = "max(32px, calc((100vw - 1200px) / 2))"
@@ -618,6 +748,7 @@ footer.svelte-1rjryqp, .built-with, .show-api {{display: none !important;}}
 .band.dark {{background: {INK};}}
 #explore {{padding-top: 60px !important; padding-bottom: 40px !important;}}
 .band.quote {{background: {LAV}; padding-top: 80px; padding-bottom: 80px;}}
+#yourvoice.band {{padding-top: 70px !important; padding-bottom: 70px !important;}}
 .band.split {{display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;}}
 .band.split .media img {{width: 100%; display: block;}}
 .kicker {{font-size: 12.5px; letter-spacing: 2.2px; text-transform: uppercase; color: {VIOLET};
@@ -716,6 +847,11 @@ button.ex:hover, .ex button:hover {{background: rgba(255,255,255,.1) !important;
          font-weight: 700; padding: 6px 0; border-bottom: 2px solid;}}
 .badge.ok {{color: #15803D;}}
 .badge.no {{color: #B45309;}}
+.ytab {{border-collapse: collapse; margin-top: 18px; width: 100%; font-size: 14px;}}
+.ytab th {{text-align: left; font-size: 11.5px; letter-spacing: 1.2px; text-transform: uppercase; color: {MUTED};
+           font-weight: 600; padding: 6px 10px 6px 0; border-bottom: 1px solid #E6E8F0; background: none !important;}}
+.ytab td {{padding: 7px 10px 7px 0; border: none !important; border-bottom: 1px solid #EEF0F5 !important;
+           color: {INK}; background: none !important;}}
 .cmp {{display: inline-block; font-size: 15px; color: {INK}; margin: 0 28px 6px 0;}}
 .dot {{display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px;}}
 .gradio-container .block, .gradio-container .form {{border: none !important; box-shadow: none !important;
@@ -733,7 +869,7 @@ def build_ui(store):
     diag_choices = [("All diagnoses", "All")] + [(LONG[c], c) for c in CLASSES]
     first = store.choices()
     style_kw = dict(theme=gr.themes.Base(primary_hue="violet", font=[gr.themes.GoogleFont("Inter"), "sans-serif"]),
-                    css=CSS)
+                    css=CSS, head=MIC_JS)
     v6 = int(gr.__version__.split(".")[0]) >= 6          # Gradio 6 takes theme/css in launch()
     blocks_kw = dict(title="FOLDS – Feature-based Observation of Laryngeal Disorder Signatures",
                      **({} if v6 else style_kw))
@@ -808,6 +944,31 @@ def build_ui(store):
                         'pushed the model towards its answer, grouped by physiology. Longer coloured bars '
                         'mattered more.</div>')
 
+        if store.vowels:                                         # your voice: dark band + recorder
+            gr.HTML(you_band_html(), elem_classes="bare")
+            first_v = next(iter(store.vowels))
+            with gr.Row(elem_classes=["xsec", "wide", "bg-lav"]):
+                with gr.Column(scale=5):
+                    you_steps = gr.HTML(you_steps_html(first_v, store.vowels[first_v].scores))
+                    with gr.Row():
+                        you_vowel = gr.Radio([(f"/{v}/", v) for v in store.vowels], value=first_v, label="Vowel")
+                        you_sex = gr.Radio([("Woman", "w"), ("Man", "m")], value="w", label="Sex")
+                        you_age = gr.Number(value=30, minimum=18, maximum=100, precision=0, label="Age")
+                    ex = store.example_vowel.get((first_v, "w"))
+                    you_example = gr.Audio(value=str(ex[1]) if ex else None, type="filepath", interactive=False,
+                                           label=f"Example: a healthy /{first_v}/ (woman)")
+                    you_audio = gr.Audio(sources=["microphone", "upload"], type="filepath", label="Your recording")
+                    you_btn = gr.Button("Analyse my voice", variant="primary", elem_classes="go")
+                with gr.Column(scale=5):
+                    you_verdict = gr.HTML('<div class="small" style="margin-top:0">Your result appears here.</div>')
+                    you_table = gr.HTML()
+            with gr.Column(elem_classes=["xsec", "wide", "stack"]):
+                gr.HTML('<div class="caption" style="max-width:760px"><h3>You vs a healthy voice</h3>The same '
+                        'vowel from a typical healthy speaker next to yours, and your measures against healthy '
+                        'speakers of your sex and age (dot inside the green band = typical).</div>')
+                you_spec = gr.Plot(show_label=False, container=False)
+                you_meas = gr.Plot(show_label=False, container=False)
+
         gr.HTML(findings_html() + method_html())
 
         outputs = [h1, h2, h3, h4, h5, h6, phys_top, folds, phys, cmp, audio_hv, audio_v, spec_v, audio_hs,
@@ -825,12 +986,30 @@ def build_ui(store):
             b.click(lambda lab=label: run_example(lab), None, [diag, spk] + outputs)
         diag.input(update_speakers, diag, spk)
         btn.click(lambda k: analyse(store, k), [spk], outputs)
+        if store.vowels:
+            def pick_vowel(vowel, sex):
+                ex = store.example_vowel.get((vowel, sex))
+                return (you_steps_html(vowel, store.vowels[vowel].scores),
+                        gr.Audio(value=str(ex[1]) if ex else None,
+                                 label=f"Example: a healthy /{vowel}/ ({SEX[sex]})"))
+
+            for ctl in (you_vowel, you_sex):
+                ctl.change(pick_vowel, [you_vowel, you_sex], [you_steps, you_example])
+            you_btn.click(lambda p, s, v, a: analyse_voice(store, p, s, v, a), [you_audio, you_sex, you_vowel, you_age],
+                          [you_verdict, you_table, you_spec, you_meas])
         if store.examples:                                   # open on the first example
             demo.load(lambda: run_example(next(iter(store.examples))), None, [diag, spk] + outputs)
     return demo, (style_kw if v6 else {})
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description="FOLDS demo")
+    ap.add_argument("--share", action="store_true", help="also create a public gradio.live link (about 72 h)")
+    ap.add_argument("--host", default=os.environ.get("GRADIO_SERVER_NAME", "127.0.0.1"),
+                    help="0.0.0.0 = reachable from other devices on your network")
+    ap.add_argument("--port", type=int, default=int(os.environ.get("GRADIO_SERVER_PORT", 7860)))
+    args = ap.parse_args()
     try:
         import gradio  # noqa: F401
     except ImportError:
@@ -843,8 +1022,11 @@ def main():
         print(f"No vocal-fold picture in {ASSETS} for: {', '.join(missing)} (run python lib/larynx_art.py)")
     if not HERO.exists():
         print(f"No landing image at {HERO}; using a plain title instead.")
+    for v, m in store.vowels.items():
+        print(f"Quick /{v}/ model (hold-out):", {k: round(x, 3) for k, x in m.scores.items()})
     demo, launch_kw = build_ui(store)
-    demo.launch(allowed_paths=[str(WAV_DIR)], **launch_kw)
+    demo.launch(share=args.share, server_name=args.host, server_port=args.port,
+                allowed_paths=[str(WAV_DIR)], **launch_kw)
 
 
 if __name__ == "__main__":
