@@ -730,6 +730,7 @@ footer.svelte-1rjryqp, .built-with, .show-api {{display: none !important;}}
 .band.dark {{background: {INK};}}
 #explore {{padding-top: 60px !important; padding-bottom: 40px !important;}}
 .band.quote {{background: {LAV}; padding-top: 80px; padding-bottom: 80px;}}
+#yourvoice.band {{padding-top: 70px !important; padding-bottom: 70px !important;}}
 .band.split {{display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;}}
 .band.split .media img {{width: 100%; display: block;}}
 .kicker {{font-size: 12.5px; letter-spacing: 2.2px; text-transform: uppercase; color: {VIOLET};
