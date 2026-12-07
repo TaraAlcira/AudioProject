@@ -1,7 +1,8 @@
 """
 Figures for the report, made from what steps 5 and 6 already saved (no refitting).
 
-  1. Pairwise separability: voice features vs age + sex only, per pair of diagnoses.
+  1. Pairwise separability: voice features (with and without the severity axis) vs age + sex
+     only, per pair of diagnoses.
   2. Recall per diagnosis: age + sex baseline vs the final model (CV).
   3. Ablation with the age + sex baseline that the statistics actually use (LogReg),
      instead of the LightGBM one, which is close to chance.
@@ -26,13 +27,16 @@ def plot_pairwise(path):
     labels = [f"{SHORT[a]} vs {SHORT[b]}" for a, b in zip(d.class_a, d.class_b)]
 
     fig, ax = plt.subplots(figsize=(7.5, 0.4 * len(d) + 1.5))
-    ax.hlines(d.index, d.auc_age_sex, d.auc_full, color="lightgrey", lw=2, zorder=1)
+    lo = d[["auc_age_sex", "auc_full", "auc_severity_removed"]].min(axis=1)
+    hi = d[["auc_age_sex", "auc_full", "auc_severity_removed"]].max(axis=1)
+    ax.hlines(d.index, lo, hi, color="lightgrey", lw=2, zorder=1)
     ax.scatter(d.auc_age_sex, d.index, color=AGE_SEX, label="Age + sex only", zorder=2)
-    ax.scatter(d.auc_full, d.index, color=VOICE, label="Voice features", zorder=2)
+    ax.scatter(d.auc_full, d.index, color=VOICE, label="Voice features", zorder=3)
+    ax.scatter(d.auc_severity_removed, d.index, facecolors="none", edgecolors=VOICE, lw=1.3,
+               label="Voice features, severity removed", zorder=4)
     ax.axvline(0.5, color="grey", ls=":", lw=1)
     ax.set_yticks(d.index, labels)
     ax.set_xlabel("AUC (CV); dotted line = chance")
-    ax.set_title("Which pairs of diagnoses can the voice tell apart?", fontsize=10)
     ax.legend(loc="lower right", fontsize=8)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
@@ -53,9 +57,8 @@ def plot_recall(res, final_set, path):
            label=f"{final_set} (LightGBM), UAR {final.cv_uar_mean:.2f}")
     ax.axhline(CHANCE, color="grey", ls=":", lw=1)
     ax.set_xticks(list(x), names)
-    ax.set_ylabel("Recall (CV mean); dotted line = chance")
+    ax.set_ylabel("Recall (CV mean)")
     ax.set_ylim(0, 1)
-    ax.set_title(f"Recall per diagnosis (CV): age + sex baseline vs {final_set}", fontsize=10)
     ax.legend(fontsize=8)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
@@ -79,7 +82,6 @@ def plot_ablation(res, path):
                 fmt="D", color=HOLDOUT, capsize=3, ms=4, label="Hold-out (bootstrap 95% CI)")
     ax.set_yticks(y, [f"{a}  ({int(n)} feat.)" for a, n in zip(d.feature_set, d.n_features_used)])
     ax.set_xlabel("UAR (balanced accuracy); dotted = chance, dashed = age + sex baseline")
-    ax.set_title("Ablation: feature sets (LightGBM) against the age + sex baseline (LogReg)", fontsize=10)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=2, fontsize=8, frameon=False)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
