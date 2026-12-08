@@ -2,29 +2,26 @@ import json
 import os
 import warnings
 from pathlib import Path
-
 import joblib
 import matplotlib
 import numpy as np
 import pandas as pd
-
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from scipy import signal  # noqa: E402
 from scipy.io import wavfile  # noqa: E402
-
 from lib.config import DATA, OUT, phys_group  # noqa: E402
 from lib.models import CLASSES, SHORT, load_data  # noqa: E402
 from lib.quick_vowel import BORDER, DISORDER, VOWELS, clean_recording, train_all  # noqa: E402
-
 warnings.filterwarnings("ignore")
+
+
 ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
 # Content 
 COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
-         "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4",
-         "psychogenic_dysphonia": "#13897F"}
+         "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4","psychogenic_dysphonia": "#13897F"}
 INK, MUTED, GRID = "#0A2A5E", "#5B6478", "#E6E8F2"
 BLUE, VIOLET = "#2F6FED", "#8B3FE0"
 LONG = {"healthy": "Healthy", "recurrent_laryngeal_paralysis": "Recurrent laryngeal paralysis",
@@ -36,25 +33,22 @@ SEXES = {"w": "women", "m": "men"}
 # Headline numbers (from 05_model.py and 06_physiology.py)
 HEADLINE = [("0.92", "AUC", "Healthy vs paralysis", COLOR["recurrent_laryngeal_paralysis"]),
             ("0.83", "AUC", "Healthy vs laryngitis", COLOR["laryngitis"]),
-            ("0.82", "AUC", "Paralysis vs hyperfunctional", COLOR["hyperfunctional_dysphonia"]),
+            ("0.77", "AUC", "Paralysis vs functional", COLOR["functional_dysphonia"]),
             ("2×", "chance", "6 diagnoses, 156 unseen speakers", INK)]
 
 # Per diagnosis: cause, what happens to the folds, what physiology predicts and our data confirmed
 PHYS = {
-    "recurrent_laryngeal_paralysis": dict(
-        cause="Nerve damage: one vocal fold cannot move",
+    "recurrent_laryngeal_paralysis": dict( cause="Nerve damage: one vocal fold cannot move",
         folds="A gap stays open, so air leaks through",
         found=[("CPPS", "↓"), ("HNR", "↓"), ("Pitch range", "↓")],
         stat="Healthy vs paralysis: AUC 0.92"),
-    "laryngitis": dict(
-        cause="Inflammation: swollen, heavier folds",
+    "laryngitis": dict( cause="Inflammation: swollen, heavier folds",
         folds="Irregular, noisy vibration",
         found=[("Jitter", "↑"), ("Shimmer", "↑"), ("HNR", "↓"), ("CPP", "↓")],
         stat="Healthy vs laryngitis: AUC 0.83"),
-    "hyperfunctional_dysphonia": dict(
-        cause="Muscle overuse: folds pressed together too hard",
+    "hyperfunctional_dysphonia": dict( cause="Muscle overuse: folds pressed together too hard",
         folds="False folds squeeze in above the true folds",
-        found=[], stat="Paralysis vs hyperfunctional: AUC 0.82"),
+        found=[], stat="Healthy vs hyperfunctional: AUC 0.76"),
     "functional_dysphonia": dict(
         cause="Voice misuse, no structural damage", folds="Structurally normal folds", found=[],
         stat="Sounds close to healthy"),
@@ -102,7 +96,6 @@ class _Ref:
     """Stand-in speaker, used to pick a typical healthy example voice of one sex."""
     def __init__(self, sex, age=45):
         self.speaker_id, self.label, self.sex, self.age = -1, f"example_{sex}", sex, age
-
 
 class Store:
     def __init__(self):
@@ -201,18 +194,15 @@ class Store:
 def head(num, text, colour=INK):
     return f'<div class="eyebrow" style="color:{colour}">{text}</div>'
 
-
 def fold_image(label):
     p = ASSETS / f"{label}.png"
     return str(p) if p.exists() else None
-
 
 def physiology_top(label):
     c, p = COLOR[label], PHYS[label]
     return (f'<div class="diag" style="color:{c}">{LONG[label]}</div>'
             f'<table class="facts"><tr><td>Cause</td><td>{p["cause"]}</td></tr>'
             f'<tr><td>Vocal folds</td><td>{p["folds"]}</td></tr></table>')
-
 
 def physiology_bottom(label):
     c, p = COLOR[label], PHYS[label]
@@ -228,7 +218,6 @@ def physiology_bottom(label):
         res = f'<div class="rl">{p["stat"]}</div>'
     return f'{found}<div class="result" style="border-color:{c}">{res}</div>'
 
-
 def verdict_html(r, proba, classes):
     i = int(np.argmax(proba))
     pred, p = classes[i], proba[i]
@@ -239,7 +228,6 @@ def verdict_html(r, proba, classes):
             f'<div class="pct" style="color:{COLOR[pred]}">{p:.0%}</div></div>{badge}'
             f'<div class="small">Speaker {r.speaker_id}, {SEX[r.sex]}, {r.age:.0f} years<br>Never seen in training</div>')
 
-
 def compare_html(r, match):
     who = (f"Speaker {match[0].speaker_id}, {SEX[match[0].sex]}, {match[0].age:.0f} years"
            if match else "no matched recording found")
@@ -247,7 +235,6 @@ def compare_html(r, match):
             f'<span class="muted">&nbsp;{who}</span></div>'
             f'<div class="cmp"><span class="dot" style="background:{COLOR[r.label]}"></span><b>This speaker</b>'
             f'<span class="muted">&nbsp;{LONG[r.label]}</span></div>')
-
 
 def _spec(path, max_s=1.5):
     sr, x = wavfile.read(path)
@@ -260,12 +247,10 @@ def _spec(path, max_s=1.5):
     D = 10 * np.log10(S[keep] + 1e-12)
     return t, f[keep] / 1000, D - D.max()
 
-
 def fig_compare(healthy_path, path, label, max_s=1.5, name_right="This speaker", colour_right=None):
     """Healthy vs this speaker: two spectrograms on the same colour scale."""
     fig, axes = plt.subplots(1, 2, figsize=(11, 2.6), sharey=True, layout="constrained")
-    for ax, p, name, col in [(axes[0], healthy_path, "Healthy", COLOR["healthy"]),
-                             (axes[1], path, name_right, colour_right or COLOR[label])]:
+    for ax, p, name, col in [(axes[0], healthy_path, "Healthy", COLOR["healthy"]), (axes[1], path, name_right, colour_right or COLOR[label])]:
         if p is None:
             ax.text(.5, .5, "recording not found", ha="center", va="center", transform=ax.transAxes, color=MUTED)
             ax.set_yticks([])
@@ -279,7 +264,6 @@ def fig_compare(healthy_path, path, label, max_s=1.5, name_right="This speaker",
             s.set_visible(False)
     axes[0].set_ylabel("kHz")
     return fig
-
 
 def fig_proba(proba, classes, true):
     order = [c for c in CLASSES if c in classes][::-1]
@@ -301,13 +285,11 @@ def fig_proba(proba, classes, true):
     ax.tick_params(axis="y", length=0)
     return fig
 
-
 def fig_egg(store, r, match):
     colour = COLOR[r.label]
     fig, ax = plt.subplots(figsize=(6.6, 3.5), layout="constrained")
     if not store.has_cycle(r):
-        ax.text(.5, .5, "No EGG cycle for this speaker", ha="center", va="center", transform=ax.transAxes,
-                color=MUTED)
+        ax.text(.5, .5, "No EGG cycle for this speaker", ha="center", va="center", transform=ax.transAxes, color=MUTED)
         ax.axis("off")
         return fig
     pts = [c for c in store.cycles.columns if c.startswith("p")]
@@ -325,7 +307,6 @@ def fig_egg(store, r, match):
     ax.grid(axis="x", color=GRID, lw=.8)
     ax.legend(fontsize=9, frameon=False, loc="upper center", ncol=3, handlelength=1.6, columnspacing=1.2)
     return fig
-
 
 def fig_healthy(store, r):
     colour = COLOR[r.label]
@@ -351,7 +332,6 @@ def fig_healthy(store, r):
     ax.spines["left"].set_visible(False)
     return fig
 
-
 def contributions(store, row, k):
     """TreeSHAP for one speaker and class k (LightGBM pred_contrib), or None."""
     model = store.fm.model
@@ -364,13 +344,11 @@ def contributions(store, row, k):
     k = k if c.shape[0] > 1 else 0
     return pd.Series(c[k], index=X.columns)
 
-
 GROUP_SHORT = {"Consistency across tasks": "Consistency", "Cost of pitch change": "Cost of pitch change",
                "Vocal-fold contact (EGG)": "Fold contact (EGG)", "Loudness / effort": "Loudness",
                "Formants / articulation": "Articulation", "Perturbation (jitter/shimmer)": "Jitter / shimmer",
                "Noise / cepstral (HNR, CPP)": "Noise (HNR, CPP)", "Spectral tilt (breathy/pressed)": "Spectral tilt",
                "Voicing / breaks": "Voice breaks", "Pitch level & control": "Pitch control"}
-
 
 def fig_why(sv, cls):
     colour = COLOR[cls]
@@ -391,7 +369,6 @@ def fig_why(sv, cls):
         ax.spines[s].set_visible(False)
     ax.set_xlabel(f"← against      towards {SHORT[cls]} →", color=MUTED)
     return fig
-
 
 def analyse(store, key):
     row = store.row(key)
@@ -427,10 +404,10 @@ SHORT_NAME = {"recurrent_laryngeal_paralysis": "Paralysis", "laryngitis": "Laryn
               "hyperfunctional_dysphonia": "Hyperfunctional", "healthy": "Healthy"}
 
 # Pairwise separability: (pair, AUC with voice features, AUC with age + sex only) from 06_physiology.py
-PAIRWISE = [("Healthy vs paralysis", 0.915, 0.759), ("Healthy vs laryngitis", 0.834, 0.612),
-            ("Paralysis vs hyperfunctional", 0.816, 0.672), ("Paralysis vs functional", 0.769, 0.656),
-            ("Laryngitis vs hyperfunctional", 0.705, 0.644)]
-
+# (age + sex baseline = logistic regression, as in the six-class comparison)
+PAIRWISE = [("Healthy vs paralysis", 0.915, 0.803), ("Healthy vs laryngitis", 0.834, 0.644),
+            ("Paralysis vs functional", 0.769, 0.638), ("Laryngitis vs functional", 0.707, 0.571),
+            ("Paralysis vs hyperfunctional", 0.816, 0.749)]
 
 def _b64(path_or_fig, fmt="png"):
     import base64
@@ -442,13 +419,11 @@ def _b64(path_or_fig, fmt="png"):
     plt.close(path_or_fig)
     return base64.b64encode(buf.getvalue()).decode()
 
-
 def _img(path, alt=""):
     if not path.exists():
         return ""
     mime = "jpeg" if path.suffix in (".jpg", ".jpeg") else "png"
     return f'<img src="data:image/{mime};base64,{_b64(path)}" alt="{alt}">'
-
 
 def fig_pairwise():
     fig, ax = plt.subplots(figsize=(7.0, 3.6), layout="constrained")
@@ -489,13 +464,11 @@ MIC_JS = """<script>
   md.__folds = true; })();
 </script>"""
 
-
 def you_band_html():
     return ('<div id="yourvoice" class="band dark center">'
             '<div class="kicker light">Your turn</div><h2 class="display light">Try your own voice</h2>'
             '<p class="lead light">Hold one vowel for a few seconds and see how it compares with healthy '
             'voices of your sex and age.</p></div>')
-
 
 def you_steps_html(vowel, scores):
     sc = (f" On {scores['n_hold']} speakers it never saw, it recognises {scores['healthy_ok']:.0%} of healthy "
@@ -507,7 +480,6 @@ def you_steps_html(vowel, scores):
             f'built-in speakers off, and avoid background noise.'
             f'<p class="small">A small model that uses only this vowel, your sex and your age, and only measures '
             f'that a different microphone hardly changes.{sc} A demonstration, not a medical test.</p></div>')
-
 
 def you_verdict_html(res, vowel):
     head, col = ZONE[res["zone"]]
@@ -521,7 +493,6 @@ def you_verdict_html(res, vowel):
     return (f'<div class="small" style="margin-top:0">Quick /{vowel}/ model</div>'
             f'<div class="verdict"><div class="big" style="color:{col}">{head}</div></div>'
             f'<div class="small" style="font-size:15px;color:{INK}">{line}</div>{extra}{advice}')
-
 
 def you_table_html(model, feats, sex, age):
     h = model.healthy_ref(sex, age)
@@ -544,7 +515,6 @@ def you_table_html(model, feats, sex, age):
                  f'<td style="color:{col};font-weight:600">{status}</td></tr>')
     return (f'<table class="ytab"><tr><th>Measure</th><th>You</th><th>Healthy {SEXES[sex]} '
             f'{h.age.min():.0f}–{h.age.max():.0f} y (90% range)</th><th></th></tr>{rows}</table>')
-
 
 def fig_you(model, feats, sex, age):
     h = model.healthy_ref(sex, age)
@@ -570,7 +540,6 @@ def fig_you(model, feats, sex, age):
     ax.spines["left"].set_visible(False)
     return fig
 
-
 def analyse_voice(store, path, sex, vowel, age):
     """Returns (verdict html, measures table html, spectrogram fig, measures fig)."""
     msg = lambda t: (f'<div class="small" style="margin-top:0">{t}</div>', "", None, None)  # noqa: E731
@@ -595,12 +564,10 @@ def analyse_voice(store, path, sex, vowel, age):
         plt.close(f)
     return (you_verdict_html(res, vowel), you_table_html(model, res["features"], sex, age), *figs)
 
-
 def nav_html():
     return ('<nav id="topnav"><a class="brand" href="#top">FOLDS</a>'
             '<div class="links"><a href="#question">Question</a><a href="#explore">Explore</a>'
             '<a href="#yourvoice">Your voice</a><a href="#findings">Findings</a><a href="#method">Method</a></div></nav>')
-
 
 def hero_html():
     img = (f'<div class="heroimg">{_img(HERO, "FOLDS")}</div>' if HERO.exists() else
@@ -647,7 +614,7 @@ def findings_html():
     ]
     lst = "".join(f'<div class="finding"><h3 style="color:{c}">{t}</h3><p>{d}</p></div>' for c, t, d in items)
     return (f'<div class="band quote center"><blockquote>“The voice hears what changes the vocal folds: '
-            f'paralysis and laryngitis separate clearly from healthy voices, far beyond age and sex.”</blockquote>'
+            f'paralysis and laryngitis separate clearly from healthy voices, well beyond age and sex.”</blockquote>'
             f'<div class="cite">— Key finding, FOLDS</div></div>'
             f'<div id="findings" class="band split">'
             f'<div class="text"><div class="kicker">Findings</div><h2>Structural damage is audible</h2>{lst}</div>'

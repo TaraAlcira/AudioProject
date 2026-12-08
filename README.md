@@ -190,16 +190,24 @@ that contains block P, needed to test whether the model uses the physiology feat
   - Hold-out UAR is 0.318 (95% CI 0.26–0.38); chance is 0.167. CV UAR of all acoustic feature sets is 0.32–0.34.
   - Age + sex alone reach 0.313, and no feature set beats this significantly. The two succeed on different classes.
   - Hold-out recall: healthy 0.64, recurrent laryngeal paralysis 0.64, hyperfunctional 0.40, laryngitis 0.19, functional 0.05, psychogenic 0.
-- **Organic disorders separate well, functional ones do not** (pairwise AUC, voice features vs age + sex only):
+- **Organic disorders separate from healthy voices, functional ones do not** (pairwise AUC, binary LightGBM on
+  T+C+P vs an age + sex baseline; the baseline is logistic regression, as in the six-class comparison, because
+  LightGBM is clearly weaker on two features):
 
-  | Pair | Voice features | Age + sex |
-  |---|---|---|
-  | Healthy vs paralysis | 0.92 | 0.76 |
-  | Healthy vs laryngitis | 0.83 | 0.61 |
-  | Paralysis vs hyperfunctional | 0.82 | 0.67 |
-  | Pairs among functional, psychogenic, hyperfunctional | 0.58–0.63 | 0.62–0.65 |
+  | Pair | Voice features | Age + sex | Gain |
+  |---|---|---|---|
+  | Healthy vs paralysis | 0.92 | 0.80 | +0.11 |
+  | Healthy vs laryngitis | 0.83 | 0.64 | +0.19 |
+  | Laryngitis vs functional | 0.71 | 0.57 | +0.14 |
+  | Paralysis vs functional | 0.77 | 0.64 | +0.13 |
+  | Paralysis vs hyperfunctional | 0.82 | 0.75 | +0.07 |
+  | Paralysis vs laryngitis | 0.72 | 0.72 | 0.00 |
+  | Healthy vs functional / psychogenic | 0.70 / 0.74 | 0.68 / 0.78 | +0.02 / −0.04 |
+  | Pairs among functional, psychogenic, hyperfunctional | 0.58–0.63 | 0.53–0.72 | none |
 
-  The organic separations remain after removing the severity axis (largest change 0.07).
+  Paralysis and laryngitis separate from healthy speakers and from functional dysphonia well beyond age and sex,
+  but not from each other. The separations remain after removing the severity axis (largest change 0.07).
+  All 15 pairs: `results/physiology/pairwise_auc.csv`.
 - **Laryngitis matches physiology:** jitter and shimmer are up, and HNR and sentence CPP are down, in both sexes. HNR and shimmer are among the model's top features.
 - **Recurrent laryngeal paralysis shows the air-leak signature:** CPPS and HNR are much lower (d ≈ −1 to −1.5) and the pitch range is smaller. EGG cycle irregularity and EGG periodicity are its top model features.
 - **Recurrent laryngeal paralysis does not look breathy:** H1–H2 and the Hammarberg index are unchanged.
