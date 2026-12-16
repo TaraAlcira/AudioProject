@@ -8,7 +8,7 @@ sustained /a/, /i/, /u/ at normal, high, low and gliding pitch, plus one sentenc
 recurrent laryngeal paralysis (Rekurrensparese), laryngitis, hyperfunctional, functional and
 psychogenic dysphonia.
 
-**Just want to see the demo?** Go to [Run the demo](#run-the-demo-about-10-minutes-the-first-time).
+**Just want to see the demo?** 
 
 ## Run the demo (about 10 minutes the first time)
 
@@ -96,19 +96,6 @@ Keep the terminal open while you use the demo; close it or press `Ctrl+C` to sto
 | `python 07_app.py --host 0.0.0.0` | other devices on the same Wi-Fi, at `http://<this computer's IP>:7860` (no microphone: browsers only allow it on `localhost` or `https`) |
 
 (With the start script: `run_demo.bat --share` or `bash run_demo.sh --share`.)
-
-### If something goes wrong
-
-| What you see | What to do |
-|---|---|
-| `python` is not recognised | install Python with "Add to PATH" ticked, then open a new terminal (on Windows `py` also works) |
-| `No final model at results/model/final/...` | the model is missing: `git pull` (or download the ZIP again) |
-| "recording not found" under a spectrogram, no ▶ audio | `demo_wav/` is missing or empty: `git pull`, or download the ZIP again |
-| `Gradio is not installed` | run the install line of step 2 again |
-| *Could not analyse the recording* | `.\.venv\Scripts\python -m pip install opensmile praat-parselmouth` (Mac: `.venv/bin/python -m pip ...`) |
-| The microphone button does nothing | allow the microphone for 127.0.0.1 in the browser's site settings (lock icon next to the address) |
-| `address already in use` / port 7860 busy | the demo is already running in another terminal; or start with `--port 7861` |
-| A healthy voice comes out *borderline* | look at the measures table: low HNR or CPPS means background noise; record closer, in a quieter room |
 
 ## Project structure
 
