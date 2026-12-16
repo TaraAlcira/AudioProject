@@ -16,9 +16,7 @@ OUT = ROOT / "results"                             # results, pushed to GitHub
 DATA = ROOT / "data"                               # raw zips + WAVs, NOT pushed (.gitignore)
 DEMO_WAV = ROOT / "demo_wav"                       # small audio copy for the demo, pushed (export_demo_audio.py)
 
-# ---------------------------------------------------------------------------
 # Cohort
-# ---------------------------------------------------------------------------
 # English key -> German SVD pathology name
 PATHOLOGIES = {
     "recurrent_laryngeal_paralysis": "Rekurrensparese",
@@ -36,17 +34,13 @@ ADD_MISSING_PATIENTS = True                # add patients that pass the rules bu
 MIN_AGE = 18
 N_FOLDS, SEED = 5, 42                      # fold 0 = demo hold-out, never trained on
 
-# ---------------------------------------------------------------------------
 # Recordings
-# ---------------------------------------------------------------------------
 RECORDING_TYPES = [f"{v}_{p}" for p in ("n", "h", "l", "lhl") for v in ("a", "i", "u")] + ["phrase"]
 SUSTAINED = {f"{v}_{p}" for v in "aiu" for p in ("n", "h", "l")}     # steady vowels (no glides)
 # A session must have these files to be used at all
 CORE_FILES = ["a_n_audio", "a_n_egg", "phrase_audio"]
 
-# ---------------------------------------------------------------------------
 # Features
-# ---------------------------------------------------------------------------
 # Block T, per recording: eGeMAPS (openSMILE) + 5 Praat + 5 EGG columns
 T_PRAAT = ["f0_mean", "jitter_local", "shimmer_local", "hnr_mean", "cpps"]
 T_EGG = ["egg_cq_mean", "egg_cq_stddev", "egg_f0_mean", "egg_period_cv", "egg_n_cycles"]

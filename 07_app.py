@@ -10,13 +10,14 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from scipy import signal  # noqa: E402
 from scipy.io import wavfile  # noqa: E402
-from lib.config import DATA, OUT, phys_group  # noqa: E402
+from lib.config import DATA, DEMO_WAV, OUT, phys_group  # noqa: E402
 from lib.models import CLASSES, SHORT, load_data  # noqa: E402
 from lib.quick_vowel import BORDER, DISORDER, VOWELS, clean_recording, train_all  # noqa: E402
 warnings.filterwarnings("ignore")
 
 
 ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
+WAV_DIR = DATA / "wav" if (DATA / "wav").exists() else DEMO_WAV    # full database, else the copy in git
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
 # Content 
@@ -184,7 +185,7 @@ class Store:
         r = row.iloc[0]
         s = self.sessions[(self.sessions.speaker_id == r.speaker_id) & (self.sessions.label == r.label)]
         for sid in s.sort_values("date").session_id:
-            p = DATA / "wav" / str(sid) / f"{sid}-{task}.wav"
+            p = WAV_DIR / str(sid) / f"{sid}-{task}.wav"
             if p.exists():
                 return p
         return None

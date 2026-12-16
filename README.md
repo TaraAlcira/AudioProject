@@ -8,8 +8,6 @@ sustained /a/, /i/, /u/ at normal, high, low and gliding pitch, plus one sentenc
 recurrent laryngeal paralysis (Rekurrensparese), laryngitis, hyperfunctional, functional and
 psychogenic dysphonia.
 
-**Just want to see the demo?** 
-
 ## Run the demo (about 10 minutes the first time)
 
 The repository contains everything the demo needs: the trained model (`results/`), the pictures (`assets/`)
@@ -21,7 +19,7 @@ healthy speakers). You do **not** need the Saarbrücken Voice Database or the `d
 Either with Git (recommended, the recordings come with it):
 
 ```
-git clone https://github.com/TaraAlcira/AudioProject/tree/main
+git clone https://github.com/TaraAlcira/AudioProject.git
 cd AudioProject
 ```
 
@@ -108,6 +106,7 @@ Keep the terminal open while you use the demo; close it or press `Ctrl+C` to sto
 06_physiology.py        severity vs type, pairwise separability, physiology scorecard, EGG cycles
 run_demo.bat / .sh      start the demo (creates .venv and installs packages the first time)
 07_app.py               FOLDS demo (Gradio): landing page, explore unseen speakers, record your own /a/, /i/ or /u/
+08_report_plots.py      the three summary figures in the report -> results/report/
 export_demo_audio.py    copies the audio the demo needs into demo_wav/ (hold-out + healthy, /a/ /i/ /u/, sentence)
 lib/                    shared code:
                           config.py (all settings), features.py, features_detail.py, models.py,
@@ -139,6 +138,7 @@ python 03_features.py --workers 8        # skips parts that are already done
 python 04_dataset.py
 python 05_model.py --set "T+C+P"
 python 06_physiology.py
+python 08_report_plots.py
 python export_demo_audio.py              # refresh demo_wav/ for the demo, then commit it
 python 07_app.py
 ```

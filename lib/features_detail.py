@@ -43,9 +43,7 @@ def pitch_range(sex, task=None):
 MAX_FORMANT = {"m": 5000.0, "w": 5500.0}
 
 
-# ----------------------------------------------------------------------------
 # I/O and framing helpers
-# ----------------------------------------------------------------------------
 def load_wav(path):
     sr, x = wavfile.read(path)
     if np.issubdtype(x.dtype, np.integer):
@@ -102,9 +100,7 @@ def voicing_track(x, sr, sex, thr=0.45, task=None):
     return F, per, f0, energetic, voiced
 
 
-# ----------------------------------------------------------------------------
 # Praat (parselmouth) measures
-# ----------------------------------------------------------------------------
 def _num(v):
     try:
         v = float(v)
@@ -132,7 +128,7 @@ def praat_features(path, sex, sustained, task=None):
     def safe(name, fn):
         try:
             out[name] = _num(fn())
-        except Exception as e:  # keep going, log the problem
+        except Exception as e:
             out[name] = np.nan
             errors.append(f"{name}: {e}")
 
@@ -194,9 +190,7 @@ def praat_features(path, sex, sustained, task=None):
     return out, errors
 
 
-# ----------------------------------------------------------------------------
 # NumPy spectral / cepstral measures (microphone)
-# ----------------------------------------------------------------------------
 def _band_energy(spec, freqs, lo, hi):
     m = (freqs >= lo) & (freqs < hi)
     return spec[..., m].sum(axis=-1)
@@ -264,9 +258,7 @@ def np_features(path, sex, sustained, task=None):
     return out
 
 
-# ----------------------------------------------------------------------------
 # EGG measures (vocal-fold contact)
-# ----------------------------------------------------------------------------
 def egg_features(egg_path, mic_path, sex, sustained=True, task=None):
     """Contact quotient, closing speed, EGG jitter/periodicity, mic-EGG agreement."""
     sr, e = load_wav(egg_path)
@@ -334,13 +326,7 @@ def egg_features(egg_path, mic_path, sex, sustained=True, task=None):
     return out
 
 
-# ----------------------------------------------------------------------------
 # Interface used by 03_features.py (--part detail)
-# ----------------------------------------------------------------------------
-PLACEHOLDER = False
-
-IN_P = {"egg_rise_frac", "egg_periodicity_med", "mic_egg_agreement"}
-BOOKKEEPING = {"duration_s", "voiced_frames", "egg_cycles"}
 FEATURES = [
     "f0_mean", "f0_sd_st", "f0_range_st", "jitter_local", "jitter_rap", "jitter_ppq5",
     "shimmer_local", "shimmer_apq3", "shimmer_apq11", "hnr_db", "cpps_praat",
@@ -353,13 +339,8 @@ LAST_ERRORS = []      # problems from the latest measure() call (step 3b can log
 
 
 def measure(mic, egg, sex, task, sustained):
-    """All per-task detail features for ONE recording -> {feature: value}.
-
-    mic, egg : paths to the microphone and EGG WAV of this recording (egg may be None/missing)
-    sex      : "m" or "w" (sets the pitch search range)
-    task     : e.g. "a_n", "i_h", "u_lhl", "phrase"
-    sustained: True for steady vowels (a/i/u at n, h, l): edges trimmed, formants measured
-    """
+    """All block S features of one recording. egg may be None; sustained vowels get their edges
+    trimmed and formants measured."""
     from pathlib import Path
     LAST_ERRORS.clear()
     out = {f: np.nan for f in FEATURES}

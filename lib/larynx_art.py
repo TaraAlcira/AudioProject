@@ -12,7 +12,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
-from matplotlib.patches import Circle, ConnectionPatch, Ellipse, FancyArrowPatch, Polygon  # noqa: E402
+from matplotlib.patches import Circle, Ellipse, FancyArrowPatch, Polygon  # noqa: E402
 from scipy.interpolate import splev, splprep  # noqa: E402
 
 COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
@@ -46,9 +46,7 @@ def poly(ax, pts, fc, ec="none", lw=1.0, z=1, alpha=1.0):
     ax.add_patch(Polygon(pts, closed=True, fc=fc, ec=ec, lw=lw, zorder=z, alpha=alpha, joinstyle="round"))
 
 
-# ----------------------------------------------------------------------------------------------
 # Side view: where the larynx is
-# ----------------------------------------------------------------------------------------------
 def draw_head(ax, colour):
     head = smooth([(2.2, 0.0), (2.3, 3.6), (1.7, 6.6), (2.1, 9.4), (3.9, 11.2), (6.1, 11.3), (7.7, 10.3),
                    (8.0, 8.9), (8.9, 7.7), (8.25, 7.15), (8.35, 6.55), (8.1, 6.05), (8.25, 5.45), (7.7, 4.75),
@@ -73,9 +71,7 @@ def draw_head(ax, colour):
     return (5.15, 3.05)
 
 
-# ----------------------------------------------------------------------------------------------
 # Laryngoscope view
-# ----------------------------------------------------------------------------------------------
 def fold_shape(side, medial_post=0.0, bow=0.0, lateral=0.2, wavy=0.0):
     """One true vocal fold (side=-1 left, +1 right), front at the top (anterior commissure)."""
     t = np.linspace(0, 1, 60)

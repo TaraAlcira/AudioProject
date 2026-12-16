@@ -2,7 +2,6 @@ import argparse
 import json
 import time
 import warnings
-from pathlib import Path
 import joblib
 import matplotlib
 import numpy as np
@@ -12,8 +11,8 @@ from joblib import Parallel, delayed
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from sklearn.metrics import balanced_accuracy_score, confusion_matrix, recall_score  # noqa: E402
-from lib.models import (CLASSES, HAVE_LGB, OUT, SHORT, AgeSex, FoldModel, bootstrap_uar_ci,  # noqa: E402
-                        corrected_ttest, feature_sets, holm, linear_shap, load_data, make_splits,
+from lib.models import (CLASSES, OUT, SHORT, AgeSex, FoldModel, bootstrap_uar_ci,  # noqa: E402
+                        corrected_ttest, feature_sets, holm, load_data, make_splits,
                         phys_group, pretty, shap_values)
 
 warnings.filterwarnings("ignore")
@@ -296,7 +295,7 @@ def run_final(df, cv, hold, set_name, equivalent=None):
                  "cols": final.cols, "features": final.features}, out / "final_model.joblib")
 
     Z = final.transform(cv)                          # SHAP on the speakers the model was fitted on
-    sv = shap_values(final.model, Z) if HAVE_LGB else linear_shap(Z, cv.label)
+    sv = shap_values(final.model, Z)
     long = []
     for k, c in enumerate(final.model.classes_):
         for sex in ("w", "m"):
@@ -337,8 +336,6 @@ def main():
     ap.add_argument("--skip-tasks", action="store_true", help="skip C (vowels vs sentence)")
     ap.add_argument("--tasks-only", action="store_true", help="only C (vowels vs sentence)")
     args = ap.parse_args()
-    if not HAVE_LGB:
-        print("WARNING: lightgbm not installed, results use a stand-in model.")
     df, cv, hold = load_data()
     if args.tasks_only:
         run_tasks(df, cv, args.repeats, args.jobs)

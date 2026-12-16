@@ -1,15 +1,9 @@
 """
-Feature functions for one recording (microphone WAV + its EGG WAV).
+Features for one recording (microphone WAV and its EGG WAV): eGeMAPS and five Praat measures
+for block T, and EGG contact measures for blocks T and P, plus the average EGG cycle.
 
-  egemaps()     T: 88 eGeMAPS v02 functionals (openSMILE), whole file
-  praat_tara()  T: f0_mean, jitter_local, shimmer_local, hnr_mean, cpps (Praat, fractions as Praat gives them)
-  egg_all()     T: egg_cq_mean, egg_cq_stddev, egg_f0_mean, egg_period_cv, egg_n_cycles
-                P: egg_rise_frac, egg_periodicity_med, mic_egg_agreement, egg_shape_irreg
-                + the speaker's average normalised EGG cycle (for the physiology figure and the app)
-
-Every function returns NaN values instead of raising, so one bad file never stops a run.
-Sustained vowels (a/i/u at n, h, l) are trimmed by 10% at both ends for Praat and EGG
-(onset/offset are unstable in everyone); eGeMAPS uses the whole file, as openSMILE intends.
+Sustained vowels are trimmed by 10% at both ends for Praat and EGG, because onset and offset are
+unstable in everyone. eGeMAPS uses the whole file.
 """
 import numpy as np
 from scipy import signal
@@ -76,9 +70,7 @@ def _num(v):
         return np.nan
 
 
-# ----------------------------------------------------------------------------
 # eGeMAPS (openSMILE)
-# ----------------------------------------------------------------------------
 _SMILE = None
 
 
@@ -91,9 +83,7 @@ def egemaps(path):
     return _SMILE.process_file(str(path)).iloc[0].to_dict()
 
 
-# ----------------------------------------------------------------------------
 # Praat (parselmouth): block T columns and units
-# ----------------------------------------------------------------------------
 def praat_tara(path, sex, task, sustained):
     import parselmouth
     from parselmouth.praat import call
@@ -133,9 +123,7 @@ def praat_tara(path, sex, task, sustained):
     return out, errors
 
 
-# ----------------------------------------------------------------------------
 # EGG: block T columns + block P physiology measures + average cycle
-# ----------------------------------------------------------------------------
 EGG_NAN = {k: np.nan for k in ["egg_cq_mean", "egg_cq_stddev", "egg_f0_mean", "egg_period_cv",
                                "egg_rise_frac", "egg_periodicity_med", "mic_egg_agreement",
                                "egg_shape_irreg"]}

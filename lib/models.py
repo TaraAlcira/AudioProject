@@ -21,13 +21,9 @@ from sklearn.model_selection import StratifiedGroupKFold
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from .config import CONSISTENCY_FEATURES, CONSISTENCY_TASKS, OUT, SEED, phys_group  # noqa: F401
+import lightgbm as lgb
 
-try:
-    import lightgbm as lgb
-    HAVE_LGB = True
-except ImportError:
-    HAVE_LGB = False
+from .config import CONSISTENCY_FEATURES, CONSISTENCY_TASKS, OUT, SEED, phys_group  # noqa: F401
 
 CLASSES = ["healthy", "recurrent_laryngeal_paralysis", "laryngitis",
            "hyperfunctional_dysphonia", "functional_dysphonia", "psychogenic_dysphonia"]
@@ -169,12 +165,9 @@ def cluster_representatives(Z, labels, thr=0.9):
 
 
 def make_lgbm():
-    if HAVE_LGB:
-        return lgb.LGBMClassifier(n_estimators=300, learning_rate=0.05, num_leaves=15, min_child_samples=10,
-                                  subsample=0.8, subsample_freq=1, colsample_bytree=0.5,
-                                  class_weight="balanced", random_state=SEED, n_jobs=1, verbose=-1)
-    from sklearn.ensemble import HistGradientBoostingClassifier
-    return HistGradientBoostingClassifier(class_weight="balanced", random_state=SEED)
+    return lgb.LGBMClassifier(n_estimators=300, learning_rate=0.05, num_leaves=15, min_child_samples=10,
+                              subsample=0.8, subsample_freq=1, colsample_bytree=0.5,
+                              class_weight="balanced", random_state=SEED, n_jobs=1, verbose=-1)
 
 
 def make_logreg():
@@ -302,10 +295,3 @@ def shap_values(model, Z):
     elif sv.ndim == 3 and sv.shape[1] == Z.shape[1]:
         sv = np.transpose(sv, (0, 2, 1))
     return sv
-
-
-def linear_shap(Z, labels):
-    """Fallback without lightgbm/shap: coefficient x standardised value."""
-    pipe = make_logreg().fit(Z, labels)
-    X = pipe[:-1].transform(Z)
-    return X[:, None, :] * pipe[-1].coef_[None, :, :]
