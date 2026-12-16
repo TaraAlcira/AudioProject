@@ -21,7 +21,7 @@ healthy speakers). You do **not** need the Saarbrücken Voice Database or the `d
 Either with Git (recommended, the recordings come with it):
 
 ```
-git clone <repository URL>
+git clone https://github.com/TaraAlcira/AudioProject/tree/main
 cd AudioProject
 ```
 
