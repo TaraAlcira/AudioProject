@@ -1,33 +1,13 @@
-"""
-Copy only the audio the demo needs into demo_wav/, so the demo runs from a fresh clone of the
-repository without the full Saarbrücken Voice Database:
-  * every hold-out speaker (fold 0), all six classes  (the speakers you explore)
-  * every healthy speaker                              (the matched healthy voice and the examples)
-and only the sustained /a/, /i/, /u/ at normal pitch and the sentence.
-
-The audio is resampled to 16 kHz to keep the repository small. This changes nothing the demo shows:
-the explorer's features come from results/, the spectrograms show 0-4 kHz, and recordings made in
-"Try your own voice" are analysed as recorded.
-
-Layout: demo_wav/<session_id>/<session_id>-<task>.wav  (same as data/wav/)
-
-Usage (once, by whoever has the full database in data/wav/):
-    python export_demo_audio.py
-    git add demo_wav && git commit -m "Add demo audio" && git push
-"""
 import argparse
 import shutil
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
 from scipy.io import wavfile
 from scipy.signal import resample_poly
-
 from lib.config import DATA, DEMO_WAV, OUT
 
 TASKS = ["a_n", "i_n", "u_n", "phrase"]
-
 
 def main():
     ap = argparse.ArgumentParser()
