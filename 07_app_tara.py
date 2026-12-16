@@ -1,25 +1,7 @@
-"""
-FOLDS demo: Feature-based Observation of Laryngeal Disorder Signatures.
-
-Demo app. Pick a hold-out speaker the model has never seen and compare them with a
-matched healthy speaker (same sex, similar age, a typical healthy voice):
-  Row 1  physiology of the disorder | healthy vs this speaker: listen + spectrograms | model prediction
-  Row 2  vocal-fold contact (EGG cycle) | key voice measures vs healthy | why (TreeSHAP per physiological group)
-Quick links (buttons) open one example per diagnosis. Fixed speakers are set in GUIDED; for the
-others the app picks the most confident hold-out speaker that is classified correctly and has an
-EGG cycle and a recording.
-
-Vocal-fold pictures: assets/folds/<diagnosis>.png, drawn by  python lib/larynx_art.py  (the app runs without them).
-
-Landing page (assets/hero.jpg) -> explore an unseen speaker -> key findings -> method.
-
-Usage:  python 07_app.py,  then open the link it prints (http://127.0.0.1:7860)
-"""
 import json
 import os
 import warnings
 from pathlib import Path
-
 import joblib
 import matplotlib
 import numpy as np
@@ -40,13 +22,10 @@ ASSETS = Path(__file__).absolute().parent / "assets" / "folds"
 AGE_WINDOW, MIN_HEALTHY = 10, 15     # healthy reference: same sex, within 10 years, at least 15 speakers
 
 # Content
-COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F",
-         "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4",
-         "psychogenic_dysphonia": "#13897F"}
+COLOR = {"healthy": "#1E9E6A", "recurrent_laryngeal_paralysis": "#C8323C", "laryngitis": "#E07A1F", "hyperfunctional_dysphonia": "#7342B8", "functional_dysphonia": "#2F64C4", "psychogenic_dysphonia": "#13897F"}
 INK, MUTED, GRID = "#0A2A5E", "#5B6478", "#E6E8F2"
 BLUE, VIOLET = "#2F6FED", "#8B3FE0"
-LONG = {"healthy": "Healthy", "recurrent_laryngeal_paralysis": "Recurrent laryngeal paralysis",
-        "laryngitis": "Laryngitis", "hyperfunctional_dysphonia": "Hyperfunctional dysphonia",
+LONG = {"healthy": "Healthy", "recurrent_laryngeal_paralysis": "Recurrent laryngeal paralysis", "laryngitis": "Laryngitis", "hyperfunctional_dysphonia": "Hyperfunctional dysphonia",
         "functional_dysphonia": "Functional dysphonia", "psychogenic_dysphonia": "Psychogenic dysphonia"}
 SEX = {"w": "woman", "m": "man"}
 SEXES = {"w": "women", "m": "men"}
@@ -213,7 +192,6 @@ class Store:
             if p.exists():
                 return p
         return None
-
 
 # Panels
 def head(num, text, colour=INK):
